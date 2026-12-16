@@ -1,0 +1,62 @@
+[
+  {
+    "constructorId": 1,
+    "constructorName": "McLaren",
+    "nationality": "British"
+  },
+  {
+    "constructorId": 3,
+    "constructorName": "Williams",
+    "nationality": "British"
+  },
+  {
+    "constructorId": 6,
+    "constructorName": "Ferrari",
+    "nationality": "Italian"
+  },
+  {
+    "constructorId": 9,
+    "constructorName": "Red Bull",
+    "nationality": "Austrian"
+  },
+  {
+    "constructorId": 15,
+    "constructorName": "Sauber",
+    "nationality": "Swiss"
+  },
+  {
+    "constructorId": 51,
+    "constructorName": "Alfa Romeo",
+    "nationality": "Swiss"
+  },
+  {
+    "constructorId": 117,
+    "constructorName": "Aston Martin",
+    "nationality": "British"
+  },
+  {
+    "constructorId": 131,
+    "constructorName": "Mercedes",
+    "nationality": "German"
+  },
+  {
+    "constructorId": 210,
+    "constructorName": "Haas F1 Team",
+    "nationality": "American"
+  },
+  {
+    "constructorId": 213,
+    "constructorName": "AlphaTauri",
+    "nationality": "Italian"
+  },
+  {
+    "constructorId": 214,
+    "constructorName": "Alpine F1 Team",
+    "nationality": "French"
+  },
+  {
+    "constructorId": 215,
+    "constructorName": "RB F1 Team",
+    "nationality": "Italian"
+  }
+]
