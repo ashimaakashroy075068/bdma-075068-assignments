@@ -1,0 +1,68 @@
+{
+  "database": "f1_performance_analytics",
+  "usage": "In MongoDB Compass select the indicated collection, Aggregations, Text. Paste only the pipeline array, click Run on the full collection, then export all results as a JSON array. These are read-only aggregations. Do not import this file.",
+  "queries": [
+    {
+      "id": "Q01",
+      "business_problem": "BP01",
+      "collection": "race_results",
+      "title": "Constructor performance benchmarking",
+      "output": "../outputs/Q01_output.json",
+      "pipeline": [
+        {"$group":{"_id":{"season":"$season","constructorId":"$constructorId","constructorName":"$constructorName"},"entries":{"$sum":1},"totalPoints":{"$sum":"$points"},"top10Finishes":{"$sum":"$top10Flag"}}},
+        {"$project":{"_id":0,"season":"$_id.season","constructorId":"$_id.constructorId","constructorName":"$_id.constructorName","entries":1,"totalPoints":1,"top10Finishes":1,"pointsPerEntry":{"$divide":["$totalPoints","$entries"]},"top10Percentage":{"$multiply":[{"$divide":["$top10Finishes","$entries"]},100]},"rankEligible":{"$gte":["$entries",40]}}},
+        {"$sort":{"season":1,"rankEligible":-1,"pointsPerEntry":-1,"constructorName":1}}
+      ],
+      "stage_order": ["Group records by constructor-season and sum entries, Grand Prix points and top-10 flags.", "Project rates from grouped numerators and denominators, flag groups with at least 40 entries.", "Sort within each season, eligible groups first, then descending points per entry; constructor name is only a tie-ordering key."],
+      "metrics": [{"name":"Points per entry","numerator":"Total Grand Prix points","denominator":"All recorded driver entries","unit":"points/entry"},{"name":"Top-10 finish rate","numerator":"Sum of top10Flag","denominator":"All recorded driver entries","unit":"percent"}],
+      "ranking": "At least 40 recorded entries; typical complete constructor-season has 44–48. All groups remain visible, including any insufficient sample. Descriptive, not significance testing."
+    },
+    {
+      "id": "Q02",
+      "business_problem": "BP01",
+      "collection": "race_results",
+      "title": "Grid-to-finish performance",
+      "output": "../outputs/Q02_output.json",
+      "pipeline": [
+        {"$group":{"_id":{"season":"$season","constructorId":"$constructorId","constructorName":"$constructorName"},"totalEntries":{"$sum":1},"eligibleEntries":{"$sum":{"$cond":["$gridGainEligible",1,0]}},"totalPositionsGained":{"$sum":{"$cond":["$gridGainEligible","$positionsGained",0]}}}},
+        {"$project":{"_id":0,"season":"$_id.season","constructorId":"$_id.constructorId","constructorName":"$_id.constructorName","totalEntries":1,"eligibleEntries":1,"excludedEntries":{"$subtract":["$totalEntries","$eligibleEntries"]},"totalPositionsGained":1,"avgPositionsGained":{"$cond":[{"$gt":["$eligibleEntries",0]},{"$divide":["$totalPositionsGained","$eligibleEntries"]},null]},"rankEligible":{"$gte":["$eligibleEntries",30]}}},
+        {"$sort":{"season":1,"rankEligible":-1,"avgPositionsGained":-1,"constructorName":1}}
+      ],
+      "stage_order": ["Group all constructor-season entries, conditionally count eligible entries and sum only eligible grid-to-finish gains.", "Project eligible and excluded counts, guarded average and ranking eligibility.", "Sort by season, ranking eligibility and descending unrounded mean; name is only a tie-ordering key."],
+      "metrics": [{"name":"Average positions gained","numerator":"Sum of grid minus classified finish among eligible entries","denominator":"Count of gridGainEligible=true","unit":"positions/eligible entry"}],
+      "eligibility": "Finished or +N Lap(s) status, grid greater than zero, classified numeric finishing position. Ineligible entries are not treated as zero-gain observations in the mean.",
+      "ranking": "At least 30 eligible entries for a descriptive benchmark; exclude insufficient groups from ranking but keep the counts visible. Not significance testing."
+    },
+    {
+      "id": "Q03",
+      "business_problem": "BP02",
+      "collection": "race_results",
+      "title": "Constructor-wise technical disruption rates",
+      "output": "../outputs/Q03_output.json",
+      "pipeline": [
+        {"$group":{"_id":{"season":"$season","constructorId":"$constructorId","constructorName":"$constructorName"},"totalEntries":{"$sum":1},"technicalEntries":{"$sum":"$technicalFlag"}}},
+        {"$project":{"_id":0,"season":"$_id.season","constructorId":"$_id.constructorId","constructorName":"$_id.constructorName","totalEntries":1,"technicalEntries":1,"technicalDisruptionRate":{"$multiply":[{"$divide":["$technicalEntries","$totalEntries"]},100]},"rankEligible":{"$gte":["$totalEntries",40]}}},
+        {"$sort":{"season":1,"rankEligible":-1,"technicalDisruptionRate":-1,"constructorName":1}}
+      ],
+      "stage_order": ["Group all entries by constructor-season to preserve the denominator; sum technicalFlag.", "Project the percentage and ranking eligibility.", "Sort within season by eligibility and descending unrounded disruption rate; name is only a tie-ordering key, and tied rates are reported as ties."],
+      "metrics": [{"name":"Recorded technical-status disruption rate","numerator":"Sum of technicalFlag","denominator":"All recorded driver entries, including withdrawals where recorded","unit":"percent"}],
+      "ranking": "At least 40 entries. A single record changes a 40-entry group's rate by 2.5 percentage points. This limits very small denominator comparisons; it does not establish statistical significance."
+    },
+    {
+      "id": "Q04",
+      "business_problem": "BP02",
+      "collection": "race_results",
+      "title": "Frequency of recorded technical status categories",
+      "output": "../outputs/Q04_output.json",
+      "pipeline": [
+        {"$match":{"technicalFlag":1}},
+        {"$group":{"_id":"$status","totalOccurrences":{"$sum":1},"2022":{"$sum":{"$cond":[{"$eq":["$season",2022]},1,0]}},"2023":{"$sum":{"$cond":[{"$eq":["$season",2023]},1,0]}},"2024":{"$sum":{"$cond":[{"$eq":["$season",2024]},1,0]}}}},
+        {"$project":{"_id":0,"technicalIssue":"$_id","totalOccurrences":1,"2022":1,"2023":1,"2024":1}},
+        {"$sort":{"totalOccurrences":-1,"technicalIssue":1}}
+      ],
+      "stage_order": ["Filter to technicalFlag=1, excluding non-technical and ambiguous statuses.", "Group by exact recorded status label and count all occurrences and seasonal occurrences.", "Project a readable category and counts.", "Sort most frequent categories first."],
+      "metrics": [{"name":"Technical status frequency","numerator":"Count of recorded entries for each technical status","denominator":"Not applicable for count; share of technical events uses 76 total technical entries","unit":"entries"}],
+      "note": "Status labels are not independently established engineering root causes."
+    }
+  ]
+}
