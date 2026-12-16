@@ -1,0 +1,523 @@
+{
+  "usage": "For document queries, copy the JSON objects into Compass Documents > Filter, Project and Sort boxes. For aggregation queries, add each object as a stage in Compass Aggregations using JSON mode. No mongosh or JavaScript is required.",
+  "document_queries": [
+    {
+      "id": "Q01",
+      "title": "Find French customers aged 50 or more",
+      "collection": "customers",
+      "filter": {
+        "Geography": "France",
+        "Age": {
+          "$gte": 50
+        }
+      },
+      "project": {
+        "_id": 0,
+        "CustomerId": 1,
+        "Surname": 1,
+        "Geography": 1,
+        "Age": 1,
+        "AgeBand": 1
+      },
+      "sort": {
+        "Age": -1,
+        "CustomerId": 1
+      },
+      "explanation": "Filters customers by geography and age, returns selected fields only, sorts oldest first."
+    },
+    {
+      "id": "Q02",
+      "title": "Find churned banking profiles",
+      "collection": "accounts",
+      "filter": {
+        "Exited": 1
+      },
+      "project": {
+        "_id": 0,
+        "CustomerId": 1,
+        "CreditScore": 1,
+        "Balance": 1,
+        "Exited": 1
+      },
+      "sort": {
+        "Balance": -1
+      },
+      "expected_count": 2037,
+      "explanation": "Filters accounts where Exited is 1 and orders them by balance."
+    },
+    {
+      "id": "Q03",
+      "title": "Find inactive customers with 1 product",
+      "collection": "accounts",
+      "filter": {
+        "IsActiveMember": 0,
+        "NumOfProducts": 1
+      },
+      "project": {
+        "_id": 0,
+        "CustomerId": 1,
+        "NumOfProducts": 1,
+        "IsActiveMember": 1,
+        "Exited": 1
+      },
+      "sort": {
+        "CustomerId": 1
+      },
+      "explanation": "Uses two predicates, projection and sorting."
+    },
+    {
+      "id": "Q04",
+      "title": "Find customers in a specified age band",
+      "collection": "customers",
+      "filter": {
+        "AgeBand": "Under 35"
+      },
+      "project": {
+        "_id": 0,
+        "CustomerId": 1,
+        "Age": 1,
+        "AgeBand": 1,
+        "Geography": 1
+      },
+      "sort": {
+        "Age": 1
+      },
+      "explanation": "Tests the newly derived AgeBand field."
+    }
+  ],
+  "aggregation_queries": [
+    {
+      "id": "A01",
+      "title": "Count all customers",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$count": "total_customers"
+        }
+      ],
+      "expected_output": [
+        {
+          "total_customers": 10000
+        }
+      ],
+      "explanation": "Returns the total number of imported customer profiles."
+    },
+    {
+      "id": "A02",
+      "title": "Count all banking profiles",
+      "collection": "accounts",
+      "pipeline": [
+        {
+          "$count": "total_accounts"
+        }
+      ],
+      "expected_output": [
+        {
+          "total_accounts": 10000
+        }
+      ],
+      "explanation": "Returns the total number of banking profiles."
+    },
+    {
+      "id": "A03",
+      "title": "Count churn flags",
+      "collection": "accounts",
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$Exited",
+            "customers": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ],
+      "expected_output": [
+        {
+          "_id": 0,
+          "customers": 7963
+        },
+        {
+          "_id": 1,
+          "customers": 2037
+        }
+      ],
+      "explanation": "Shows that 2,037 of 10,000 observed customers have Exited=1."
+    },
+    {
+      "id": "A04",
+      "title": "Check duplicate customer identifiers",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$CustomerId",
+            "n": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$match": {
+            "n": {
+              "$gt": 1
+            }
+          }
+        },
+        {
+          "$count": "duplicated_customer_ids"
+        }
+      ],
+      "expected_output": [],
+      "explanation": "No output document means no duplicates. A zero-result pipeline does not emit a count document."
+    },
+    {
+      "id": "A05",
+      "title": "Check invalid customer values",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$match": {
+            "$or": [
+              {
+                "CustomerId": {
+                  "$exists": false
+                }
+              },
+              {
+                "Geography": {
+                  "$nin": [
+                    "France",
+                    "Germany",
+                    "Spain"
+                  ]
+                }
+              },
+              {
+                "Gender": {
+                  "$nin": [
+                    "Female",
+                    "Male"
+                  ]
+                }
+              },
+              {
+                "Age": {
+                  "$lt": 0
+                }
+              },
+              {
+                "Age": {
+                  "$gt": 120
+                }
+              },
+              {
+                "EstimatedSalary": {
+                  "$lt": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$count": "invalid_customers"
+        }
+      ],
+      "expected_output": [],
+      "explanation": "Screens specified missing, category and invalid-range conditions; zero matching results are represented by an empty aggregation output."
+    },
+    {
+      "id": "A06",
+      "title": "Find broken account references",
+      "collection": "accounts",
+      "pipeline": [
+        {
+          "$lookup": {
+            "from": "customers",
+            "localField": "CustomerId",
+            "foreignField": "CustomerId",
+            "as": "matchedCustomers"
+          }
+        },
+        {
+          "$match": {
+            "matchedCustomers": {
+              "$size": 0
+            }
+          }
+        },
+        {
+          "$count": "broken_references"
+        }
+      ],
+      "expected_output": [],
+      "explanation": "Tests for banking profiles whose CustomerId is not found in customers."
+    },
+    {
+      "id": "A07",
+      "title": "Join customer demographics with banking profile",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$lookup": {
+            "from": "accounts",
+            "localField": "CustomerId",
+            "foreignField": "CustomerId",
+            "as": "banking"
+          }
+        },
+        {
+          "$unwind": "$banking"
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "CustomerId": 1,
+            "Geography": 1,
+            "Gender": 1,
+            "Age": 1,
+            "Exited": "$banking.Exited",
+            "Balance": "$banking.Balance"
+          }
+        },
+        {
+          "$sort": {
+            "CustomerId": 1
+          }
+        },
+        {
+          "$limit": 5
+        }
+      ],
+      "explanation": "Relationship-aware $lookup joins the two collections on customer identifiers; the result combines geography, age, churn and balance in one view."
+    },
+    {
+      "id": "A08",
+      "title": "Churn by country (relationship-aware)",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$lookup": {
+            "from": "accounts",
+            "localField": "CustomerId",
+            "foreignField": "CustomerId",
+            "as": "banking"
+          }
+        },
+        {
+          "$unwind": "$banking"
+        },
+        {
+          "$group": {
+            "_id": "$Geography",
+            "total": {
+              "$sum": 1
+            },
+            "exited": {
+              "$sum": "$banking.Exited"
+            }
+          }
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "Geography": "$_id",
+            "total": 1,
+            "exited": 1,
+            "churnRatePct": {
+              "$round": [
+                {
+                  "$multiply": [
+                    {
+                      "$divide": [
+                        "$exited",
+                        "$total"
+                      ]
+                    },
+                    100
+                  ]
+                },
+                2
+              ]
+            }
+          }
+        },
+        {
+          "$sort": {
+            "Geography": 1
+          }
+        }
+      ],
+      "explanation": "Demonstrates a cross-collection group and a computed churn percentage; use observed pattern description rather than causation."
+    },
+    {
+      "id": "A09",
+      "title": "Check duplicate banking profile identifiers",
+      "collection": "accounts",
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$CustomerId",
+            "n": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$match": {
+            "n": {
+              "$gt": 1
+            }
+          }
+        },
+        {
+          "$count": "duplicated_account_ids"
+        }
+      ],
+      "expected_output": [],
+      "explanation": "Ensures at most one banking profile per customer in this exercise."
+    },
+    {
+      "id": "A10",
+      "title": "Find customers without a banking profile",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$lookup": {
+            "from": "accounts",
+            "localField": "CustomerId",
+            "foreignField": "CustomerId",
+            "as": "matchedAccounts"
+          }
+        },
+        {
+          "$match": {
+            "matchedAccounts": {
+              "$size": 0
+            }
+          }
+        },
+        {
+          "$count": "customers_without_accounts"
+        }
+      ],
+      "expected_output": [],
+      "explanation": "Checks the reverse direction of reference integrity."
+    },
+    {
+      "id": "A11",
+      "title": "Validate bank profile ranges and status flags",
+      "collection": "accounts",
+      "pipeline": [
+        {
+          "$match": {
+            "$or": [
+              {
+                "CustomerId": {
+                  "$exists": false
+                }
+              },
+              {
+                "CreditScore": {
+                  "$lt": 300
+                }
+              },
+              {
+                "CreditScore": {
+                  "$gt": 900
+                }
+              },
+              {
+                "Tenure": {
+                  "$lt": 0
+                }
+              },
+              {
+                "Tenure": {
+                  "$gt": 100
+                }
+              },
+              {
+                "Balance": {
+                  "$lt": 0
+                }
+              },
+              {
+                "NumOfProducts": {
+                  "$lt": 0
+                }
+              },
+              {
+                "HasCrCard": {
+                  "$nin": [
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "IsActiveMember": {
+                  "$nin": [
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "Exited": {
+                  "$nin": [
+                    0,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$count": "invalid_accounts"
+        }
+      ],
+      "expected_output": [],
+      "explanation": "Checks the original bank variables against documented ranges and binary domains."
+    },
+    {
+      "id": "A12",
+      "title": "Check numeric field BSON types in customers",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$project": {
+            "CustomerIdType": {
+              "$type": "$CustomerId"
+            },
+            "AgeType": {
+              "$type": "$Age"
+            },
+            "SalaryType": {
+              "$type": "$EstimatedSalary"
+            }
+          }
+        },
+        {
+          "$group": {
+            "_id": {
+              "customerId": "$CustomerIdType",
+              "age": "$AgeType",
+              "salary": "$SalaryType"
+            },
+            "n": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "explanation": "After Compass import, inspect the observed BSON numeric types. Types may be int, long, or double depending on import settings."
+    }
+  ]
+}
