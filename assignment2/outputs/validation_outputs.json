@@ -1,0 +1,143 @@
+{
+  "database": "f1_performance_analytics",
+  "evidence": "V01–V05 provided as Compass screenshots; V06–V07 reported by the student as No preview documents. Preview results are transcribed, not represented as exported full-run files. The complete Q01–Q04 exports separately reconcile counts, rates and source totals. To confirm validation checks over full collections, click Run in Compass and verify the same outputs.",
+  "checks": [
+    {
+      "id": "V01",
+      "collection": "constructors",
+      "title": "Count constructor identities",
+      "observed_output": [
+        {
+          "constructors": 12
+        }
+      ],
+      "expected_output": [
+        {
+          "constructors": 12
+        }
+      ],
+      "result": "Matches expected preview",
+      "evidence_type": "Student-supplied Compass screenshot"
+    },
+    {
+      "id": "V02",
+      "collection": "race_results",
+      "title": "Reconcile season counts and points",
+      "observed_output": [
+        {
+          "season": 2022,
+          "entries": 440,
+          "races": 22,
+          "points": 2242,
+          "technicalEntries": 37,
+          "eligibleGridGain": 357,
+          "top10": 220
+        },
+        {
+          "season": 2023,
+          "entries": 440,
+          "races": 22,
+          "points": 2242,
+          "technicalEntries": 24,
+          "eligibleGridGain": 361,
+          "top10": 220
+        },
+        {
+          "season": 2024,
+          "entries": 479,
+          "races": 24,
+          "points": 2443,
+          "technicalEntries": 15,
+          "eligibleGridGain": 416,
+          "top10": 240
+        }
+      ],
+      "expected_output": [
+        {
+          "season": 2022,
+          "entries": 440,
+          "races": 22,
+          "points": 2242,
+          "technicalEntries": 37,
+          "eligibleGridGain": 357,
+          "top10": 220
+        },
+        {
+          "season": 2023,
+          "entries": 440,
+          "races": 22,
+          "points": 2242,
+          "technicalEntries": 24,
+          "eligibleGridGain": 361,
+          "top10": 220
+        },
+        {
+          "season": 2024,
+          "entries": 479,
+          "races": 24,
+          "points": 2443,
+          "technicalEntries": 15,
+          "eligibleGridGain": 416,
+          "top10": 240
+        }
+      ],
+      "result": "Matches expected preview",
+      "evidence_type": "Student-supplied Compass screenshot"
+    },
+    {
+      "id": "V03",
+      "collection": "race_results",
+      "title": "Duplicate result and race-driver identifiers",
+      "observed_output": [
+        {
+          "duplicateResultIds": [],
+          "duplicateRaceDriver": []
+        }
+      ],
+      "expected_output": [
+        {
+          "duplicateResultIds": [],
+          "duplicateRaceDriver": []
+        }
+      ],
+      "result": "Matches expected preview",
+      "evidence_type": "Student-supplied Compass screenshot"
+    },
+    {
+      "id": "V04",
+      "collection": "race_results",
+      "title": "Incorrect constructor reference or copied team label",
+      "observed_output": [],
+      "expected_output": [],
+      "result": "Matches expected preview",
+      "evidence_type": "Student-supplied Compass screenshot"
+    },
+    {
+      "id": "V05",
+      "collection": "constructors",
+      "title": "Duplicate constructor identifiers",
+      "observed_output": [],
+      "expected_output": [],
+      "result": "Matches expected preview",
+      "evidence_type": "Student-supplied Compass screenshot"
+    },
+    {
+      "id": "V06",
+      "collection": "race_results",
+      "title": "Invalid required fields, types, ranges and categories",
+      "observed_output": [],
+      "expected_output": [],
+      "result": "Matches expected preview",
+      "evidence_type": "Student-reported Compass preview"
+    },
+    {
+      "id": "V07",
+      "collection": "race_results",
+      "title": "Derived fields and date-year consistency",
+      "observed_output": [],
+      "expected_output": [],
+      "result": "Matches expected preview",
+      "evidence_type": "Student-reported Compass preview"
+    }
+  ]
+}
