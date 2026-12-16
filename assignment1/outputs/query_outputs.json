@@ -1,0 +1,77 @@
+{
+  "database": "bank_customer_churn",
+  "results": [
+    {
+      "id": "A03",
+      "output": [
+        {
+          "_id": 0,
+          "customers": 7963
+        },
+        {
+          "_id": 1,
+          "customers": 2037
+        }
+      ],
+      "interpretation": "20.37% exited.",
+      "evidence": "Student-reported output"
+    },
+    {
+      "id": "A07",
+      "returned_documents": 5,
+      "interpretation": "Lookup joins customer demographics and banking profiles by CustomerId.",
+      "evidence": "Student screenshot and reported count"
+    },
+    {
+      "id": "A08",
+      "returned_documents": 3,
+      "output": [
+        {
+          "Geography": "France",
+          "total": 5014,
+          "exited": 810,
+          "churnRatePct": 16.15
+        },
+        {
+          "Geography": "Germany",
+          "total": 2509,
+          "exited": 814,
+          "churnRatePct": 32.44
+        },
+        {
+          "Geography": "Spain",
+          "total": 2477,
+          "exited": 413,
+          "churnRatePct": 16.67
+        }
+      ],
+      "interpretation": "Germany has the highest observed churn rate; this does not establish causality.",
+      "evidence": "Transcribed from screenshot"
+    },
+    {
+      "id": "Q01",
+      "returned_documents": 656,
+      "export": "Q01_results.json",
+      "interpretation": "French customers aged at least 50, sorted by descending age and ascending ID within ties."
+    },
+    {
+      "id": "Q02",
+      "returned_documents": 2037,
+      "export": "Q02_results.json",
+      "interpretation": "Exited customers sorted by descending balance."
+    },
+    {
+      "id": "Q03",
+      "returned_documents": 2521,
+      "export": "Q03_results.json",
+      "interpretation": "Inactive customers holding one product."
+    },
+    {
+      "id": "Q04",
+      "returned_documents": 3679,
+      "export": "Q04_results.json",
+      "interpretation": "Customers in the Under 35 age band."
+    }
+  ],
+  "note": "Q01-Q04 counts are from Compass JSON exports. A07 and A08 evidence was provided as screenshots; these summaries are not raw exports."
+}

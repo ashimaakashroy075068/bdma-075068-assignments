@@ -1,0 +1,12222 @@
+[{
+  "CustomerId": 15757408,
+  "CreditScore": 655,
+  "Balance": 250898.09,
+  "Exited": 1
+},
+{
+  "CustomerId": 15715622,
+  "CreditScore": 583,
+  "Balance": 238387.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15714241,
+  "CreditScore": 749,
+  "Balance": 222267.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15586674,
+  "CreditScore": 663,
+  "Balance": 216109.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15594408,
+  "CreditScore": 584,
+  "Balance": 213146.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15671256,
+  "CreditScore": 850,
+  "Balance": 211774.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15736420,
+  "CreditScore": 596,
+  "Balance": 210433.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15721658,
+  "CreditScore": 672,
+  "Balance": 209767.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578671,
+  "CreditScore": 706,
+  "Balance": 209490.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15709920,
+  "CreditScore": 479,
+  "Balance": 208165.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15769412,
+  "CreditScore": 684,
+  "Balance": 207034.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784180,
+  "CreditScore": 564,
+  "Balance": 206329.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15607275,
+  "CreditScore": 850,
+  "Balance": 206014.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15673020,
+  "CreditScore": 678,
+  "Balance": 204510.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588670,
+  "CreditScore": 705,
+  "Balance": 203715.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15620756,
+  "CreditScore": 747,
+  "Balance": 202904.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689514,
+  "CreditScore": 625,
+  "Balance": 201696.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15793688,
+  "CreditScore": 669,
+  "Balance": 201009.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776545,
+  "CreditScore": 682,
+  "Balance": 200724.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648489,
+  "CreditScore": 487,
+  "Balance": 199689.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15725665,
+  "CreditScore": 679,
+  "Balance": 198546.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15599329,
+  "CreditScore": 697,
+  "Balance": 195238.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15617065,
+  "CreditScore": 650,
+  "Balance": 194532.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15696852,
+  "CreditScore": 803,
+  "Balance": 192122.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15688409,
+  "CreditScore": 742,
+  "Balance": 191864.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606115,
+  "CreditScore": 510,
+  "Balance": 191665.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785373,
+  "CreditScore": 717,
+  "Balance": 190305.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807663,
+  "CreditScore": 667,
+  "Balance": 190227.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15638989,
+  "CreditScore": 711,
+  "Balance": 190066.54,
+  "Exited": 1
+},
+{
+  "CustomerId": 15567860,
+  "CreditScore": 581,
+  "Balance": 189318.16,
+  "Exited": 1
+},
+{
+  "CustomerId": 15616530,
+  "CreditScore": 638,
+  "Balance": 188455.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713370,
+  "CreditScore": 657,
+  "Balance": 188241.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593425,
+  "CreditScore": 662,
+  "Balance": 187997.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15811588,
+  "CreditScore": 664,
+  "Balance": 187602.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789560,
+  "CreditScore": 668,
+  "Balance": 187534.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15740442,
+  "CreditScore": 603,
+  "Balance": 186825.57,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768367,
+  "CreditScore": 781,
+  "Balance": 186558.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771668,
+  "CreditScore": 578,
+  "Balance": 185966.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592229,
+  "CreditScore": 713,
+  "Balance": 185891.54,
+  "Exited": 1
+},
+{
+  "CustomerId": 15721460,
+  "CreditScore": 678,
+  "Balance": 185648.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15626787,
+  "CreditScore": 698,
+  "Balance": 185078.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15747503,
+  "CreditScore": 705,
+  "Balance": 184552.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15714391,
+  "CreditScore": 563,
+  "Balance": 183572.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15594391,
+  "CreditScore": 770,
+  "Balance": 183555.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15767729,
+  "CreditScore": 646,
+  "Balance": 182876.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15779182,
+  "CreditScore": 790,
+  "Balance": 182364.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15697441,
+  "CreditScore": 485,
+  "Balance": 182123.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636592,
+  "CreditScore": 651,
+  "Balance": 181821.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801559,
+  "CreditScore": 693,
+  "Balance": 181461.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664897,
+  "CreditScore": 682,
+  "Balance": 181166.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15678034,
+  "CreditScore": 811,
+  "Balance": 180226.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774151,
+  "CreditScore": 614,
+  "Balance": 179915.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588859,
+  "CreditScore": 496,
+  "Balance": 179356.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15600337,
+  "CreditScore": 661,
+  "Balance": 178820.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15795224,
+  "CreditScore": 760,
+  "Balance": 178585.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664339,
+  "CreditScore": 775,
+  "Balance": 178144.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694200,
+  "CreditScore": 693,
+  "Balance": 178111.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15575935,
+  "CreditScore": 673,
+  "Balance": 178058.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727177,
+  "CreditScore": 557,
+  "Balance": 177822.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592925,
+  "CreditScore": 711,
+  "Balance": 177626.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609824,
+  "CreditScore": 794,
+  "Balance": 176845.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15757867,
+  "CreditScore": 570,
+  "Balance": 176173.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804142,
+  "CreditScore": 670,
+  "Balance": 175575.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791944,
+  "CreditScore": 697,
+  "Balance": 175464.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15633352,
+  "CreditScore": 628,
+  "Balance": 175443.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15777459,
+  "CreditScore": 619,
+  "Balance": 175406.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15726494,
+  "CreditScore": 481,
+  "Balance": 175303.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701301,
+  "CreditScore": 646,
+  "Balance": 175159.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15706005,
+  "CreditScore": 674,
+  "Balance": 174701.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642824,
+  "CreditScore": 826,
+  "Balance": 174506.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743817,
+  "CreditScore": 621,
+  "Balance": 174126.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654562,
+  "CreditScore": 850,
+  "Balance": 174088.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15678146,
+  "CreditScore": 668,
+  "Balance": 173962.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654673,
+  "CreditScore": 625,
+  "Balance": 173434.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15715047,
+  "CreditScore": 640,
+  "Balance": 172478.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15809100,
+  "CreditScore": 548,
+  "Balance": 172448.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761168,
+  "CreditScore": 478,
+  "Balance": 171913.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15576065,
+  "CreditScore": 731,
+  "Balance": 171325.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796993,
+  "CreditScore": 741,
+  "Balance": 171236.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15601569,
+  "CreditScore": 598,
+  "Balance": 171178.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15674922,
+  "CreditScore": 710,
+  "Balance": 171137.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648075,
+  "CreditScore": 686,
+  "Balance": 170935.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15756804,
+  "CreditScore": 636,
+  "Balance": 170833.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15722010,
+  "CreditScore": 621,
+  "Balance": 170491.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15671769,
+  "CreditScore": 624,
+  "Balance": 170252.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727197,
+  "CreditScore": 576,
+  "Balance": 170228.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585865,
+  "CreditScore": 673,
+  "Balance": 170061.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672374,
+  "CreditScore": 672,
+  "Balance": 170008.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15610686,
+  "CreditScore": 850,
+  "Balance": 169832.57,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689786,
+  "CreditScore": 850,
+  "Balance": 169743.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791279,
+  "CreditScore": 701,
+  "Balance": 169742.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15740104,
+  "CreditScore": 425,
+  "Balance": 169649.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704442,
+  "CreditScore": 672,
+  "Balance": 169406.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648967,
+  "CreditScore": 698,
+  "Balance": 169362.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15705953,
+  "CreditScore": 721,
+  "Balance": 169312.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15762716,
+  "CreditScore": 762,
+  "Balance": 168920.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15580148,
+  "CreditScore": 750,
+  "Balance": 168286.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15650538,
+  "CreditScore": 445,
+  "Balance": 168286.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15681206,
+  "CreditScore": 722,
+  "Balance": 168197.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657829,
+  "CreditScore": 806,
+  "Balance": 168078.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755638,
+  "CreditScore": 673,
+  "Balance": 168069.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796813,
+  "CreditScore": 493,
+  "Balance": 167831.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15619972,
+  "CreditScore": 807,
+  "Balance": 167664.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15728963,
+  "CreditScore": 617,
+  "Balance": 167273.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585580,
+  "CreditScore": 796,
+  "Balance": 167194.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15702541,
+  "CreditScore": 551,
+  "Balance": 166968.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796313,
+  "CreditScore": 662,
+  "Balance": 166909.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807269,
+  "CreditScore": 690,
+  "Balance": 166522.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15757759,
+  "CreditScore": 807,
+  "Balance": 165969.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605020,
+  "CreditScore": 651,
+  "Balance": 165901.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15799859,
+  "CreditScore": 704,
+  "Balance": 165438.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15604093,
+  "CreditScore": 546,
+  "Balance": 165363.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588944,
+  "CreditScore": 456,
+  "Balance": 165350.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585985,
+  "CreditScore": 746,
+  "Balance": 165282.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636624,
+  "CreditScore": 805,
+  "Balance": 165272.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15815271,
+  "CreditScore": 755,
+  "Balance": 165048.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15815490,
+  "CreditScore": 670,
+  "Balance": 164948.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15764604,
+  "CreditScore": 586,
+  "Balance": 164769.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15697997,
+  "CreditScore": 602,
+  "Balance": 164704.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603554,
+  "CreditScore": 513,
+  "Balance": 164649.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15632118,
+  "CreditScore": 698,
+  "Balance": 164450.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15679551,
+  "CreditScore": 504,
+  "Balance": 163764.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761497,
+  "CreditScore": 713,
+  "Balance": 163760.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743293,
+  "CreditScore": 651,
+  "Balance": 163700.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738501,
+  "CreditScore": 601,
+  "Balance": 163630.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15679249,
+  "CreditScore": 351,
+  "Balance": 163146.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15692575,
+  "CreditScore": 760,
+  "Balance": 162888.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662243,
+  "CreditScore": 559,
+  "Balance": 162702.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15639946,
+  "CreditScore": 597,
+  "Balance": 162532.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15637476,
+  "CreditScore": 683,
+  "Balance": 162448.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15653776,
+  "CreditScore": 720,
+  "Balance": 162082.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737071,
+  "CreditScore": 639,
+  "Balance": 162039.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15576935,
+  "CreditScore": 743,
+  "Balance": 161807.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15803750,
+  "CreditScore": 750,
+  "Balance": 161801.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15625426,
+  "CreditScore": 754,
+  "Balance": 161608.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15763029,
+  "CreditScore": 612,
+  "Balance": 161450.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15803947,
+  "CreditScore": 757,
+  "Balance": 161378.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690169,
+  "CreditScore": 645,
+  "Balance": 161171.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776936,
+  "CreditScore": 475,
+  "Balance": 160818.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15619304,
+  "CreditScore": 502,
+  "Balance": 159660.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15682600,
+  "CreditScore": 620,
+  "Balance": 159492.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629244,
+  "CreditScore": 635,
+  "Balance": 159453.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684196,
+  "CreditScore": 627,
+  "Balance": 159441.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15675854,
+  "CreditScore": 573,
+  "Balance": 159304.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15708265,
+  "CreditScore": 581,
+  "Balance": 159203.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15571586,
+  "CreditScore": 524,
+  "Balance": 159035.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774250,
+  "CreditScore": 532,
+  "Balance": 159024.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15762277,
+  "CreditScore": 710,
+  "Balance": 158623.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609758,
+  "CreditScore": 537,
+  "Balance": 158621.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15639077,
+  "CreditScore": 622,
+  "Balance": 158584.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596800,
+  "CreditScore": 779,
+  "Balance": 158456.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15759067,
+  "CreditScore": 537,
+  "Balance": 158411.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15574213,
+  "CreditScore": 789,
+  "Balance": 158271.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15726791,
+  "CreditScore": 637,
+  "Balance": 157929.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15753549,
+  "CreditScore": 669,
+  "Balance": 157848.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669253,
+  "CreditScore": 754,
+  "Balance": 157691.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15633930,
+  "CreditScore": 648,
+  "Balance": 157559.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591047,
+  "CreditScore": 519,
+  "Balance": 157296.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694444,
+  "CreditScore": 648,
+  "Balance": 157138.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15705009,
+  "CreditScore": 649,
+  "Balance": 156974.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629094,
+  "CreditScore": 528,
+  "Balance": 156948.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593283,
+  "CreditScore": 705,
+  "Balance": 156848.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593795,
+  "CreditScore": 516,
+  "Balance": 156674.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745250,
+  "CreditScore": 850,
+  "Balance": 156652.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15660429,
+  "CreditScore": 665,
+  "Balance": 156371.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596992,
+  "CreditScore": 482,
+  "Balance": 156353.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15744942,
+  "CreditScore": 638,
+  "Balance": 155828.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804962,
+  "CreditScore": 606,
+  "Balance": 155655.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603465,
+  "CreditScore": 665,
+  "Balance": 155447.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641413,
+  "CreditScore": 587,
+  "Balance": 155393.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15624388,
+  "CreditScore": 649,
+  "Balance": 155393.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15621611,
+  "CreditScore": 742,
+  "Balance": 155196.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627995,
+  "CreditScore": 756,
+  "Balance": 155143.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775318,
+  "CreditScore": 590,
+  "Balance": 154962.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15719991,
+  "CreditScore": 727,
+  "Balance": 154733.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15675380,
+  "CreditScore": 573,
+  "Balance": 154669.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15729771,
+  "CreditScore": 799,
+  "Balance": 154586.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654390,
+  "CreditScore": 640,
+  "Balance": 154575.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609618,
+  "CreditScore": 721,
+  "Balance": 154475.54,
+  "Exited": 1
+},
+{
+  "CustomerId": 15622631,
+  "CreditScore": 588,
+  "Balance": 154409.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15631070,
+  "CreditScore": 667,
+  "Balance": 154393.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15778418,
+  "CreditScore": 637,
+  "Balance": 154309.67,
+  "Exited": 1
+},
+{
+  "CustomerId": 15597709,
+  "CreditScore": 602,
+  "Balance": 154121.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15673238,
+  "CreditScore": 517,
+  "Balance": 154110.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772337,
+  "CreditScore": 723,
+  "Balance": 153855.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15580701,
+  "CreditScore": 712,
+  "Balance": 153819.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15798256,
+  "CreditScore": 558,
+  "Balance": 153697.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593178,
+  "CreditScore": 568,
+  "Balance": 153610.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569098,
+  "CreditScore": 627,
+  "Balance": 153548.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694376,
+  "CreditScore": 705,
+  "Balance": 153469.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677317,
+  "CreditScore": 570,
+  "Balance": 153040.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15653849,
+  "CreditScore": 572,
+  "Balance": 152827.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15568963,
+  "CreditScore": 674,
+  "Balance": 152797.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15619343,
+  "CreditScore": 561,
+  "Balance": 152759,
+  "Exited": 1
+},
+{
+  "CustomerId": 15685372,
+  "CreditScore": 350,
+  "Balance": 152677.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627360,
+  "CreditScore": 432,
+  "Balance": 152603.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15734008,
+  "CreditScore": 727,
+  "Balance": 152581.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782736,
+  "CreditScore": 573,
+  "Balance": 152522.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15645200,
+  "CreditScore": 581,
+  "Balance": 152508.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15739972,
+  "CreditScore": 650,
+  "Balance": 152367.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792228,
+  "CreditScore": 748,
+  "Balance": 152335.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15602735,
+  "CreditScore": 692,
+  "Balance": 152296.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15692744,
+  "CreditScore": 512,
+  "Balance": 152169.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606397,
+  "CreditScore": 577,
+  "Balance": 152086.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15675794,
+  "CreditScore": 645,
+  "Balance": 152076.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672754,
+  "CreditScore": 498,
+  "Balance": 152039.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15702571,
+  "CreditScore": 778,
+  "Balance": 151958.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771409,
+  "CreditScore": 586,
+  "Balance": 151933.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15613749,
+  "CreditScore": 569,
+  "Balance": 151839.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15571415,
+  "CreditScore": 805,
+  "Balance": 151802.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15757541,
+  "CreditScore": 778,
+  "Balance": 151772.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713440,
+  "CreditScore": 519,
+  "Balance": 151701.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15793478,
+  "CreditScore": 593,
+  "Balance": 151391.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720511,
+  "CreditScore": 547,
+  "Balance": 151191.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15696674,
+  "CreditScore": 643,
+  "Balance": 150842.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789611,
+  "CreditScore": 568,
+  "Balance": 150836.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15712813,
+  "CreditScore": 520,
+  "Balance": 150805.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771442,
+  "CreditScore": 633,
+  "Balance": 150578,
+  "Exited": 1
+},
+{
+  "CustomerId": 15769353,
+  "CreditScore": 550,
+  "Balance": 150490.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669301,
+  "CreditScore": 778,
+  "Balance": 150358.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15699415,
+  "CreditScore": 618,
+  "Balance": 150213.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15618703,
+  "CreditScore": 663,
+  "Balance": 150200.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15742798,
+  "CreditScore": 829,
+  "Balance": 150126.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15600975,
+  "CreditScore": 556,
+  "Balance": 150005.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15683625,
+  "CreditScore": 703,
+  "Balance": 149762.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654456,
+  "CreditScore": 511,
+  "Balance": 149726.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15781272,
+  "CreditScore": 669,
+  "Balance": 149713.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623210,
+  "CreditScore": 484,
+  "Balance": 149349.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15728224,
+  "CreditScore": 710,
+  "Balance": 149155.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768451,
+  "CreditScore": 739,
+  "Balance": 149131.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15781598,
+  "CreditScore": 756,
+  "Balance": 149049.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694821,
+  "CreditScore": 765,
+  "Balance": 148962.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588419,
+  "CreditScore": 651,
+  "Balance": 148962.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15752507,
+  "CreditScore": 769,
+  "Balance": 148846.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605059,
+  "CreditScore": 576,
+  "Balance": 148843.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15655360,
+  "CreditScore": 782,
+  "Balance": 148666.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772559,
+  "CreditScore": 790,
+  "Balance": 148636.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15668575,
+  "CreditScore": 626,
+  "Balance": 148610.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15728838,
+  "CreditScore": 578,
+  "Balance": 148600.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15759874,
+  "CreditScore": 532,
+  "Balance": 148595.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663441,
+  "CreditScore": 700,
+  "Balance": 148571.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782688,
+  "CreditScore": 625,
+  "Balance": 148507.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15686835,
+  "CreditScore": 738,
+  "Balance": 148384.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15647292,
+  "CreditScore": 697,
+  "Balance": 148368.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15632503,
+  "CreditScore": 563,
+  "Balance": 148326.09,
+  "Exited": 1
+},
+{
+  "CustomerId": 15788556,
+  "CreditScore": 683,
+  "Balance": 148283.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15751748,
+  "CreditScore": 666,
+  "Balance": 148222.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15638882,
+  "CreditScore": 710,
+  "Balance": 148214.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15573628,
+  "CreditScore": 751,
+  "Balance": 148074.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629575,
+  "CreditScore": 717,
+  "Balance": 148061.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713845,
+  "CreditScore": 688,
+  "Balance": 148045.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657342,
+  "CreditScore": 850,
+  "Balance": 147972.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711843,
+  "CreditScore": 613,
+  "Balance": 147856.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15666270,
+  "CreditScore": 676,
+  "Balance": 147803.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651823,
+  "CreditScore": 590,
+  "Balance": 147751.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15730287,
+  "CreditScore": 679,
+  "Balance": 147726.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15692106,
+  "CreditScore": 606,
+  "Balance": 147386.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15650424,
+  "CreditScore": 641,
+  "Balance": 147341.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15645371,
+  "CreditScore": 613,
+  "Balance": 147262.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15670646,
+  "CreditScore": 499,
+  "Balance": 147187.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662736,
+  "CreditScore": 559,
+  "Balance": 147069.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743532,
+  "CreditScore": 704,
+  "Balance": 147004.34,
+  "Exited": 1
+},
+{
+  "CustomerId": 15614168,
+  "CreditScore": 792,
+  "Balance": 146710.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776494,
+  "CreditScore": 754,
+  "Balance": 146622.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727384,
+  "CreditScore": 705,
+  "Balance": 146547.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15673971,
+  "CreditScore": 655,
+  "Balance": 146498.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732281,
+  "CreditScore": 680,
+  "Balance": 146422.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15766826,
+  "CreditScore": 824,
+  "Balance": 146266,
+  "Exited": 1
+},
+{
+  "CustomerId": 15573171,
+  "CreditScore": 695,
+  "Balance": 146202.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15633608,
+  "CreditScore": 641,
+  "Balance": 146193.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15809178,
+  "CreditScore": 569,
+  "Balance": 146100.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15779947,
+  "CreditScore": 363,
+  "Balance": 146098.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15787693,
+  "CreditScore": 559,
+  "Balance": 145874.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605072,
+  "CreditScore": 638,
+  "Balance": 145860.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15780989,
+  "CreditScore": 579,
+  "Balance": 145843.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636089,
+  "CreditScore": 678,
+  "Balance": 145751.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15639278,
+  "CreditScore": 580,
+  "Balance": 145387.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15707567,
+  "CreditScore": 732,
+  "Balance": 145338.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629273,
+  "CreditScore": 638,
+  "Balance": 145177.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743245,
+  "CreditScore": 624,
+  "Balance": 145155.37,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796111,
+  "CreditScore": 708,
+  "Balance": 145151.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15760294,
+  "CreditScore": 512,
+  "Balance": 145150.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15762169,
+  "CreditScore": 556,
+  "Balance": 145018.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15626147,
+  "CreditScore": 608,
+  "Balance": 144976.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640521,
+  "CreditScore": 552,
+  "Balance": 144962.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15717984,
+  "CreditScore": 477,
+  "Balance": 144900.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15800746,
+  "CreditScore": 674,
+  "Balance": 144889.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664668,
+  "CreditScore": 534,
+  "Balance": 144801.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15756321,
+  "CreditScore": 612,
+  "Balance": 144772.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596870,
+  "CreditScore": 749,
+  "Balance": 144768.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796334,
+  "CreditScore": 558,
+  "Balance": 144757.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15788068,
+  "CreditScore": 743,
+  "Balance": 144677.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15788291,
+  "CreditScore": 713,
+  "Balance": 144606.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15589793,
+  "CreditScore": 604,
+  "Balance": 144453.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672144,
+  "CreditScore": 667,
+  "Balance": 144432.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15571193,
+  "CreditScore": 579,
+  "Balance": 144386.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15590810,
+  "CreditScore": 638,
+  "Balance": 144326.09,
+  "Exited": 1
+},
+{
+  "CustomerId": 15601594,
+  "CreditScore": 698,
+  "Balance": 144237.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606273,
+  "CreditScore": 616,
+  "Balance": 144235.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642530,
+  "CreditScore": 706,
+  "Balance": 144090.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15567778,
+  "CreditScore": 690,
+  "Balance": 144027.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801904,
+  "CreditScore": 677,
+  "Balance": 143988,
+  "Exited": 1
+},
+{
+  "CustomerId": 15671655,
+  "CreditScore": 763,
+  "Balance": 143966.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15703541,
+  "CreditScore": 772,
+  "Balance": 143930.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15607314,
+  "CreditScore": 536,
+  "Balance": 143923.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704763,
+  "CreditScore": 523,
+  "Balance": 143903.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15788723,
+  "CreditScore": 599,
+  "Balance": 143888.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761018,
+  "CreditScore": 581,
+  "Balance": 143829.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15584620,
+  "CreditScore": 850,
+  "Balance": 143644.16,
+  "Exited": 1
+},
+{
+  "CustomerId": 15744873,
+  "CreditScore": 657,
+  "Balance": 143595.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15692416,
+  "CreditScore": 358,
+  "Balance": 143542.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15700627,
+  "CreditScore": 637,
+  "Balance": 143500.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15668323,
+  "CreditScore": 678,
+  "Balance": 143443.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566253,
+  "CreditScore": 580,
+  "Balance": 143391.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774936,
+  "CreditScore": 543,
+  "Balance": 143350.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636330,
+  "CreditScore": 588,
+  "Balance": 143279.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15805260,
+  "CreditScore": 705,
+  "Balance": 143249.67,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596013,
+  "CreditScore": 694,
+  "Balance": 143212.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663161,
+  "CreditScore": 680,
+  "Balance": 143139.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720636,
+  "CreditScore": 628,
+  "Balance": 143054.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570087,
+  "CreditScore": 664,
+  "Balance": 142989.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583863,
+  "CreditScore": 681,
+  "Balance": 142946.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635660,
+  "CreditScore": 612,
+  "Balance": 142910.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658475,
+  "CreditScore": 834,
+  "Balance": 142882.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15793307,
+  "CreditScore": 724,
+  "Balance": 142880.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15740527,
+  "CreditScore": 766,
+  "Balance": 142724.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15698902,
+  "CreditScore": 547,
+  "Balance": 142703.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15673439,
+  "CreditScore": 646,
+  "Balance": 142644.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791674,
+  "CreditScore": 846,
+  "Balance": 142388.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15685290,
+  "CreditScore": 595,
+  "Balance": 142360.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797900,
+  "CreditScore": 517,
+  "Balance": 142147.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664270,
+  "CreditScore": 692,
+  "Balance": 142084.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727353,
+  "CreditScore": 650,
+  "Balance": 142028.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15573077,
+  "CreditScore": 620,
+  "Balance": 141825.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15760865,
+  "CreditScore": 754,
+  "Balance": 141819.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15691287,
+  "CreditScore": 675,
+  "Balance": 141816.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15611729,
+  "CreditScore": 703,
+  "Balance": 141559.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566988,
+  "CreditScore": 656,
+  "Balance": 141535.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15650442,
+  "CreditScore": 644,
+  "Balance": 141528.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578045,
+  "CreditScore": 538,
+  "Balance": 141434.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15673591,
+  "CreditScore": 842,
+  "Balance": 141252.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15805303,
+  "CreditScore": 661,
+  "Balance": 141136.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591986,
+  "CreditScore": 621,
+  "Balance": 141078.37,
+  "Exited": 1
+},
+{
+  "CustomerId": 15686463,
+  "CreditScore": 626,
+  "Balance": 141074.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15787255,
+  "CreditScore": 650,
+  "Balance": 140891.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15766575,
+  "CreditScore": 612,
+  "Balance": 140745.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15709994,
+  "CreditScore": 658,
+  "Balance": 140596.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15679410,
+  "CreditScore": 729,
+  "Balance": 140549.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15586264,
+  "CreditScore": 572,
+  "Balance": 140431.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15630617,
+  "CreditScore": 727,
+  "Balance": 140418.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15618562,
+  "CreditScore": 618,
+  "Balance": 140306.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15621550,
+  "CreditScore": 535,
+  "Balance": 140292.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605000,
+  "CreditScore": 550,
+  "Balance": 140278.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15598744,
+  "CreditScore": 576,
+  "Balance": 140273.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606944,
+  "CreditScore": 645,
+  "Balance": 140121.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776596,
+  "CreditScore": 730,
+  "Balance": 140094.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672056,
+  "CreditScore": 710,
+  "Balance": 140080.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15613048,
+  "CreditScore": 648,
+  "Balance": 139973.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648681,
+  "CreditScore": 747,
+  "Balance": 139914.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737832,
+  "CreditScore": 771,
+  "Balance": 139825.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15624510,
+  "CreditScore": 696,
+  "Balance": 139781.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713975,
+  "CreditScore": 565,
+  "Balance": 139756.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15763683,
+  "CreditScore": 678,
+  "Balance": 139626.01,
+  "Exited": 1
+},
+{
+  "CustomerId": 15749068,
+  "CreditScore": 632,
+  "Balance": 139625.34,
+  "Exited": 1
+},
+{
+  "CustomerId": 15753174,
+  "CreditScore": 571,
+  "Balance": 139592.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640034,
+  "CreditScore": 551,
+  "Balance": 139561.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15628767,
+  "CreditScore": 608,
+  "Balance": 139529.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15696989,
+  "CreditScore": 469,
+  "Balance": 139493.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15766683,
+  "CreditScore": 549,
+  "Balance": 139422.37,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694408,
+  "CreditScore": 749,
+  "Balance": 139290.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635396,
+  "CreditScore": 738,
+  "Balance": 139106.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791513,
+  "CreditScore": 647,
+  "Balance": 138937.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713463,
+  "CreditScore": 645,
+  "Balance": 138881.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15680449,
+  "CreditScore": 431,
+  "Balance": 138843.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643024,
+  "CreditScore": 479,
+  "Balance": 138718.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15611058,
+  "CreditScore": 702,
+  "Balance": 138597.54,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804797,
+  "CreditScore": 443,
+  "Balance": 138547.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15808386,
+  "CreditScore": 721,
+  "Balance": 138523.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801169,
+  "CreditScore": 764,
+  "Balance": 138341.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15795990,
+  "CreditScore": 722,
+  "Balance": 138311.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15809286,
+  "CreditScore": 631,
+  "Balance": 138292.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15616213,
+  "CreditScore": 555,
+  "Balance": 138214.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583371,
+  "CreditScore": 632,
+  "Balance": 138207.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582033,
+  "CreditScore": 753,
+  "Balance": 138076.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15644994,
+  "CreditScore": 714,
+  "Balance": 137986.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15597602,
+  "CreditScore": 619,
+  "Balance": 137946.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684669,
+  "CreditScore": 567,
+  "Balance": 137891.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612103,
+  "CreditScore": 627,
+  "Balance": 137852.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566563,
+  "CreditScore": 777,
+  "Balance": 137851.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771573,
+  "CreditScore": 637,
+  "Balance": 137843.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570932,
+  "CreditScore": 666,
+  "Balance": 137780.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743498,
+  "CreditScore": 532,
+  "Balance": 137755.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609998,
+  "CreditScore": 700,
+  "Balance": 137648.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797329,
+  "CreditScore": 626,
+  "Balance": 137638.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806389,
+  "CreditScore": 549,
+  "Balance": 137592.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761294,
+  "CreditScore": 667,
+  "Balance": 137464.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591169,
+  "CreditScore": 788,
+  "Balance": 137455.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15757811,
+  "CreditScore": 732,
+  "Balance": 137453.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785024,
+  "CreditScore": 629,
+  "Balance": 137409.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724161,
+  "CreditScore": 644,
+  "Balance": 137285.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661723,
+  "CreditScore": 667,
+  "Balance": 137260.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15680517,
+  "CreditScore": 769,
+  "Balance": 137239.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15787907,
+  "CreditScore": 719,
+  "Balance": 137227.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768163,
+  "CreditScore": 655,
+  "Balance": 137145.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690829,
+  "CreditScore": 430,
+  "Balance": 137115.16,
+  "Exited": 1
+},
+{
+  "CustomerId": 15773972,
+  "CreditScore": 614,
+  "Balance": 137104.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608344,
+  "CreditScore": 749,
+  "Balance": 137059.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15655436,
+  "CreditScore": 839,
+  "Balance": 136911.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15759066,
+  "CreditScore": 483,
+  "Balance": 136836.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15665180,
+  "CreditScore": 616,
+  "Balance": 136789.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15679818,
+  "CreditScore": 636,
+  "Balance": 136709.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664615,
+  "CreditScore": 689,
+  "Balance": 136650.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772650,
+  "CreditScore": 732,
+  "Balance": 136576.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15676242,
+  "CreditScore": 632,
+  "Balance": 136556.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15746515,
+  "CreditScore": 750,
+  "Balance": 136492.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658889,
+  "CreditScore": 689,
+  "Balance": 136444.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15621083,
+  "CreditScore": 698,
+  "Balance": 136325.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15693764,
+  "CreditScore": 663,
+  "Balance": 136298.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15802741,
+  "CreditScore": 625,
+  "Balance": 136294.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15682048,
+  "CreditScore": 605,
+  "Balance": 136188.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569976,
+  "CreditScore": 754,
+  "Balance": 136186.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768137,
+  "CreditScore": 667,
+  "Balance": 136100.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15752294,
+  "CreditScore": 582,
+  "Balance": 135979.01,
+  "Exited": 1
+},
+{
+  "CustomerId": 15646372,
+  "CreditScore": 616,
+  "Balance": 135842.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583392,
+  "CreditScore": 747,
+  "Balance": 135776.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710315,
+  "CreditScore": 529,
+  "Balance": 135759.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710034,
+  "CreditScore": 637,
+  "Balance": 135645.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669899,
+  "CreditScore": 755,
+  "Balance": 135643,
+  "Exited": 1
+},
+{
+  "CustomerId": 15730759,
+  "CreditScore": 561,
+  "Balance": 135637,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771942,
+  "CreditScore": 528,
+  "Balance": 135555.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15660316,
+  "CreditScore": 420,
+  "Balance": 135549.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663410,
+  "CreditScore": 771,
+  "Balance": 135506.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593969,
+  "CreditScore": 630,
+  "Balance": 135483.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15809837,
+  "CreditScore": 430,
+  "Balance": 135392.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772412,
+  "CreditScore": 554,
+  "Balance": 135370.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15769064,
+  "CreditScore": 537,
+  "Balance": 135309.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640078,
+  "CreditScore": 660,
+  "Balance": 135134.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801218,
+  "CreditScore": 675,
+  "Balance": 135133.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15613772,
+  "CreditScore": 542,
+  "Balance": 135096.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15644174,
+  "CreditScore": 638,
+  "Balance": 135096.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15769246,
+  "CreditScore": 813,
+  "Balance": 135078.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15754796,
+  "CreditScore": 487,
+  "Balance": 135070.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15602282,
+  "CreditScore": 587,
+  "Balance": 134980.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15693864,
+  "CreditScore": 567,
+  "Balance": 134956.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15639357,
+  "CreditScore": 415,
+  "Balance": 134950.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578809,
+  "CreditScore": 651,
+  "Balance": 134760.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596552,
+  "CreditScore": 535,
+  "Balance": 134542.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15716609,
+  "CreditScore": 484,
+  "Balance": 134388.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15735878,
+  "CreditScore": 850,
+  "Balance": 134381.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15794171,
+  "CreditScore": 475,
+  "Balance": 134264.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15787189,
+  "CreditScore": 824,
+  "Balance": 134250.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771543,
+  "CreditScore": 507,
+  "Balance": 134237.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15624180,
+  "CreditScore": 584,
+  "Balance": 134171.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15708867,
+  "CreditScore": 684,
+  "Balance": 134168.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15683930,
+  "CreditScore": 593,
+  "Balance": 134096.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664610,
+  "CreditScore": 459,
+  "Balance": 133994.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15773792,
+  "CreditScore": 662,
+  "Balance": 133950.37,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797381,
+  "CreditScore": 593,
+  "Balance": 133903.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792986,
+  "CreditScore": 580,
+  "Balance": 133811.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784320,
+  "CreditScore": 632,
+  "Balance": 133793.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15703793,
+  "CreditScore": 738,
+  "Balance": 133745.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15611767,
+  "CreditScore": 624,
+  "Balance": 133723.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658929,
+  "CreditScore": 683,
+  "Balance": 133702.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15703820,
+  "CreditScore": 552,
+  "Balance": 133701.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733888,
+  "CreditScore": 668,
+  "Balance": 133686.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15752342,
+  "CreditScore": 704,
+  "Balance": 133656.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15655410,
+  "CreditScore": 768,
+  "Balance": 133384.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791216,
+  "CreditScore": 600,
+  "Balance": 133379.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15734649,
+  "CreditScore": 779,
+  "Balance": 133295.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785559,
+  "CreditScore": 678,
+  "Balance": 133237.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15668248,
+  "CreditScore": 528,
+  "Balance": 133201.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15604706,
+  "CreditScore": 581,
+  "Balance": 133105.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15698786,
+  "CreditScore": 819,
+  "Balance": 133102.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15779862,
+  "CreditScore": 658,
+  "Balance": 133003.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591698,
+  "CreditScore": 849,
+  "Balance": 132934.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15649024,
+  "CreditScore": 748,
+  "Balance": 132865.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15568819,
+  "CreditScore": 619,
+  "Balance": 132796.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582116,
+  "CreditScore": 767,
+  "Balance": 132746.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15644453,
+  "CreditScore": 606,
+  "Balance": 132670.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15788776,
+  "CreditScore": 588,
+  "Balance": 132623.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737452,
+  "CreditScore": 653,
+  "Balance": 132602.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15731790,
+  "CreditScore": 697,
+  "Balance": 132591.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661821,
+  "CreditScore": 798,
+  "Balance": 132571.67,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570060,
+  "CreditScore": 586,
+  "Balance": 132558.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15655213,
+  "CreditScore": 591,
+  "Balance": 132508.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15717328,
+  "CreditScore": 842,
+  "Balance": 132446.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771417,
+  "CreditScore": 640,
+  "Balance": 132412.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772482,
+  "CreditScore": 829,
+  "Balance": 132405.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15798975,
+  "CreditScore": 606,
+  "Balance": 132403.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648800,
+  "CreditScore": 731,
+  "Balance": 132312.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689886,
+  "CreditScore": 626,
+  "Balance": 132287.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15736069,
+  "CreditScore": 767,
+  "Balance": 132253.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15670528,
+  "CreditScore": 787,
+  "Balance": 132217.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15586236,
+  "CreditScore": 704,
+  "Balance": 132084.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690021,
+  "CreditScore": 502,
+  "Balance": 132002.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732643,
+  "CreditScore": 386,
+  "Balance": 131955.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782360,
+  "CreditScore": 743,
+  "Balance": 131935.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732437,
+  "CreditScore": 504,
+  "Balance": 131873.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15707674,
+  "CreditScore": 515,
+  "Balance": 131852.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15680706,
+  "CreditScore": 537,
+  "Balance": 131834.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672594,
+  "CreditScore": 597,
+  "Balance": 131778.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593736,
+  "CreditScore": 598,
+  "Balance": 131769.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15712807,
+  "CreditScore": 556,
+  "Balance": 131764.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15786800,
+  "CreditScore": 723,
+  "Balance": 131694.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654859,
+  "CreditScore": 612,
+  "Balance": 131629.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664754,
+  "CreditScore": 640,
+  "Balance": 131607.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15700300,
+  "CreditScore": 674,
+  "Balance": 131593.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15679770,
+  "CreditScore": 611,
+  "Balance": 131583.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15617482,
+  "CreditScore": 489,
+  "Balance": 131441.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15726179,
+  "CreditScore": 757,
+  "Balance": 131433.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755196,
+  "CreditScore": 834,
+  "Balance": 131394.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711716,
+  "CreditScore": 580,
+  "Balance": 131368.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15655123,
+  "CreditScore": 505,
+  "Balance": 131355.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720155,
+  "CreditScore": 630,
+  "Balance": 131354.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761053,
+  "CreditScore": 596,
+  "Balance": 131326.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15647306,
+  "CreditScore": 777,
+  "Balance": 131240.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704053,
+  "CreditScore": 710,
+  "Balance": 131078.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592412,
+  "CreditScore": 713,
+  "Balance": 131038.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570533,
+  "CreditScore": 621,
+  "Balance": 131033.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15678944,
+  "CreditScore": 655,
+  "Balance": 130935.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15764431,
+  "CreditScore": 671,
+  "Balance": 130929.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593782,
+  "CreditScore": 816,
+  "Balance": 130878.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15798424,
+  "CreditScore": 833,
+  "Balance": 130854.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15595303,
+  "CreditScore": 736,
+  "Balance": 130812.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583137,
+  "CreditScore": 637,
+  "Balance": 130806.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15581893,
+  "CreditScore": 747,
+  "Balance": 130788.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569641,
+  "CreditScore": 692,
+  "Balance": 130701.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15810075,
+  "CreditScore": 648,
+  "Balance": 130694.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710543,
+  "CreditScore": 629,
+  "Balance": 130666.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804394,
+  "CreditScore": 663,
+  "Balance": 130627.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15810444,
+  "CreditScore": 562,
+  "Balance": 130565.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15647898,
+  "CreditScore": 610,
+  "Balance": 130554.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15736078,
+  "CreditScore": 730,
+  "Balance": 130367.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733872,
+  "CreditScore": 791,
+  "Balance": 130229.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15778005,
+  "CreditScore": 785,
+  "Balance": 130147.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15607347,
+  "CreditScore": 734,
+  "Balance": 130056.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672912,
+  "CreditScore": 737,
+  "Balance": 130051.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775905,
+  "CreditScore": 612,
+  "Balance": 130024.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768600,
+  "CreditScore": 805,
+  "Balance": 130023.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15705448,
+  "CreditScore": 647,
+  "Balance": 130013.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593834,
+  "CreditScore": 691,
+  "Balance": 129934.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15726403,
+  "CreditScore": 660,
+  "Balance": 129901.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15589572,
+  "CreditScore": 785,
+  "Balance": 129855.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15753092,
+  "CreditScore": 791,
+  "Balance": 129828.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15692750,
+  "CreditScore": 629,
+  "Balance": 129818.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15584091,
+  "CreditScore": 742,
+  "Balance": 129748.54,
+  "Exited": 1
+},
+{
+  "CustomerId": 15615430,
+  "CreditScore": 678,
+  "Balance": 129646.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578761,
+  "CreditScore": 459,
+  "Balance": 129634.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651022,
+  "CreditScore": 480,
+  "Balance": 129608.57,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745844,
+  "CreditScore": 642,
+  "Balance": 129502.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640905,
+  "CreditScore": 579,
+  "Balance": 129490.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566378,
+  "CreditScore": 515,
+  "Balance": 129387.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15783615,
+  "CreditScore": 630,
+  "Balance": 129370.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593510,
+  "CreditScore": 638,
+  "Balance": 129335.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651533,
+  "CreditScore": 570,
+  "Balance": 129293.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677796,
+  "CreditScore": 766,
+  "Balance": 129289.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593128,
+  "CreditScore": 608,
+  "Balance": 129255.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15699772,
+  "CreditScore": 428,
+  "Balance": 129248.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15652693,
+  "CreditScore": 573,
+  "Balance": 129109.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727868,
+  "CreditScore": 711,
+  "Balance": 129022.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612966,
+  "CreditScore": 545,
+  "Balance": 128981.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15811690,
+  "CreditScore": 793,
+  "Balance": 128966.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15798844,
+  "CreditScore": 678,
+  "Balance": 128914.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651983,
+  "CreditScore": 591,
+  "Balance": 128882.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658409,
+  "CreditScore": 686,
+  "Balance": 128876.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662098,
+  "CreditScore": 650,
+  "Balance": 128808.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15763256,
+  "CreditScore": 661,
+  "Balance": 128751.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612494,
+  "CreditScore": 359,
+  "Balance": 128747.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15632051,
+  "CreditScore": 550,
+  "Balance": 128707.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15739578,
+  "CreditScore": 850,
+  "Balance": 128663.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15681007,
+  "CreditScore": 850,
+  "Balance": 128548.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15624993,
+  "CreditScore": 753,
+  "Balance": 128518.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724154,
+  "CreditScore": 625,
+  "Balance": 128504.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15702095,
+  "CreditScore": 585,
+  "Balance": 128472.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15671293,
+  "CreditScore": 779,
+  "Balance": 128389.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15808674,
+  "CreditScore": 616,
+  "Balance": 128352.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724321,
+  "CreditScore": 516,
+  "Balance": 128298.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15749519,
+  "CreditScore": 822,
+  "Balance": 128289.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755405,
+  "CreditScore": 710,
+  "Balance": 128284.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15814675,
+  "CreditScore": 642,
+  "Balance": 128264.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15730433,
+  "CreditScore": 580,
+  "Balance": 128218.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15665159,
+  "CreditScore": 727,
+  "Balance": 128213.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15753332,
+  "CreditScore": 401,
+  "Balance": 128140.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15574830,
+  "CreditScore": 633,
+  "Balance": 128137.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807008,
+  "CreditScore": 614,
+  "Balance": 128100.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732266,
+  "CreditScore": 553,
+  "Balance": 127997.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591036,
+  "CreditScore": 577,
+  "Balance": 127940.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603851,
+  "CreditScore": 704,
+  "Balance": 127785.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15597896,
+  "CreditScore": 365,
+  "Balance": 127760.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15649033,
+  "CreditScore": 603,
+  "Balance": 127723.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15800287,
+  "CreditScore": 706,
+  "Balance": 127660.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651052,
+  "CreditScore": 399,
+  "Balance": 127655.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15649150,
+  "CreditScore": 531,
+  "Balance": 127642.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15706071,
+  "CreditScore": 528,
+  "Balance": 127631.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796764,
+  "CreditScore": 684,
+  "Balance": 127585.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609735,
+  "CreditScore": 533,
+  "Balance": 127545.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689526,
+  "CreditScore": 542,
+  "Balance": 127543.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15808526,
+  "CreditScore": 783,
+  "Balance": 127539.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704168,
+  "CreditScore": 535,
+  "Balance": 127475.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771270,
+  "CreditScore": 635,
+  "Balance": 127471.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15691906,
+  "CreditScore": 664,
+  "Balance": 127421.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15602647,
+  "CreditScore": 729,
+  "Balance": 127415.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15707602,
+  "CreditScore": 539,
+  "Balance": 127286.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629078,
+  "CreditScore": 850,
+  "Balance": 127258.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15650488,
+  "CreditScore": 492,
+  "Balance": 127253.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15573456,
+  "CreditScore": 648,
+  "Balance": 127209,
+  "Exited": 1
+},
+{
+  "CustomerId": 15625761,
+  "CreditScore": 632,
+  "Balance": 127205.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15625501,
+  "CreditScore": 570,
+  "Balance": 127201.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812241,
+  "CreditScore": 438,
+  "Balance": 127197.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15653572,
+  "CreditScore": 673,
+  "Balance": 127132.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15587647,
+  "CreditScore": 850,
+  "Balance": 127120.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737814,
+  "CreditScore": 622,
+  "Balance": 127087.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15631305,
+  "CreditScore": 599,
+  "Balance": 126833.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15632882,
+  "CreditScore": 684,
+  "Balance": 126817.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15645355,
+  "CreditScore": 677,
+  "Balance": 126729.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661473,
+  "CreditScore": 780,
+  "Balance": 126725.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15579334,
+  "CreditScore": 769,
+  "Balance": 126674.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15611669,
+  "CreditScore": 623,
+  "Balance": 126608.37,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737104,
+  "CreditScore": 652,
+  "Balance": 126597.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15622532,
+  "CreditScore": 708,
+  "Balance": 126589.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15712849,
+  "CreditScore": 632,
+  "Balance": 126550.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15719302,
+  "CreditScore": 765,
+  "Balance": 126547.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661629,
+  "CreditScore": 522,
+  "Balance": 126436.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772423,
+  "CreditScore": 739,
+  "Balance": 126418.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15638355,
+  "CreditScore": 658,
+  "Balance": 126397.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15799626,
+  "CreditScore": 637,
+  "Balance": 126345.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701936,
+  "CreditScore": 467,
+  "Balance": 126315.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15721426,
+  "CreditScore": 606,
+  "Balance": 126306.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15749951,
+  "CreditScore": 766,
+  "Balance": 126285.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15718912,
+  "CreditScore": 608,
+  "Balance": 126147.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569079,
+  "CreditScore": 632,
+  "Balance": 126066.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15679453,
+  "CreditScore": 614,
+  "Balance": 125997.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15752801,
+  "CreditScore": 518,
+  "Balance": 125961.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15687421,
+  "CreditScore": 559,
+  "Balance": 125919.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710087,
+  "CreditScore": 705,
+  "Balance": 125889.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669987,
+  "CreditScore": 728,
+  "Balance": 125884.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608381,
+  "CreditScore": 585,
+  "Balance": 125845.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690007,
+  "CreditScore": 434,
+  "Balance": 125801.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603096,
+  "CreditScore": 410,
+  "Balance": 125789.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15773868,
+  "CreditScore": 653,
+  "Balance": 125734.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15717560,
+  "CreditScore": 580,
+  "Balance": 125647.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15668270,
+  "CreditScore": 587,
+  "Balance": 125584.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15702298,
+  "CreditScore": 655,
+  "Balance": 125561.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578297,
+  "CreditScore": 737,
+  "Balance": 125537.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15814930,
+  "CreditScore": 588,
+  "Balance": 125534.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15718893,
+  "CreditScore": 404,
+  "Balance": 125456.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15722902,
+  "CreditScore": 652,
+  "Balance": 125437.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776233,
+  "CreditScore": 758,
+  "Balance": 125397.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15741988,
+  "CreditScore": 492,
+  "Balance": 125396.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733966,
+  "CreditScore": 496,
+  "Balance": 125292.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15787835,
+  "CreditScore": 775,
+  "Balance": 125212.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684395,
+  "CreditScore": 446,
+  "Balance": 125191.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15600934,
+  "CreditScore": 758,
+  "Balance": 125095.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15584113,
+  "CreditScore": 823,
+  "Balance": 124954.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641366,
+  "CreditScore": 599,
+  "Balance": 124737.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577999,
+  "CreditScore": 850,
+  "Balance": 124678.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733447,
+  "CreditScore": 562,
+  "Balance": 124662.54,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711618,
+  "CreditScore": 704,
+  "Balance": 124640.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15645404,
+  "CreditScore": 625,
+  "Balance": 124620.01,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812272,
+  "CreditScore": 693,
+  "Balance": 124601.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577423,
+  "CreditScore": 627,
+  "Balance": 124586.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796230,
+  "CreditScore": 642,
+  "Balance": 124495.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15725835,
+  "CreditScore": 785,
+  "Balance": 124493.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15649616,
+  "CreditScore": 636,
+  "Balance": 124447.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806318,
+  "CreditScore": 676,
+  "Balance": 124442.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651264,
+  "CreditScore": 850,
+  "Balance": 124425.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585100,
+  "CreditScore": 511,
+  "Balance": 124401.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776348,
+  "CreditScore": 835,
+  "Balance": 124365.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15746553,
+  "CreditScore": 526,
+  "Balance": 124233.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582741,
+  "CreditScore": 693,
+  "Balance": 124151.09,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738267,
+  "CreditScore": 544,
+  "Balance": 124043.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15628886,
+  "CreditScore": 677,
+  "Balance": 123959.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15674541,
+  "CreditScore": 575,
+  "Balance": 123925.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15653937,
+  "CreditScore": 638,
+  "Balance": 123916.67,
+  "Exited": 1
+},
+{
+  "CustomerId": 15628972,
+  "CreditScore": 699,
+  "Balance": 123906.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15600392,
+  "CreditScore": 735,
+  "Balance": 123845.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15599126,
+  "CreditScore": 529,
+  "Balance": 123815.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15615456,
+  "CreditScore": 680,
+  "Balance": 123806.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15777553,
+  "CreditScore": 659,
+  "Balance": 123785.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15756610,
+  "CreditScore": 657,
+  "Balance": 123770.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15760456,
+  "CreditScore": 731,
+  "Balance": 123711.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15783019,
+  "CreditScore": 794,
+  "Balance": 123681.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738605,
+  "CreditScore": 634,
+  "Balance": 123642.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641389,
+  "CreditScore": 659,
+  "Balance": 123593.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792305,
+  "CreditScore": 762,
+  "Balance": 123571.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15687001,
+  "CreditScore": 596,
+  "Balance": 123544,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797219,
+  "CreditScore": 635,
+  "Balance": 123497.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15621210,
+  "CreditScore": 599,
+  "Balance": 123444.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642162,
+  "CreditScore": 603,
+  "Balance": 123407.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15659931,
+  "CreditScore": 637,
+  "Balance": 123378.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806438,
+  "CreditScore": 580,
+  "Balance": 123331.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15718281,
+  "CreditScore": 706,
+  "Balance": 123276.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15590337,
+  "CreditScore": 659,
+  "Balance": 123192.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806688,
+  "CreditScore": 726,
+  "Balance": 123110.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15783007,
+  "CreditScore": 520,
+  "Balance": 123086.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15637599,
+  "CreditScore": 510,
+  "Balance": 123070.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15674720,
+  "CreditScore": 691,
+  "Balance": 123067.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583580,
+  "CreditScore": 566,
+  "Balance": 123042,
+  "Exited": 1
+},
+{
+  "CustomerId": 15706534,
+  "CreditScore": 581,
+  "Balance": 122949.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15788215,
+  "CreditScore": 535,
+  "Balance": 122924.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791053,
+  "CreditScore": 709,
+  "Balance": 122917.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15700394,
+  "CreditScore": 713,
+  "Balance": 122857.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15572050,
+  "CreditScore": 768,
+  "Balance": 122831.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15668774,
+  "CreditScore": 758,
+  "Balance": 122739.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15780432,
+  "CreditScore": 728,
+  "Balance": 122689.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738148,
+  "CreditScore": 465,
+  "Balance": 122522.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672152,
+  "CreditScore": 850,
+  "Balance": 122506.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15616676,
+  "CreditScore": 632,
+  "Balance": 122478.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755330,
+  "CreditScore": 512,
+  "Balance": 122403.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775306,
+  "CreditScore": 421,
+  "Balance": 122384.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15788480,
+  "CreditScore": 786,
+  "Balance": 122325.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15586133,
+  "CreditScore": 666,
+  "Balance": 122314.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15778154,
+  "CreditScore": 628,
+  "Balance": 122227.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713426,
+  "CreditScore": 637,
+  "Balance": 122185.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15581198,
+  "CreditScore": 668,
+  "Balance": 122104.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658982,
+  "CreditScore": 650,
+  "Balance": 122034.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570601,
+  "CreditScore": 785,
+  "Balance": 122031.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15764033,
+  "CreditScore": 693,
+  "Balance": 121927.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608701,
+  "CreditScore": 651,
+  "Balance": 121890.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732061,
+  "CreditScore": 850,
+  "Balance": 121874.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583840,
+  "CreditScore": 587,
+  "Balance": 121863.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582519,
+  "CreditScore": 479,
+  "Balance": 121797.09,
+  "Exited": 1
+},
+{
+  "CustomerId": 15762418,
+  "CreditScore": 750,
+  "Balance": 121681.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15786463,
+  "CreditScore": 645,
+  "Balance": 121669.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806230,
+  "CreditScore": 629,
+  "Balance": 121647.54,
+  "Exited": 1
+},
+{
+  "CustomerId": 15687372,
+  "CreditScore": 547,
+  "Balance": 121537.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15616367,
+  "CreditScore": 581,
+  "Balance": 121523.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662337,
+  "CreditScore": 744,
+  "Balance": 121498.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15765257,
+  "CreditScore": 564,
+  "Balance": 121461.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603170,
+  "CreditScore": 654,
+  "Balance": 121455.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15708504,
+  "CreditScore": 790,
+  "Balance": 121438.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15659736,
+  "CreditScore": 716,
+  "Balance": 121411.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15814468,
+  "CreditScore": 551,
+  "Balance": 121399.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15735636,
+  "CreditScore": 604,
+  "Balance": 121389.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772528,
+  "CreditScore": 750,
+  "Balance": 121376.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15625824,
+  "CreditScore": 596,
+  "Balance": 121345.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776156,
+  "CreditScore": 521,
+  "Balance": 121325.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15719508,
+  "CreditScore": 575,
+  "Balance": 121205.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15659327,
+  "CreditScore": 520,
+  "Balance": 121197.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15778368,
+  "CreditScore": 552,
+  "Balance": 121175.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677288,
+  "CreditScore": 599,
+  "Balance": 121159.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15744607,
+  "CreditScore": 738,
+  "Balance": 121152.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605826,
+  "CreditScore": 652,
+  "Balance": 121063.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577587,
+  "CreditScore": 550,
+  "Balance": 121016.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609070,
+  "CreditScore": 515,
+  "Balance": 120961.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641175,
+  "CreditScore": 701,
+  "Balance": 120916.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15700460,
+  "CreditScore": 530,
+  "Balance": 120905.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15579566,
+  "CreditScore": 616,
+  "Balance": 120867.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761023,
+  "CreditScore": 554,
+  "Balance": 120847.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15647842,
+  "CreditScore": 601,
+  "Balance": 120782.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15750778,
+  "CreditScore": 653,
+  "Balance": 120731.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640454,
+  "CreditScore": 693,
+  "Balance": 120711.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15766044,
+  "CreditScore": 642,
+  "Balance": 120688.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15728917,
+  "CreditScore": 598,
+  "Balance": 120682.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15670374,
+  "CreditScore": 819,
+  "Balance": 120656.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635435,
+  "CreditScore": 648,
+  "Balance": 120633.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658067,
+  "CreditScore": 636,
+  "Balance": 120568.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720637,
+  "CreditScore": 710,
+  "Balance": 120530.34,
+  "Exited": 1
+},
+{
+  "CustomerId": 15660417,
+  "CreditScore": 613,
+  "Balance": 120481.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585367,
+  "CreditScore": 555,
+  "Balance": 120392.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15594340,
+  "CreditScore": 569,
+  "Balance": 120243.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704209,
+  "CreditScore": 802,
+  "Balance": 120145.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15619514,
+  "CreditScore": 507,
+  "Balance": 120105.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635964,
+  "CreditScore": 566,
+  "Balance": 120100.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677336,
+  "CreditScore": 557,
+  "Balance": 120043.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15729557,
+  "CreditScore": 850,
+  "Balance": 119984.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15646190,
+  "CreditScore": 677,
+  "Balance": 119963.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15746708,
+  "CreditScore": 589,
+  "Balance": 119961.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585287,
+  "CreditScore": 842,
+  "Balance": 119948.09,
+  "Exited": 1
+},
+{
+  "CustomerId": 15687162,
+  "CreditScore": 461,
+  "Balance": 119889.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15595842,
+  "CreditScore": 748,
+  "Balance": 119852.01,
+  "Exited": 1
+},
+{
+  "CustomerId": 15614103,
+  "CreditScore": 850,
+  "Balance": 119839.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15746203,
+  "CreditScore": 555,
+  "Balance": 119817.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15803689,
+  "CreditScore": 647,
+  "Balance": 119741.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15751177,
+  "CreditScore": 685,
+  "Balance": 119657.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15722632,
+  "CreditScore": 716,
+  "Balance": 119655.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15688951,
+  "CreditScore": 789,
+  "Balance": 119654.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720583,
+  "CreditScore": 745,
+  "Balance": 119638.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15722731,
+  "CreditScore": 653,
+  "Balance": 119556.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642001,
+  "CreditScore": 576,
+  "Balance": 119530.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15691104,
+  "CreditScore": 460,
+  "Balance": 119507.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15793311,
+  "CreditScore": 765,
+  "Balance": 119492.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15697424,
+  "CreditScore": 597,
+  "Balance": 119370.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640507,
+  "CreditScore": 762,
+  "Balance": 119349.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15595728,
+  "CreditScore": 523,
+  "Balance": 119276.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15587066,
+  "CreditScore": 535,
+  "Balance": 119272.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15780038,
+  "CreditScore": 756,
+  "Balance": 119208.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15646764,
+  "CreditScore": 617,
+  "Balance": 119024.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15579130,
+  "CreditScore": 708,
+  "Balance": 118994.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15628936,
+  "CreditScore": 692,
+  "Balance": 118945.09,
+  "Exited": 1
+},
+{
+  "CustomerId": 15749103,
+  "CreditScore": 604,
+  "Balance": 118907.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605286,
+  "CreditScore": 565,
+  "Balance": 118803.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784042,
+  "CreditScore": 624,
+  "Balance": 118793.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570002,
+  "CreditScore": 625,
+  "Balance": 118772.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15747757,
+  "CreditScore": 600,
+  "Balance": 118723.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609653,
+  "CreditScore": 614,
+  "Balance": 118715.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775295,
+  "CreditScore": 630,
+  "Balance": 118633.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15741336,
+  "CreditScore": 715,
+  "Balance": 118590.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774586,
+  "CreditScore": 692,
+  "Balance": 118588.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583548,
+  "CreditScore": 525,
+  "Balance": 118560,
+  "Exited": 1
+},
+{
+  "CustomerId": 15756272,
+  "CreditScore": 526,
+  "Balance": 118536.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689980,
+  "CreditScore": 725,
+  "Balance": 118520.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651554,
+  "CreditScore": 618,
+  "Balance": 118449.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15748499,
+  "CreditScore": 550,
+  "Balance": 118400.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669414,
+  "CreditScore": 486,
+  "Balance": 118356.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15742091,
+  "CreditScore": 825,
+  "Balance": 118336.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15723717,
+  "CreditScore": 483,
+  "Balance": 118334.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15668283,
+  "CreditScore": 642,
+  "Balance": 118317.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15708212,
+  "CreditScore": 648,
+  "Balance": 118241.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15574331,
+  "CreditScore": 593,
+  "Balance": 118233.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636977,
+  "CreditScore": 507,
+  "Balance": 118214.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635141,
+  "CreditScore": 598,
+  "Balance": 118210.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15576196,
+  "CreditScore": 743,
+  "Balance": 118207.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15633112,
+  "CreditScore": 681,
+  "Balance": 118199.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15650591,
+  "CreditScore": 809,
+  "Balance": 118098.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15686236,
+  "CreditScore": 525,
+  "Balance": 118087.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791700,
+  "CreditScore": 773,
+  "Balance": 118079.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15675926,
+  "CreditScore": 655,
+  "Balance": 118028.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15700487,
+  "CreditScore": 805,
+  "Balance": 118022.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732917,
+  "CreditScore": 729,
+  "Balance": 117837.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15595324,
+  "CreditScore": 579,
+  "Balance": 117833.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15736250,
+  "CreditScore": 781,
+  "Balance": 117810.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15750447,
+  "CreditScore": 678,
+  "Balance": 117738.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635870,
+  "CreditScore": 579,
+  "Balance": 117721.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642002,
+  "CreditScore": 554,
+  "Balance": 117707.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801832,
+  "CreditScore": 684,
+  "Balance": 117691,
+  "Exited": 1
+},
+{
+  "CustomerId": 15571778,
+  "CreditScore": 817,
+  "Balance": 117561.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15802071,
+  "CreditScore": 762,
+  "Balance": 117458.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15767264,
+  "CreditScore": 465,
+  "Balance": 117438.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596175,
+  "CreditScore": 659,
+  "Balance": 117411.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713826,
+  "CreditScore": 613,
+  "Balance": 117356.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15638610,
+  "CreditScore": 635,
+  "Balance": 117325.54,
+  "Exited": 1
+},
+{
+  "CustomerId": 15783883,
+  "CreditScore": 753,
+  "Balance": 117314.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15597914,
+  "CreditScore": 641,
+  "Balance": 117306.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608338,
+  "CreditScore": 757,
+  "Balance": 117294.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15621423,
+  "CreditScore": 736,
+  "Balance": 117280.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743193,
+  "CreditScore": 644,
+  "Balance": 117271.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583456,
+  "CreditScore": 745,
+  "Balance": 117231.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15751491,
+  "CreditScore": 443,
+  "Balance": 117206.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15723263,
+  "CreditScore": 495,
+  "Balance": 117160.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15659567,
+  "CreditScore": 473,
+  "Balance": 117103.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15721507,
+  "CreditScore": 713,
+  "Balance": 117094.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654733,
+  "CreditScore": 794,
+  "Balance": 117056.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15659651,
+  "CreditScore": 531,
+  "Balance": 117052.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755731,
+  "CreditScore": 635,
+  "Balance": 117005.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662291,
+  "CreditScore": 534,
+  "Balance": 116973.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577313,
+  "CreditScore": 619,
+  "Balance": 116967.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569274,
+  "CreditScore": 678,
+  "Balance": 116933.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15712551,
+  "CreditScore": 622,
+  "Balance": 116922.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605275,
+  "CreditScore": 725,
+  "Balance": 116917.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15813974,
+  "CreditScore": 731,
+  "Balance": 116880.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15750638,
+  "CreditScore": 705,
+  "Balance": 116765.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15730688,
+  "CreditScore": 548,
+  "Balance": 116755.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15647008,
+  "CreditScore": 624,
+  "Balance": 116726.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15670823,
+  "CreditScore": 651,
+  "Balance": 116646.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15726855,
+  "CreditScore": 805,
+  "Balance": 116585.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15647838,
+  "CreditScore": 648,
+  "Balance": 116574.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694556,
+  "CreditScore": 684,
+  "Balance": 116563.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15625706,
+  "CreditScore": 693,
+  "Balance": 116546.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15787470,
+  "CreditScore": 553,
+  "Balance": 116528.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15696287,
+  "CreditScore": 682,
+  "Balance": 116520.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15718507,
+  "CreditScore": 647,
+  "Balance": 116509.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701602,
+  "CreditScore": 521,
+  "Balance": 116497.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629323,
+  "CreditScore": 617,
+  "Balance": 116471.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627876,
+  "CreditScore": 719,
+  "Balance": 116393.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15668889,
+  "CreditScore": 665,
+  "Balance": 116322.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15571221,
+  "CreditScore": 747,
+  "Balance": 116313.57,
+  "Exited": 1
+},
+{
+  "CustomerId": 15750731,
+  "CreditScore": 736,
+  "Balance": 116309.01,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623630,
+  "CreditScore": 634,
+  "Balance": 116251.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15764866,
+  "CreditScore": 539,
+  "Balance": 116220.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663164,
+  "CreditScore": 663,
+  "Balance": 116150.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784844,
+  "CreditScore": 752,
+  "Balance": 116060.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15811762,
+  "CreditScore": 583,
+  "Balance": 115988.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15810418,
+  "CreditScore": 756,
+  "Balance": 115924.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677921,
+  "CreditScore": 720,
+  "Balance": 115920.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15685947,
+  "CreditScore": 556,
+  "Balance": 115915.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15734762,
+  "CreditScore": 602,
+  "Balance": 115895.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15580956,
+  "CreditScore": 683,
+  "Balance": 115888.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651883,
+  "CreditScore": 794,
+  "Balance": 115796.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15624744,
+  "CreditScore": 622,
+  "Balance": 115766.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591512,
+  "CreditScore": 564,
+  "Balance": 115761.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15706458,
+  "CreditScore": 812,
+  "Balance": 115730.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15601857,
+  "CreditScore": 705,
+  "Balance": 115518.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797081,
+  "CreditScore": 611,
+  "Balance": 115488.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771742,
+  "CreditScore": 580,
+  "Balance": 115442.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592583,
+  "CreditScore": 731,
+  "Balance": 115414.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651627,
+  "CreditScore": 628,
+  "Balance": 115341.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807923,
+  "CreditScore": 716,
+  "Balance": 115301.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15707322,
+  "CreditScore": 779,
+  "Balance": 115290.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15719940,
+  "CreditScore": 628,
+  "Balance": 115280.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15634551,
+  "CreditScore": 727,
+  "Balance": 115248.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701738,
+  "CreditScore": 612,
+  "Balance": 115163.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15721007,
+  "CreditScore": 776,
+  "Balance": 115130.34,
+  "Exited": 1
+},
+{
+  "CustomerId": 15793049,
+  "CreditScore": 680,
+  "Balance": 115115.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15780909,
+  "CreditScore": 769,
+  "Balance": 115101.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15656148,
+  "CreditScore": 376,
+  "Balance": 115046.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15683124,
+  "CreditScore": 713,
+  "Balance": 115029.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720943,
+  "CreditScore": 747,
+  "Balance": 114959.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15567506,
+  "CreditScore": 738,
+  "Balance": 114940.67,
+  "Exited": 1
+},
+{
+  "CustomerId": 15794142,
+  "CreditScore": 564,
+  "Balance": 114931.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15707596,
+  "CreditScore": 546,
+  "Balance": 114888.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15595039,
+  "CreditScore": 545,
+  "Balance": 114754.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15716994,
+  "CreditScore": 559,
+  "Balance": 114739.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801336,
+  "CreditScore": 649,
+  "Balance": 114737.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15685329,
+  "CreditScore": 531,
+  "Balance": 114715.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15748414,
+  "CreditScore": 526,
+  "Balance": 114634.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643188,
+  "CreditScore": 671,
+  "Balance": 114603.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15773276,
+  "CreditScore": 633,
+  "Balance": 114552.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15787756,
+  "CreditScore": 467,
+  "Balance": 114514.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785654,
+  "CreditScore": 727,
+  "Balance": 114422.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792064,
+  "CreditScore": 545,
+  "Balance": 114421.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768233,
+  "CreditScore": 435,
+  "Balance": 114346.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15655175,
+  "CreditScore": 740,
+  "Balance": 114318.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627232,
+  "CreditScore": 608,
+  "Balance": 114203.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689328,
+  "CreditScore": 705,
+  "Balance": 114169.16,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603880,
+  "CreditScore": 519,
+  "Balance": 114141.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15647965,
+  "CreditScore": 477,
+  "Balance": 114023.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15666295,
+  "CreditScore": 610,
+  "Balance": 113957.01,
+  "Exited": 1
+},
+{
+  "CustomerId": 15572038,
+  "CreditScore": 660,
+  "Balance": 113948.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727619,
+  "CreditScore": 753,
+  "Balance": 113909.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694765,
+  "CreditScore": 610,
+  "Balance": 113882.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743673,
+  "CreditScore": 551,
+  "Balance": 113873.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15659694,
+  "CreditScore": 634,
+  "Balance": 113781.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15574012,
+  "CreditScore": 645,
+  "Balance": 113755.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596761,
+  "CreditScore": 515,
+  "Balance": 113715.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15723299,
+  "CreditScore": 774,
+  "Balance": 113709.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15799300,
+  "CreditScore": 510,
+  "Balance": 113688.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657957,
+  "CreditScore": 602,
+  "Balance": 113674.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15735572,
+  "CreditScore": 629,
+  "Balance": 113657.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15692929,
+  "CreditScore": 791,
+  "Balance": 113657.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15616859,
+  "CreditScore": 602,
+  "Balance": 113641.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15706163,
+  "CreditScore": 518,
+  "Balance": 113625.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789158,
+  "CreditScore": 636,
+  "Balance": 113599.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15740406,
+  "CreditScore": 628,
+  "Balance": 113525.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690182,
+  "CreditScore": 635,
+  "Balance": 113488.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15709474,
+  "CreditScore": 740,
+  "Balance": 113386.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15628674,
+  "CreditScore": 844,
+  "Balance": 113348.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15790113,
+  "CreditScore": 609,
+  "Balance": 113317.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15649487,
+  "CreditScore": 578,
+  "Balance": 113150.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15715907,
+  "CreditScore": 699,
+  "Balance": 113109.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15715750,
+  "CreditScore": 646,
+  "Balance": 113063.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724623,
+  "CreditScore": 704,
+  "Balance": 113034.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15590241,
+  "CreditScore": 750,
+  "Balance": 112822.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643770,
+  "CreditScore": 682,
+  "Balance": 112670.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806956,
+  "CreditScore": 746,
+  "Balance": 112666.67,
+  "Exited": 1
+},
+{
+  "CustomerId": 15571869,
+  "CreditScore": 669,
+  "Balance": 112650.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720687,
+  "CreditScore": 576,
+  "Balance": 112609.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651581,
+  "CreditScore": 758,
+  "Balance": 112595.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789955,
+  "CreditScore": 698,
+  "Balance": 112414.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807120,
+  "CreditScore": 841,
+  "Balance": 112383.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15770039,
+  "CreditScore": 572,
+  "Balance": 112290.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806808,
+  "CreditScore": 834,
+  "Balance": 112281.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582910,
+  "CreditScore": 514,
+  "Balance": 112230.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15655082,
+  "CreditScore": 607,
+  "Balance": 112070.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15602280,
+  "CreditScore": 829,
+  "Balance": 112045.67,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570835,
+  "CreditScore": 491,
+  "Balance": 112044.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15728669,
+  "CreditScore": 584,
+  "Balance": 112013.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15626008,
+  "CreditScore": 622,
+  "Balance": 111973.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15666548,
+  "CreditScore": 466,
+  "Balance": 111920.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15628219,
+  "CreditScore": 665,
+  "Balance": 111911.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15616454,
+  "CreditScore": 476,
+  "Balance": 111905.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15576824,
+  "CreditScore": 564,
+  "Balance": 111760.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15674551,
+  "CreditScore": 535,
+  "Balance": 111756.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15686060,
+  "CreditScore": 670,
+  "Balance": 111677.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804709,
+  "CreditScore": 688,
+  "Balance": 111578.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812210,
+  "CreditScore": 497,
+  "Balance": 111537.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577771,
+  "CreditScore": 453,
+  "Balance": 111524.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606386,
+  "CreditScore": 753,
+  "Balance": 111512.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15589017,
+  "CreditScore": 547,
+  "Balance": 111362.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669782,
+  "CreditScore": 820,
+  "Balance": 111336.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789563,
+  "CreditScore": 706,
+  "Balance": 111288.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15665053,
+  "CreditScore": 636,
+  "Balance": 111284.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15769703,
+  "CreditScore": 550,
+  "Balance": 111257.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608406,
+  "CreditScore": 678,
+  "Balance": 111128.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648933,
+  "CreditScore": 831,
+  "Balance": 111100.98,
+  "Exited": 1
+},
+{
+  "CustomerId": 15668309,
+  "CreditScore": 350,
+  "Balance": 111098.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15762729,
+  "CreditScore": 745,
+  "Balance": 111071.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15730793,
+  "CreditScore": 699,
+  "Balance": 111009.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684868,
+  "CreditScore": 668,
+  "Balance": 110993.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774358,
+  "CreditScore": 443,
+  "Balance": 110939.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768495,
+  "CreditScore": 700,
+  "Balance": 110923.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15607133,
+  "CreditScore": 717,
+  "Balance": 110864.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761950,
+  "CreditScore": 652,
+  "Balance": 110827.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15697311,
+  "CreditScore": 697,
+  "Balance": 110802.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661275,
+  "CreditScore": 532,
+  "Balance": 110791.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15678727,
+  "CreditScore": 770,
+  "Balance": 110765.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15610900,
+  "CreditScore": 770,
+  "Balance": 110738.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15634968,
+  "CreditScore": 789,
+  "Balance": 110689.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701121,
+  "CreditScore": 521,
+  "Balance": 110641.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15688691,
+  "CreditScore": 665,
+  "Balance": 110610.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662884,
+  "CreditScore": 739,
+  "Balance": 110597.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15581440,
+  "CreditScore": 724,
+  "Balance": 110463.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15769596,
+  "CreditScore": 710,
+  "Balance": 110407.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720559,
+  "CreditScore": 487,
+  "Balance": 110368.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591107,
+  "CreditScore": 723,
+  "Balance": 110357,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627352,
+  "CreditScore": 459,
+  "Balance": 110356.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745533,
+  "CreditScore": 799,
+  "Balance": 110314.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15601811,
+  "CreditScore": 668,
+  "Balance": 110240.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15813067,
+  "CreditScore": 432,
+  "Balance": 110219.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663194,
+  "CreditScore": 582,
+  "Balance": 110150.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807993,
+  "CreditScore": 588,
+  "Balance": 110148.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15602797,
+  "CreditScore": 645,
+  "Balance": 110132.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15630698,
+  "CreditScore": 745,
+  "Balance": 110123.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623063,
+  "CreditScore": 651,
+  "Balance": 110067.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582714,
+  "CreditScore": 749,
+  "Balance": 110022.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642391,
+  "CreditScore": 621,
+  "Balance": 109978.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784923,
+  "CreditScore": 705,
+  "Balance": 109974.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15599860,
+  "CreditScore": 647,
+  "Balance": 109958.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15613630,
+  "CreditScore": 775,
+  "Balance": 109922.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792668,
+  "CreditScore": 661,
+  "Balance": 109908.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15723864,
+  "CreditScore": 828,
+  "Balance": 109876.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782468,
+  "CreditScore": 850,
+  "Balance": 109799.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15758813,
+  "CreditScore": 350,
+  "Balance": 109733.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15809826,
+  "CreditScore": 728,
+  "Balance": 109705.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15617331,
+  "CreditScore": 637,
+  "Balance": 109698.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15725141,
+  "CreditScore": 716,
+  "Balance": 109528.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727811,
+  "CreditScore": 661,
+  "Balance": 109493.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15747323,
+  "CreditScore": 535,
+  "Balance": 109472.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806256,
+  "CreditScore": 540,
+  "Balance": 109349.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591010,
+  "CreditScore": 434,
+  "Balance": 109339.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15581036,
+  "CreditScore": 712,
+  "Balance": 109308.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15645847,
+  "CreditScore": 569,
+  "Balance": 109196.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15695339,
+  "CreditScore": 517,
+  "Balance": 109172.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15693205,
+  "CreditScore": 691,
+  "Balance": 109153.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15716381,
+  "CreditScore": 666,
+  "Balance": 109062.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15600991,
+  "CreditScore": 694,
+  "Balance": 109052.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711455,
+  "CreditScore": 740,
+  "Balance": 109044.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768151,
+  "CreditScore": 514,
+  "Balance": 109032.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642098,
+  "CreditScore": 622,
+  "Balance": 108960,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648362,
+  "CreditScore": 728,
+  "Balance": 108924.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15778155,
+  "CreditScore": 520,
+  "Balance": 108914.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791867,
+  "CreditScore": 544,
+  "Balance": 108895.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15779176,
+  "CreditScore": 565,
+  "Balance": 108888.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15799635,
+  "CreditScore": 577,
+  "Balance": 108867,
+  "Exited": 1
+},
+{
+  "CustomerId": 15576216,
+  "CreditScore": 655,
+  "Balance": 108862.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15751158,
+  "CreditScore": 571,
+  "Balance": 108825.34,
+  "Exited": 1
+},
+{
+  "CustomerId": 15766355,
+  "CreditScore": 550,
+  "Balance": 108806.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641860,
+  "CreditScore": 764,
+  "Balance": 108760.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768471,
+  "CreditScore": 554,
+  "Balance": 108755,
+  "Exited": 1
+},
+{
+  "CustomerId": 15697100,
+  "CreditScore": 772,
+  "Balance": 108736.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585067,
+  "CreditScore": 634,
+  "Balance": 108632.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15615797,
+  "CreditScore": 743,
+  "Balance": 108585.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15805637,
+  "CreditScore": 625,
+  "Balance": 108546.16,
+  "Exited": 1
+},
+{
+  "CustomerId": 15645271,
+  "CreditScore": 615,
+  "Balance": 108528.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15750335,
+  "CreditScore": 850,
+  "Balance": 108508.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15731148,
+  "CreditScore": 558,
+  "Balance": 108477.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577515,
+  "CreditScore": 554,
+  "Balance": 108477.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15687329,
+  "CreditScore": 763,
+  "Balance": 108465.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592773,
+  "CreditScore": 630,
+  "Balance": 108449.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623499,
+  "CreditScore": 548,
+  "Balance": 108437.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737741,
+  "CreditScore": 607,
+  "Balance": 108431.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15682268,
+  "CreditScore": 676,
+  "Balance": 108348.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15633194,
+  "CreditScore": 771,
+  "Balance": 108309,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569682,
+  "CreditScore": 768,
+  "Balance": 108308.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15754443,
+  "CreditScore": 443,
+  "Balance": 108308,
+  "Exited": 1
+},
+{
+  "CustomerId": 15702601,
+  "CreditScore": 680,
+  "Balance": 108300.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609558,
+  "CreditScore": 835,
+  "Balance": 108289.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15652030,
+  "CreditScore": 637,
+  "Balance": 108204.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15815095,
+  "CreditScore": 850,
+  "Balance": 108185.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15646810,
+  "CreditScore": 603,
+  "Balance": 108122.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592816,
+  "CreditScore": 623,
+  "Balance": 108076.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15670898,
+  "CreditScore": 740,
+  "Balance": 108028.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15688849,
+  "CreditScore": 609,
+  "Balance": 108019.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15753888,
+  "CreditScore": 607,
+  "Balance": 108004.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15573888,
+  "CreditScore": 648,
+  "Balance": 107963.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578865,
+  "CreditScore": 632,
+  "Balance": 107959.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15705860,
+  "CreditScore": 631,
+  "Balance": 107949.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15714575,
+  "CreditScore": 742,
+  "Balance": 107926.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15615050,
+  "CreditScore": 575,
+  "Balance": 107915.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15795759,
+  "CreditScore": 698,
+  "Balance": 107906.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15607537,
+  "CreditScore": 587,
+  "Balance": 107850.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661670,
+  "CreditScore": 524,
+  "Balance": 107818.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588449,
+  "CreditScore": 591,
+  "Balance": 107812.67,
+  "Exited": 1
+},
+{
+  "CustomerId": 15740223,
+  "CreditScore": 479,
+  "Balance": 107714.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663446,
+  "CreditScore": 792,
+  "Balance": 107601.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588090,
+  "CreditScore": 726,
+  "Balance": 107494.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669411,
+  "CreditScore": 750,
+  "Balance": 107467.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663650,
+  "CreditScore": 698,
+  "Balance": 107304.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775891,
+  "CreditScore": 634,
+  "Balance": 107247.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15634950,
+  "CreditScore": 657,
+  "Balance": 107174.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15589698,
+  "CreditScore": 555,
+  "Balance": 107104.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15613854,
+  "CreditScore": 622,
+  "Balance": 107073.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785358,
+  "CreditScore": 586,
+  "Balance": 106968.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15584037,
+  "CreditScore": 727,
+  "Balance": 106913.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657284,
+  "CreditScore": 674,
+  "Balance": 106901.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15723488,
+  "CreditScore": 668,
+  "Balance": 106854.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15808044,
+  "CreditScore": 580,
+  "Balance": 106804.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785705,
+  "CreditScore": 705,
+  "Balance": 106731.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15617486,
+  "CreditScore": 530,
+  "Balance": 106723.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15572182,
+  "CreditScore": 505,
+  "Balance": 106506.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640846,
+  "CreditScore": 546,
+  "Balance": 106458.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15567063,
+  "CreditScore": 766,
+  "Balance": 106434.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657809,
+  "CreditScore": 585,
+  "Balance": 106415.57,
+  "Exited": 1
+},
+{
+  "CustomerId": 15729238,
+  "CreditScore": 631,
+  "Balance": 106396.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15660505,
+  "CreditScore": 735,
+  "Balance": 106344.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15763108,
+  "CreditScore": 600,
+  "Balance": 106261.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15586523,
+  "CreditScore": 720,
+  "Balance": 106230.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657107,
+  "CreditScore": 563,
+  "Balance": 106171.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15620204,
+  "CreditScore": 543,
+  "Balance": 106138.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629299,
+  "CreditScore": 546,
+  "Balance": 106074.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661034,
+  "CreditScore": 813,
+  "Balance": 106059.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585249,
+  "CreditScore": 741,
+  "Balance": 106036.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15675337,
+  "CreditScore": 395,
+  "Balance": 106011.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15731555,
+  "CreditScore": 595,
+  "Balance": 106000.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15659366,
+  "CreditScore": 807,
+  "Balance": 105799.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15691703,
+  "CreditScore": 545,
+  "Balance": 105792.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15786196,
+  "CreditScore": 555,
+  "Balance": 105770.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15656086,
+  "CreditScore": 542,
+  "Balance": 105770.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15814690,
+  "CreditScore": 595,
+  "Balance": 105736.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15675896,
+  "CreditScore": 680,
+  "Balance": 105722.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15568573,
+  "CreditScore": 554,
+  "Balance": 105701.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755077,
+  "CreditScore": 778,
+  "Balance": 105617.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588372,
+  "CreditScore": 715,
+  "Balance": 105489.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643487,
+  "CreditScore": 630,
+  "Balance": 105473.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774192,
+  "CreditScore": 539,
+  "Balance": 105435.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612092,
+  "CreditScore": 646,
+  "Balance": 105397.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623369,
+  "CreditScore": 708,
+  "Balance": 105355.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15758023,
+  "CreditScore": 544,
+  "Balance": 105245.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785490,
+  "CreditScore": 771,
+  "Balance": 105229.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15765518,
+  "CreditScore": 643,
+  "Balance": 105229.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677105,
+  "CreditScore": 706,
+  "Balance": 105214.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15709252,
+  "CreditScore": 616,
+  "Balance": 105173.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15735909,
+  "CreditScore": 607,
+  "Balance": 105103.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710105,
+  "CreditScore": 581,
+  "Balance": 105099.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15692142,
+  "CreditScore": 707,
+  "Balance": 105086.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15622478,
+  "CreditScore": 698,
+  "Balance": 105061.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15595426,
+  "CreditScore": 603,
+  "Balance": 105000.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724848,
+  "CreditScore": 516,
+  "Balance": 104947.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15572547,
+  "CreditScore": 670,
+  "Balance": 104930.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15718242,
+  "CreditScore": 725,
+  "Balance": 104887.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15781802,
+  "CreditScore": 755,
+  "Balance": 104817.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15626612,
+  "CreditScore": 741,
+  "Balance": 104784.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15749638,
+  "CreditScore": 605,
+  "Balance": 104760.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15802758,
+  "CreditScore": 594,
+  "Balance": 104753.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15813946,
+  "CreditScore": 637,
+  "Balance": 104682.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15763907,
+  "CreditScore": 820,
+  "Balance": 104614.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792862,
+  "CreditScore": 653,
+  "Balance": 104584.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15750156,
+  "CreditScore": 662,
+  "Balance": 104568.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15681026,
+  "CreditScore": 795,
+  "Balance": 104552.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15597949,
+  "CreditScore": 768,
+  "Balance": 104552.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15718765,
+  "CreditScore": 501,
+  "Balance": 104533.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791780,
+  "CreditScore": 706,
+  "Balance": 104478.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606097,
+  "CreditScore": 665,
+  "Balance": 104469.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15681878,
+  "CreditScore": 436,
+  "Balance": 104339.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651664,
+  "CreditScore": 615,
+  "Balance": 104267.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15574068,
+  "CreditScore": 504,
+  "Balance": 104217.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710365,
+  "CreditScore": 646,
+  "Balance": 104129.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15667438,
+  "CreditScore": 675,
+  "Balance": 104016.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608246,
+  "CreditScore": 736,
+  "Balance": 103914.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15602010,
+  "CreditScore": 850,
+  "Balance": 103909.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772329,
+  "CreditScore": 580,
+  "Balance": 103741.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15601787,
+  "CreditScore": 641,
+  "Balance": 103711.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15766288,
+  "CreditScore": 586,
+  "Balance": 103700.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15808868,
+  "CreditScore": 652,
+  "Balance": 103696.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812513,
+  "CreditScore": 599,
+  "Balance": 103583.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566211,
+  "CreditScore": 616,
+  "Balance": 103560.57,
+  "Exited": 1
+},
+{
+  "CustomerId": 15644361,
+  "CreditScore": 702,
+  "Balance": 103549.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570289,
+  "CreditScore": 697,
+  "Balance": 103409.16,
+  "Exited": 1
+},
+{
+  "CustomerId": 15815040,
+  "CreditScore": 552,
+  "Balance": 103362.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15618255,
+  "CreditScore": 642,
+  "Balance": 103244.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15787318,
+  "CreditScore": 537,
+  "Balance": 103163.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15747168,
+  "CreditScore": 626,
+  "Balance": 103108.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15719426,
+  "CreditScore": 529,
+  "Balance": 103101.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15571305,
+  "CreditScore": 588,
+  "Balance": 103060.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641994,
+  "CreditScore": 667,
+  "Balance": 103018.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592736,
+  "CreditScore": 551,
+  "Balance": 102994.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15688880,
+  "CreditScore": 672,
+  "Balance": 102980.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654700,
+  "CreditScore": 523,
+  "Balance": 102967.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775192,
+  "CreditScore": 732,
+  "Balance": 102962.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15723008,
+  "CreditScore": 720,
+  "Balance": 102882.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738889,
+  "CreditScore": 658,
+  "Balance": 102870.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15680201,
+  "CreditScore": 627,
+  "Balance": 102773.2,
+  "Exited": 1
+},
+{
+  "CustomerId": 15715142,
+  "CreditScore": 739,
+  "Balance": 102703.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15607526,
+  "CreditScore": 638,
+  "Balance": 102645.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623202,
+  "CreditScore": 704,
+  "Balance": 102556.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15751561,
+  "CreditScore": 498,
+  "Balance": 102453.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15634891,
+  "CreditScore": 504,
+  "Balance": 102365.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727317,
+  "CreditScore": 533,
+  "Balance": 102286.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784000,
+  "CreditScore": 715,
+  "Balance": 102277.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641158,
+  "CreditScore": 739,
+  "Balance": 102128.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593976,
+  "CreditScore": 578,
+  "Balance": 102088.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797751,
+  "CreditScore": 466,
+  "Balance": 102085.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15748660,
+  "CreditScore": 561,
+  "Balance": 102025.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784526,
+  "CreditScore": 616,
+  "Balance": 102016.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15799966,
+  "CreditScore": 792,
+  "Balance": 101609.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15622033,
+  "CreditScore": 847,
+  "Balance": 101543.51,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713354,
+  "CreditScore": 597,
+  "Balance": 101528.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15759387,
+  "CreditScore": 598,
+  "Balance": 101487.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15625092,
+  "CreditScore": 502,
+  "Balance": 101465.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15696301,
+  "CreditScore": 719,
+  "Balance": 101455.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648794,
+  "CreditScore": 836,
+  "Balance": 101247.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775912,
+  "CreditScore": 698,
+  "Balance": 101238.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15687491,
+  "CreditScore": 817,
+  "Balance": 101207.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635034,
+  "CreditScore": 727,
+  "Balance": 101191.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636454,
+  "CreditScore": 691,
+  "Balance": 101070.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648881,
+  "CreditScore": 581,
+  "Balance": 101016.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724251,
+  "CreditScore": 682,
+  "Balance": 101012.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15718057,
+  "CreditScore": 760,
+  "Balance": 100946.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812198,
+  "CreditScore": 543,
+  "Balance": 100900.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15708063,
+  "CreditScore": 712,
+  "Balance": 100749.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15567980,
+  "CreditScore": 537,
+  "Balance": 100727.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15813168,
+  "CreditScore": 756,
+  "Balance": 100717.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608588,
+  "CreditScore": 563,
+  "Balance": 100520.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812262,
+  "CreditScore": 808,
+  "Balance": 100431.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15633233,
+  "CreditScore": 500,
+  "Balance": 100374.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15619955,
+  "CreditScore": 733,
+  "Balance": 100337.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15567630,
+  "CreditScore": 721,
+  "Balance": 100275.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606641,
+  "CreditScore": 762,
+  "Balance": 100260.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772896,
+  "CreditScore": 763,
+  "Balance": 100160.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15815656,
+  "CreditScore": 541,
+  "Balance": 100116.67,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694129,
+  "CreditScore": 569,
+  "Balance": 100032.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15678572,
+  "CreditScore": 529,
+  "Balance": 99842.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15682868,
+  "CreditScore": 850,
+  "Balance": 99816.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582892,
+  "CreditScore": 601,
+  "Balance": 99786.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669664,
+  "CreditScore": 574,
+  "Balance": 99774.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774882,
+  "CreditScore": 687,
+  "Balance": 99587.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15568748,
+  "CreditScore": 671,
+  "Balance": 99564.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658577,
+  "CreditScore": 629,
+  "Balance": 99546.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15748597,
+  "CreditScore": 844,
+  "Balance": 99529.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796074,
+  "CreditScore": 717,
+  "Balance": 99472.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15744044,
+  "CreditScore": 572,
+  "Balance": 99353.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15647385,
+  "CreditScore": 579,
+  "Balance": 99340.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15575147,
+  "CreditScore": 699,
+  "Balance": 99339,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806467,
+  "CreditScore": 568,
+  "Balance": 99282.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672447,
+  "CreditScore": 657,
+  "Balance": 99165.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657529,
+  "CreditScore": 714,
+  "Balance": 99141.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15594456,
+  "CreditScore": 740,
+  "Balance": 99097.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15692291,
+  "CreditScore": 563,
+  "Balance": 99056.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677310,
+  "CreditScore": 761,
+  "Balance": 98854.34,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627220,
+  "CreditScore": 735,
+  "Balance": 98807.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661626,
+  "CreditScore": 732,
+  "Balance": 98792.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15736126,
+  "CreditScore": 850,
+  "Balance": 98710.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15637690,
+  "CreditScore": 622,
+  "Balance": 98675.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15687153,
+  "CreditScore": 850,
+  "Balance": 98649.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15729489,
+  "CreditScore": 762,
+  "Balance": 98592.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569590,
+  "CreditScore": 601,
+  "Balance": 98495.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641604,
+  "CreditScore": 850,
+  "Balance": 98488.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15739592,
+  "CreditScore": 707,
+  "Balance": 98438.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15598982,
+  "CreditScore": 602,
+  "Balance": 98268.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789425,
+  "CreditScore": 694,
+  "Balance": 98218.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657349,
+  "CreditScore": 803,
+  "Balance": 98173.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15681410,
+  "CreditScore": 813,
+  "Balance": 98088.09,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738318,
+  "CreditScore": 800,
+  "Balance": 97764.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15683416,
+  "CreditScore": 572,
+  "Balance": 97750.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15766427,
+  "CreditScore": 565,
+  "Balance": 97720.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15668669,
+  "CreditScore": 423,
+  "Balance": 97665.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15803121,
+  "CreditScore": 847,
+  "Balance": 97565.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15645511,
+  "CreditScore": 727,
+  "Balance": 97403.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792525,
+  "CreditScore": 628,
+  "Balance": 97361.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15794048,
+  "CreditScore": 667,
+  "Balance": 97133.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15624519,
+  "CreditScore": 656,
+  "Balance": 97092.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15625175,
+  "CreditScore": 742,
+  "Balance": 97067.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15584536,
+  "CreditScore": 720,
+  "Balance": 97042.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643671,
+  "CreditScore": 696,
+  "Balance": 97036.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738907,
+  "CreditScore": 798,
+  "Balance": 96956.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15778975,
+  "CreditScore": 850,
+  "Balance": 96947.58,
+  "Exited": 1
+},
+{
+  "CustomerId": 15718465,
+  "CreditScore": 671,
+  "Balance": 96891.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15637753,
+  "CreditScore": 751,
+  "Balance": 96888.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566251,
+  "CreditScore": 618,
+  "Balance": 96652.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789313,
+  "CreditScore": 595,
+  "Balance": 96553.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15742272,
+  "CreditScore": 669,
+  "Balance": 96418.09,
+  "Exited": 1
+},
+{
+  "CustomerId": 15722991,
+  "CreditScore": 567,
+  "Balance": 96402.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701319,
+  "CreditScore": 614,
+  "Balance": 96340.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664432,
+  "CreditScore": 727,
+  "Balance": 96296.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15671591,
+  "CreditScore": 439,
+  "Balance": 96196.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15731815,
+  "CreditScore": 529,
+  "Balance": 96134.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15764916,
+  "CreditScore": 616,
+  "Balance": 95984.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15693771,
+  "CreditScore": 651,
+  "Balance": 95922.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640686,
+  "CreditScore": 700,
+  "Balance": 95872.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15759436,
+  "CreditScore": 758,
+  "Balance": 95813.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642821,
+  "CreditScore": 383,
+  "Balance": 95808.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603135,
+  "CreditScore": 634,
+  "Balance": 95727.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15800514,
+  "CreditScore": 477,
+  "Balance": 95675.62,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605534,
+  "CreditScore": 644,
+  "Balance": 95560.04,
+  "Exited": 1
+},
+{
+  "CustomerId": 15707362,
+  "CreditScore": 514,
+  "Balance": 95556.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15736008,
+  "CreditScore": 644,
+  "Balance": 95441.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812607,
+  "CreditScore": 663,
+  "Balance": 95439.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15731951,
+  "CreditScore": 689,
+  "Balance": 95328.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704284,
+  "CreditScore": 736,
+  "Balance": 95295.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664001,
+  "CreditScore": 695,
+  "Balance": 95231.91,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684319,
+  "CreditScore": 780,
+  "Balance": 95196.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15646091,
+  "CreditScore": 560,
+  "Balance": 95140.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737735,
+  "CreditScore": 683,
+  "Balance": 95053.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669589,
+  "CreditScore": 491,
+  "Balance": 95039.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791102,
+  "CreditScore": 549,
+  "Balance": 95020.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641416,
+  "CreditScore": 732,
+  "Balance": 94867.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15777901,
+  "CreditScore": 640,
+  "Balance": 94752.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789974,
+  "CreditScore": 713,
+  "Balance": 94598.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743490,
+  "CreditScore": 795,
+  "Balance": 94348.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585198,
+  "CreditScore": 715,
+  "Balance": 94267.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640258,
+  "CreditScore": 685,
+  "Balance": 94238.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15779492,
+  "CreditScore": 796,
+  "Balance": 94231.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15764170,
+  "CreditScore": 647,
+  "Balance": 93960.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784124,
+  "CreditScore": 645,
+  "Balance": 93925.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684801,
+  "CreditScore": 689,
+  "Balance": 93871.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15717191,
+  "CreditScore": 508,
+  "Balance": 93817.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711219,
+  "CreditScore": 788,
+  "Balance": 93716.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15716491,
+  "CreditScore": 710,
+  "Balance": 93656.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791533,
+  "CreditScore": 367,
+  "Balance": 93608.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15813159,
+  "CreditScore": 526,
+  "Balance": 93590.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775067,
+  "CreditScore": 606,
+  "Balance": 93578.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15749583,
+  "CreditScore": 686,
+  "Balance": 93569.86,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588955,
+  "CreditScore": 581,
+  "Balance": 93259.57,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642345,
+  "CreditScore": 714,
+  "Balance": 93059.34,
+  "Exited": 1
+},
+{
+  "CustomerId": 15642041,
+  "CreditScore": 727,
+  "Balance": 93051.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15619608,
+  "CreditScore": 454,
+  "Balance": 92895.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15601012,
+  "CreditScore": 802,
+  "Balance": 92887.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654577,
+  "CreditScore": 549,
+  "Balance": 92877.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15744689,
+  "CreditScore": 479,
+  "Balance": 92833.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689351,
+  "CreditScore": 742,
+  "Balance": 92805.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15630725,
+  "CreditScore": 649,
+  "Balance": 92786.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732644,
+  "CreditScore": 567,
+  "Balance": 92316.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643967,
+  "CreditScore": 652,
+  "Balance": 92208.54,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658716,
+  "CreditScore": 667,
+  "Balance": 92171.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15750867,
+  "CreditScore": 489,
+  "Balance": 92060.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643865,
+  "CreditScore": 601,
+  "Balance": 92055.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15771299,
+  "CreditScore": 707,
+  "Balance": 92053,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724863,
+  "CreditScore": 420,
+  "Balance": 91893.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608541,
+  "CreditScore": 498,
+  "Balance": 91857.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15601659,
+  "CreditScore": 496,
+  "Balance": 91680.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596671,
+  "CreditScore": 603,
+  "Balance": 91611.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15814816,
+  "CreditScore": 466,
+  "Balance": 91592.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15634844,
+  "CreditScore": 598,
+  "Balance": 91536.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15781553,
+  "CreditScore": 760,
+  "Balance": 91502.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745083,
+  "CreditScore": 613,
+  "Balance": 91415.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662501,
+  "CreditScore": 583,
+  "Balance": 91246.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15709016,
+  "CreditScore": 687,
+  "Balance": 91219.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15610972,
+  "CreditScore": 681,
+  "Balance": 91115.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603565,
+  "CreditScore": 603,
+  "Balance": 90778.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629985,
+  "CreditScore": 723,
+  "Balance": 90450,
+  "Exited": 1
+},
+{
+  "CustomerId": 15706815,
+  "CreditScore": 515,
+  "Balance": 90432.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797276,
+  "CreditScore": 662,
+  "Balance": 90350.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15671534,
+  "CreditScore": 646,
+  "Balance": 90212,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755521,
+  "CreditScore": 660,
+  "Balance": 90044.32,
+  "Exited": 1
+},
+{
+  "CustomerId": 15734610,
+  "CreditScore": 543,
+  "Balance": 89838.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654772,
+  "CreditScore": 640,
+  "Balance": 89799.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663438,
+  "CreditScore": 688,
+  "Balance": 89772.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755262,
+  "CreditScore": 608,
+  "Balance": 89763.84,
+  "Exited": 1
+},
+{
+  "CustomerId": 15715673,
+  "CreditScore": 651,
+  "Balance": 89743.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15686936,
+  "CreditScore": 676,
+  "Balance": 89634.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761554,
+  "CreditScore": 581,
+  "Balance": 89299.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15800061,
+  "CreditScore": 495,
+  "Balance": 89158.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720774,
+  "CreditScore": 850,
+  "Balance": 89118.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640409,
+  "CreditScore": 817,
+  "Balance": 89087.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15722965,
+  "CreditScore": 757,
+  "Balance": 89079.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641675,
+  "CreditScore": 611,
+  "Balance": 88915.37,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570379,
+  "CreditScore": 669,
+  "Balance": 88827.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591286,
+  "CreditScore": 731,
+  "Balance": 88826.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15778395,
+  "CreditScore": 762,
+  "Balance": 88815.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15622217,
+  "CreditScore": 538,
+  "Balance": 88758.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694666,
+  "CreditScore": 707,
+  "Balance": 88441.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15769959,
+  "CreditScore": 597,
+  "Balance": 88381.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792473,
+  "CreditScore": 598,
+  "Balance": 88379.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15610446,
+  "CreditScore": 714,
+  "Balance": 88308.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566531,
+  "CreditScore": 724,
+  "Balance": 88046.88,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745605,
+  "CreditScore": 722,
+  "Balance": 88011.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15698716,
+  "CreditScore": 620,
+  "Balance": 87926.24,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582325,
+  "CreditScore": 524,
+  "Balance": 87894.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15653251,
+  "CreditScore": 408,
+  "Balance": 87873.39,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612207,
+  "CreditScore": 840,
+  "Balance": 87779.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15656822,
+  "CreditScore": 568,
+  "Balance": 87612.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569917,
+  "CreditScore": 706,
+  "Balance": 87609.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784761,
+  "CreditScore": 554,
+  "Balance": 87603.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15803749,
+  "CreditScore": 498,
+  "Balance": 87541.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569571,
+  "CreditScore": 584,
+  "Balance": 87361.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733361,
+  "CreditScore": 651,
+  "Balance": 86714.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15702801,
+  "CreditScore": 677,
+  "Balance": 86616.35,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807609,
+  "CreditScore": 650,
+  "Balance": 86605.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720305,
+  "CreditScore": 591,
+  "Balance": 86376.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663933,
+  "CreditScore": 625,
+  "Balance": 86147.46,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797475,
+  "CreditScore": 720,
+  "Balance": 86102.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15599722,
+  "CreditScore": 609,
+  "Balance": 86053.52,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775761,
+  "CreditScore": 610,
+  "Balance": 86038.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15714485,
+  "CreditScore": 774,
+  "Balance": 85891.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15616221,
+  "CreditScore": 497,
+  "Balance": 85646.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15707861,
+  "CreditScore": 520,
+  "Balance": 85216.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15754940,
+  "CreditScore": 597,
+  "Balance": 85162.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627298,
+  "CreditScore": 589,
+  "Balance": 85146.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15700801,
+  "CreditScore": 850,
+  "Balance": 84445.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732202,
+  "CreditScore": 615,
+  "Balance": 83503.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782418,
+  "CreditScore": 589,
+  "Balance": 83495.11,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640852,
+  "CreditScore": 617,
+  "Balance": 83348.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15580914,
+  "CreditScore": 478,
+  "Balance": 83287.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612139,
+  "CreditScore": 786,
+  "Balance": 83036.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15795275,
+  "CreditScore": 521,
+  "Balance": 82940.25,
+  "Exited": 1
+},
+{
+  "CustomerId": 15646082,
+  "CreditScore": 676,
+  "Balance": 82909.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592000,
+  "CreditScore": 781,
+  "Balance": 82794.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654531,
+  "CreditScore": 477,
+  "Balance": 82559.42,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785352,
+  "CreditScore": 606,
+  "Balance": 82373.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15718289,
+  "CreditScore": 553,
+  "Balance": 82291.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15686099,
+  "CreditScore": 563,
+  "Balance": 82182.1,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662751,
+  "CreditScore": 655,
+  "Balance": 81954.6,
+  "Exited": 1
+},
+{
+  "CustomerId": 15590146,
+  "CreditScore": 630,
+  "Balance": 81947.76,
+  "Exited": 1
+},
+{
+  "CustomerId": 15777045,
+  "CreditScore": 783,
+  "Balance": 81811.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15709117,
+  "CreditScore": 823,
+  "Balance": 81576.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651900,
+  "CreditScore": 782,
+  "Balance": 81571.05,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658052,
+  "CreditScore": 626,
+  "Balance": 81553.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603942,
+  "CreditScore": 547,
+  "Balance": 81290.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592751,
+  "CreditScore": 684,
+  "Balance": 81245.79,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662698,
+  "CreditScore": 648,
+  "Balance": 81153.82,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737556,
+  "CreditScore": 590,
+  "Balance": 81076.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791373,
+  "CreditScore": 850,
+  "Balance": 80931.75,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661903,
+  "CreditScore": 699,
+  "Balance": 80764.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566030,
+  "CreditScore": 497,
+  "Balance": 80542.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743236,
+  "CreditScore": 687,
+  "Balance": 80538.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782181,
+  "CreditScore": 592,
+  "Balance": 80285.16,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782939,
+  "CreditScore": 747,
+  "Balance": 80214.36,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605742,
+  "CreditScore": 737,
+  "Balance": 80090.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15697360,
+  "CreditScore": 505,
+  "Balance": 79951.9,
+  "Exited": 1
+},
+{
+  "CustomerId": 15666095,
+  "CreditScore": 753,
+  "Balance": 79811.72,
+  "Exited": 1
+},
+{
+  "CustomerId": 15773221,
+  "CreditScore": 577,
+  "Balance": 79757.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768342,
+  "CreditScore": 718,
+  "Balance": 79475.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15674678,
+  "CreditScore": 731,
+  "Balance": 79120.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15717286,
+  "CreditScore": 675,
+  "Balance": 79035.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15576644,
+  "CreditScore": 687,
+  "Balance": 78939.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15679884,
+  "CreditScore": 544,
+  "Balance": 78314.63,
+  "Exited": 1
+},
+{
+  "CustomerId": 15756751,
+  "CreditScore": 596,
+  "Balance": 78126.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796115,
+  "CreditScore": 689,
+  "Balance": 78119.59,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732943,
+  "CreditScore": 574,
+  "Balance": 77967.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15714062,
+  "CreditScore": 690,
+  "Balance": 77641.99,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701687,
+  "CreditScore": 664,
+  "Balance": 77526.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578603,
+  "CreditScore": 584,
+  "Balance": 77354.37,
+  "Exited": 1
+},
+{
+  "CustomerId": 15721582,
+  "CreditScore": 644,
+  "Balance": 77270.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15637876,
+  "CreditScore": 663,
+  "Balance": 77253.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15800434,
+  "CreditScore": 811,
+  "Balance": 76915.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15815316,
+  "CreditScore": 644,
+  "Balance": 76817,
+  "Exited": 1
+},
+{
+  "CustomerId": 15790810,
+  "CreditScore": 844,
+  "Balance": 76319.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15726103,
+  "CreditScore": 689,
+  "Balance": 76296.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15798470,
+  "CreditScore": 764,
+  "Balance": 75990.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609011,
+  "CreditScore": 480,
+  "Balance": 75408.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15680278,
+  "CreditScore": 661,
+  "Balance": 75361.44,
+  "Exited": 1
+},
+{
+  "CustomerId": 15675518,
+  "CreditScore": 499,
+  "Balance": 75225.53,
+  "Exited": 1
+},
+{
+  "CustomerId": 15634974,
+  "CreditScore": 614,
+  "Balance": 75150.34,
+  "Exited": 1
+},
+{
+  "CustomerId": 15682355,
+  "CreditScore": 772,
+  "Balance": 75075.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15777797,
+  "CreditScore": 689,
+  "Balance": 75075.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745326,
+  "CreditScore": 538,
+  "Balance": 75051.49,
+  "Exited": 1
+},
+{
+  "CustomerId": 15678284,
+  "CreditScore": 651,
+  "Balance": 74623.5,
+  "Exited": 1
+},
+{
+  "CustomerId": 15676895,
+  "CreditScore": 547,
+  "Balance": 74596.15,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623107,
+  "CreditScore": 686,
+  "Balance": 74274.87,
+  "Exited": 1
+},
+{
+  "CustomerId": 15765982,
+  "CreditScore": 735,
+  "Balance": 74135.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15697801,
+  "CreditScore": 605,
+  "Balance": 74129.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15613699,
+  "CreditScore": 430,
+  "Balance": 73937.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15587233,
+  "CreditScore": 457,
+  "Balance": 73700.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15681476,
+  "CreditScore": 520,
+  "Balance": 73493.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591091,
+  "CreditScore": 644,
+  "Balance": 73348.56,
+  "Exited": 1
+},
+{
+  "CustomerId": 15620981,
+  "CreditScore": 684,
+  "Balance": 73309.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15707968,
+  "CreditScore": 545,
+  "Balance": 73211.12,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704657,
+  "CreditScore": 601,
+  "Balance": 72647.64,
+  "Exited": 1
+},
+{
+  "CustomerId": 15766017,
+  "CreditScore": 615,
+  "Balance": 72309.3,
+  "Exited": 1
+},
+{
+  "CustomerId": 15665283,
+  "CreditScore": 610,
+  "Balance": 72092.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15794360,
+  "CreditScore": 592,
+  "Balance": 71816.74,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775703,
+  "CreditScore": 702,
+  "Balance": 71281.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591985,
+  "CreditScore": 708,
+  "Balance": 70754.18,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608653,
+  "CreditScore": 521,
+  "Balance": 70731.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15756920,
+  "CreditScore": 576,
+  "Balance": 70655.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15723950,
+  "CreditScore": 684,
+  "Balance": 70291.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15793070,
+  "CreditScore": 494,
+  "Balance": 69974.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603111,
+  "CreditScore": 850,
+  "Balance": 69608.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15692443,
+  "CreditScore": 612,
+  "Balance": 69478.57,
+  "Exited": 1
+},
+{
+  "CustomerId": 15781129,
+  "CreditScore": 687,
+  "Balance": 69434.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775590,
+  "CreditScore": 482,
+  "Balance": 69329.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684951,
+  "CreditScore": 542,
+  "Balance": 68892.77,
+  "Exited": 1
+},
+{
+  "CustomerId": 15598086,
+  "CreditScore": 624,
+  "Balance": 68639.57,
+  "Exited": 1
+},
+{
+  "CustomerId": 15815626,
+  "CreditScore": 640,
+  "Balance": 68432.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577178,
+  "CreditScore": 511,
+  "Balance": 68375.27,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694860,
+  "CreditScore": 675,
+  "Balance": 68065.8,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738181,
+  "CreditScore": 850,
+  "Balance": 67996.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690647,
+  "CreditScore": 582,
+  "Balance": 67563.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15773723,
+  "CreditScore": 588,
+  "Balance": 67178.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15631189,
+  "CreditScore": 613,
+  "Balance": 67111.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641934,
+  "CreditScore": 749,
+  "Balance": 66582.81,
+  "Exited": 1
+},
+{
+  "CustomerId": 15800031,
+  "CreditScore": 681,
+  "Balance": 66338.68,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704788,
+  "CreditScore": 812,
+  "Balance": 66079.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15687658,
+  "CreditScore": 716,
+  "Balance": 65971.61,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596181,
+  "CreditScore": 542,
+  "Balance": 65942.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804131,
+  "CreditScore": 850,
+  "Balance": 65407.16,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664849,
+  "CreditScore": 573,
+  "Balance": 65269.23,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690743,
+  "CreditScore": 536,
+  "Balance": 65190.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15758116,
+  "CreditScore": 666,
+  "Balance": 64646.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15730044,
+  "CreditScore": 809,
+  "Balance": 64497.94,
+  "Exited": 1
+},
+{
+  "CustomerId": 15758845,
+  "CreditScore": 590,
+  "Balance": 64345.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727299,
+  "CreditScore": 445,
+  "Balance": 64119.38,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710689,
+  "CreditScore": 578,
+  "Balance": 63609.92,
+  "Exited": 1
+},
+{
+  "CustomerId": 15650026,
+  "CreditScore": 513,
+  "Balance": 63562.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15811565,
+  "CreditScore": 705,
+  "Balance": 63488.7,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643630,
+  "CreditScore": 770,
+  "Balance": 63127.41,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643916,
+  "CreditScore": 619,
+  "Balance": 62400.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15765300,
+  "CreditScore": 596,
+  "Balance": 62389.03,
+  "Exited": 1
+},
+{
+  "CustomerId": 15799358,
+  "CreditScore": 516,
+  "Balance": 62212.29,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720929,
+  "CreditScore": 604,
+  "Balance": 62094.71,
+  "Exited": 1
+},
+{
+  "CustomerId": 15647725,
+  "CreditScore": 675,
+  "Balance": 62055.17,
+  "Exited": 1
+},
+{
+  "CustomerId": 15747288,
+  "CreditScore": 838,
+  "Balance": 61671.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15754577,
+  "CreditScore": 556,
+  "Balance": 61354.14,
+  "Exited": 1
+},
+{
+  "CustomerId": 15683339,
+  "CreditScore": 656,
+  "Balance": 59877.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15597930,
+  "CreditScore": 646,
+  "Balance": 59669.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15584364,
+  "CreditScore": 652,
+  "Balance": 59486.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801265,
+  "CreditScore": 689,
+  "Balance": 57784.22,
+  "Exited": 1
+},
+{
+  "CustomerId": 15613102,
+  "CreditScore": 670,
+  "Balance": 57530.06,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804853,
+  "CreditScore": 781,
+  "Balance": 57098.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15751203,
+  "CreditScore": 702,
+  "Balance": 56738.47,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684269,
+  "CreditScore": 707,
+  "Balance": 56674.48,
+  "Exited": 1
+},
+{
+  "CustomerId": 15613189,
+  "CreditScore": 774,
+  "Balance": 56580.93,
+  "Exited": 1
+},
+{
+  "CustomerId": 15726931,
+  "CreditScore": 715,
+  "Balance": 56214.85,
+  "Exited": 1
+},
+{
+  "CustomerId": 15779581,
+  "CreditScore": 734,
+  "Balance": 55853.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15798895,
+  "CreditScore": 525,
+  "Balance": 55328.4,
+  "Exited": 1
+},
+{
+  "CustomerId": 15575759,
+  "CreditScore": 583,
+  "Balance": 54428.37,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578799,
+  "CreditScore": 625,
+  "Balance": 53772.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15702462,
+  "CreditScore": 619,
+  "Balance": 52831.13,
+  "Exited": 1
+},
+{
+  "CustomerId": 15611318,
+  "CreditScore": 599,
+  "Balance": 51690.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15622518,
+  "CreditScore": 768,
+  "Balance": 51116.26,
+  "Exited": 1
+},
+{
+  "CustomerId": 15624820,
+  "CreditScore": 683,
+  "Balance": 50911.21,
+  "Exited": 1
+},
+{
+  "CustomerId": 15808175,
+  "CreditScore": 557,
+  "Balance": 49572.73,
+  "Exited": 1
+},
+{
+  "CustomerId": 15674328,
+  "CreditScore": 670,
+  "Balance": 47364.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669783,
+  "CreditScore": 586,
+  "Balance": 47020.65,
+  "Exited": 1
+},
+{
+  "CustomerId": 15610383,
+  "CreditScore": 628,
+  "Balance": 46870.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593778,
+  "CreditScore": 779,
+  "Balance": 46388.16,
+  "Exited": 1
+},
+{
+  "CustomerId": 15753110,
+  "CreditScore": 720,
+  "Balance": 45752.78,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603749,
+  "CreditScore": 564,
+  "Balance": 45472.28,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743007,
+  "CreditScore": 643,
+  "Balance": 45144.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569249,
+  "CreditScore": 576,
+  "Balance": 44582.07,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635364,
+  "CreditScore": 618,
+  "Balance": 44301.43,
+  "Exited": 1
+},
+{
+  "CustomerId": 15813412,
+  "CreditScore": 721,
+  "Balance": 44020.89,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582129,
+  "CreditScore": 517,
+  "Balance": 43772.66,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569807,
+  "CreditScore": 673,
+  "Balance": 42157.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15740345,
+  "CreditScore": 657,
+  "Balance": 41473.33,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612350,
+  "CreditScore": 691,
+  "Balance": 40915.55,
+  "Exited": 1
+},
+{
+  "CustomerId": 15611186,
+  "CreditScore": 609,
+  "Balance": 39344.83,
+  "Exited": 1
+},
+{
+  "CustomerId": 15773283,
+  "CreditScore": 641,
+  "Balance": 38340.02,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629338,
+  "CreditScore": 658,
+  "Balance": 36566.96,
+  "Exited": 1
+},
+{
+  "CustomerId": 15574761,
+  "CreditScore": 466,
+  "Balance": 33563.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15649292,
+  "CreditScore": 748,
+  "Balance": 29602.08,
+  "Exited": 1
+},
+{
+  "CustomerId": 15594878,
+  "CreditScore": 661,
+  "Balance": 28082.95,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690925,
+  "CreditScore": 527,
+  "Balance": 27755.97,
+  "Exited": 1
+},
+{
+  "CustomerId": 15800083,
+  "CreditScore": 559,
+  "Balance": 24043.45,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669011,
+  "CreditScore": 659,
+  "Balance": 23503.31,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713774,
+  "CreditScore": 644,
+  "Balance": 12459.19,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806771,
+  "CreditScore": 753,
+  "Balance": 3768.69,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664543,
+  "CreditScore": 699,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806027,
+  "CreditScore": 556,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15750684,
+  "CreditScore": 719,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782247,
+  "CreditScore": 540,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15653347,
+  "CreditScore": 560,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737025,
+  "CreditScore": 635,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710366,
+  "CreditScore": 569,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15716085,
+  "CreditScore": 739,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684548,
+  "CreditScore": 556,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15648577,
+  "CreditScore": 493,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720702,
+  "CreditScore": 789,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15589715,
+  "CreditScore": 584,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651352,
+  "CreditScore": 529,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792650,
+  "CreditScore": 382,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15587038,
+  "CreditScore": 654,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627665,
+  "CreditScore": 614,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713655,
+  "CreditScore": 720,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743871,
+  "CreditScore": 567,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15625080,
+  "CreditScore": 745,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603764,
+  "CreditScore": 560,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15758372,
+  "CreditScore": 674,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15575119,
+  "CreditScore": 779,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15680752,
+  "CreditScore": 675,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15617052,
+  "CreditScore": 782,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772073,
+  "CreditScore": 664,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15726490,
+  "CreditScore": 782,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15707637,
+  "CreditScore": 765,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15693199,
+  "CreditScore": 739,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15739858,
+  "CreditScore": 618,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15780254,
+  "CreditScore": 654,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15589475,
+  "CreditScore": 591,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15770474,
+  "CreditScore": 685,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768072,
+  "CreditScore": 688,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15712403,
+  "CreditScore": 589,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15611430,
+  "CreditScore": 690,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737047,
+  "CreditScore": 754,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641359,
+  "CreditScore": 662,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592387,
+  "CreditScore": 566,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694456,
+  "CreditScore": 756,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733973,
+  "CreditScore": 850,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15671137,
+  "CreditScore": 549,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15759284,
+  "CreditScore": 750,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609704,
+  "CreditScore": 608,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15734711,
+  "CreditScore": 373,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585888,
+  "CreditScore": 553,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15686242,
+  "CreditScore": 771,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732438,
+  "CreditScore": 561,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15581626,
+  "CreditScore": 664,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15700212,
+  "CreditScore": 475,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15633043,
+  "CreditScore": 545,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789097,
+  "CreditScore": 644,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15586976,
+  "CreditScore": 566,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720071,
+  "CreditScore": 535,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15809137,
+  "CreditScore": 453,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15595228,
+  "CreditScore": 815,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15607263,
+  "CreditScore": 788,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15632280,
+  "CreditScore": 544,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592716,
+  "CreditScore": 559,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15744582,
+  "CreditScore": 680,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15699247,
+  "CreditScore": 791,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15777907,
+  "CreditScore": 791,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606755,
+  "CreditScore": 597,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15730394,
+  "CreditScore": 709,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733777,
+  "CreditScore": 817,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15809736,
+  "CreditScore": 664,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15746569,
+  "CreditScore": 589,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15765173,
+  "CreditScore": 350,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15744327,
+  "CreditScore": 564,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15659092,
+  "CreditScore": 621,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689081,
+  "CreditScore": 692,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804586,
+  "CreditScore": 376,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15714981,
+  "CreditScore": 476,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15726720,
+  "CreditScore": 480,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15617197,
+  "CreditScore": 524,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641688,
+  "CreditScore": 644,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15767474,
+  "CreditScore": 481,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585362,
+  "CreditScore": 749,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15592104,
+  "CreditScore": 655,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636428,
+  "CreditScore": 703,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569248,
+  "CreditScore": 554,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15691785,
+  "CreditScore": 850,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15645323,
+  "CreditScore": 630,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593499,
+  "CreditScore": 686,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812893,
+  "CreditScore": 629,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15584156,
+  "CreditScore": 593,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591915,
+  "CreditScore": 533,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15687626,
+  "CreditScore": 527,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15752026,
+  "CreditScore": 691,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15753847,
+  "CreditScore": 645,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658969,
+  "CreditScore": 711,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738088,
+  "CreditScore": 634,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578787,
+  "CreditScore": 641,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761487,
+  "CreditScore": 678,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585066,
+  "CreditScore": 660,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636999,
+  "CreditScore": 414,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711789,
+  "CreditScore": 768,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623989,
+  "CreditScore": 435,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684316,
+  "CreditScore": 532,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605279,
+  "CreditScore": 792,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15579706,
+  "CreditScore": 611,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690733,
+  "CreditScore": 608,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15814846,
+  "CreditScore": 691,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15730038,
+  "CreditScore": 706,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15719348,
+  "CreditScore": 513,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15594612,
+  "CreditScore": 702,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15584532,
+  "CreditScore": 709,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15793949,
+  "CreditScore": 726,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15717770,
+  "CreditScore": 850,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15756026,
+  "CreditScore": 790,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612525,
+  "CreditScore": 499,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15716608,
+  "CreditScore": 651,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15600974,
+  "CreditScore": 516,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804919,
+  "CreditScore": 670,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15699309,
+  "CreditScore": 510,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15714466,
+  "CreditScore": 846,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733247,
+  "CreditScore": 850,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15719377,
+  "CreditScore": 804,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15699095,
+  "CreditScore": 603,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15722246,
+  "CreditScore": 742,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15808557,
+  "CreditScore": 695,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15778410,
+  "CreditScore": 533,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658057,
+  "CreditScore": 812,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15744517,
+  "CreditScore": 735,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15658768,
+  "CreditScore": 547,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15645572,
+  "CreditScore": 743,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609083,
+  "CreditScore": 544,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15571928,
+  "CreditScore": 679,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15730076,
+  "CreditScore": 651,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15651674,
+  "CreditScore": 438,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776780,
+  "CreditScore": 608,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15759618,
+  "CreditScore": 535,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15713483,
+  "CreditScore": 793,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15683403,
+  "CreditScore": 611,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15809087,
+  "CreditScore": 598,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801411,
+  "CreditScore": 623,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15665956,
+  "CreditScore": 509,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15752081,
+  "CreditScore": 468,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15735246,
+  "CreditScore": 798,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588614,
+  "CreditScore": 753,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603846,
+  "CreditScore": 711,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15622985,
+  "CreditScore": 679,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774857,
+  "CreditScore": 460,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15813590,
+  "CreditScore": 610,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15753337,
+  "CreditScore": 555,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15803202,
+  "CreditScore": 350,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635942,
+  "CreditScore": 576,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15794580,
+  "CreditScore": 599,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657306,
+  "CreditScore": 567,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782210,
+  "CreditScore": 714,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606613,
+  "CreditScore": 655,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15814405,
+  "CreditScore": 418,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15799811,
+  "CreditScore": 724,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664860,
+  "CreditScore": 692,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15792328,
+  "CreditScore": 475,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684181,
+  "CreditScore": 643,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15787529,
+  "CreditScore": 592,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15618936,
+  "CreditScore": 688,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15590201,
+  "CreditScore": 500,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15600399,
+  "CreditScore": 598,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15700854,
+  "CreditScore": 595,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15688963,
+  "CreditScore": 731,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15717398,
+  "CreditScore": 549,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15622897,
+  "CreditScore": 646,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15628947,
+  "CreditScore": 693,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664547,
+  "CreditScore": 760,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15576683,
+  "CreditScore": 568,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663987,
+  "CreditScore": 723,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772243,
+  "CreditScore": 612,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15571059,
+  "CreditScore": 734,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807900,
+  "CreditScore": 575,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15599211,
+  "CreditScore": 707,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15619653,
+  "CreditScore": 666,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15686974,
+  "CreditScore": 751,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710743,
+  "CreditScore": 621,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15780805,
+  "CreditScore": 585,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585901,
+  "CreditScore": 717,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15646513,
+  "CreditScore": 803,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588248,
+  "CreditScore": 617,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15674148,
+  "CreditScore": 579,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15683053,
+  "CreditScore": 809,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782454,
+  "CreditScore": 552,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627305,
+  "CreditScore": 606,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641319,
+  "CreditScore": 518,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774401,
+  "CreditScore": 773,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15574692,
+  "CreditScore": 667,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807728,
+  "CreditScore": 530,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15725794,
+  "CreditScore": 659,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690188,
+  "CreditScore": 631,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15666055,
+  "CreditScore": 705,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15758606,
+  "CreditScore": 738,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15765694,
+  "CreditScore": 584,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15748797,
+  "CreditScore": 636,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15725679,
+  "CreditScore": 531,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15747097,
+  "CreditScore": 611,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15814092,
+  "CreditScore": 626,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689598,
+  "CreditScore": 722,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812616,
+  "CreditScore": 707,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15761670,
+  "CreditScore": 695,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15793890,
+  "CreditScore": 728,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15760446,
+  "CreditScore": 598,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15603914,
+  "CreditScore": 614,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15675964,
+  "CreditScore": 672,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743411,
+  "CreditScore": 609,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15697510,
+  "CreditScore": 707,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15774854,
+  "CreditScore": 592,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15757535,
+  "CreditScore": 647,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15810390,
+  "CreditScore": 718,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663706,
+  "CreditScore": 777,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569050,
+  "CreditScore": 444,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15712536,
+  "CreditScore": 625,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588080,
+  "CreditScore": 675,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672012,
+  "CreditScore": 773,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15604138,
+  "CreditScore": 749,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15794056,
+  "CreditScore": 668,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15634602,
+  "CreditScore": 619,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15747208,
+  "CreditScore": 608,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807525,
+  "CreditScore": 447,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664907,
+  "CreditScore": 527,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15643158,
+  "CreditScore": 598,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775886,
+  "CreditScore": 670,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15611331,
+  "CreditScore": 511,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15768763,
+  "CreditScore": 562,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15678497,
+  "CreditScore": 850,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782608,
+  "CreditScore": 743,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15615296,
+  "CreditScore": 405,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15672432,
+  "CreditScore": 594,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641782,
+  "CreditScore": 540,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15757559,
+  "CreditScore": 595,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15729110,
+  "CreditScore": 729,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15626795,
+  "CreditScore": 672,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654457,
+  "CreditScore": 685,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15591740,
+  "CreditScore": 590,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15587611,
+  "CreditScore": 537,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15664555,
+  "CreditScore": 587,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737998,
+  "CreditScore": 529,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711314,
+  "CreditScore": 589,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569666,
+  "CreditScore": 517,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15728706,
+  "CreditScore": 534,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15670584,
+  "CreditScore": 646,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15804038,
+  "CreditScore": 740,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15805704,
+  "CreditScore": 745,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15696373,
+  "CreditScore": 687,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15784958,
+  "CreditScore": 797,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15810460,
+  "CreditScore": 708,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15676571,
+  "CreditScore": 850,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15686670,
+  "CreditScore": 588,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15644692,
+  "CreditScore": 546,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15582849,
+  "CreditScore": 757,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711028,
+  "CreditScore": 534,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15805690,
+  "CreditScore": 694,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588695,
+  "CreditScore": 833,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15735270,
+  "CreditScore": 767,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801942,
+  "CreditScore": 619,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15813659,
+  "CreditScore": 594,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15746199,
+  "CreditScore": 558,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724076,
+  "CreditScore": 815,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15728564,
+  "CreditScore": 682,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15814430,
+  "CreditScore": 747,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15806570,
+  "CreditScore": 763,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15646720,
+  "CreditScore": 628,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15717489,
+  "CreditScore": 835,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15666711,
+  "CreditScore": 586,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785367,
+  "CreditScore": 651,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612478,
+  "CreditScore": 525,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15708534,
+  "CreditScore": 524,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15781619,
+  "CreditScore": 785,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15653275,
+  "CreditScore": 785,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15570931,
+  "CreditScore": 620,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15590349,
+  "CreditScore": 732,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15706557,
+  "CreditScore": 626,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15657535,
+  "CreditScore": 590,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577359,
+  "CreditScore": 767,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15749401,
+  "CreditScore": 686,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661162,
+  "CreditScore": 526,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15790630,
+  "CreditScore": 619,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15644179,
+  "CreditScore": 606,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15781975,
+  "CreditScore": 708,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15757306,
+  "CreditScore": 738,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15808544,
+  "CreditScore": 747,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15749328,
+  "CreditScore": 697,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15590234,
+  "CreditScore": 697,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662426,
+  "CreditScore": 649,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737267,
+  "CreditScore": 676,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15799910,
+  "CreditScore": 793,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15698953,
+  "CreditScore": 636,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15638607,
+  "CreditScore": 546,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596455,
+  "CreditScore": 546,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701280,
+  "CreditScore": 576,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796910,
+  "CreditScore": 625,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15654000,
+  "CreditScore": 705,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15573851,
+  "CreditScore": 735,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684960,
+  "CreditScore": 559,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15703728,
+  "CreditScore": 700,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15666297,
+  "CreditScore": 706,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15624641,
+  "CreditScore": 740,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15681332,
+  "CreditScore": 437,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15568006,
+  "CreditScore": 634,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15585853,
+  "CreditScore": 743,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15632665,
+  "CreditScore": 832,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15778149,
+  "CreditScore": 538,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15673984,
+  "CreditScore": 536,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15783225,
+  "CreditScore": 737,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15593094,
+  "CreditScore": 516,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15621004,
+  "CreditScore": 603,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15702912,
+  "CreditScore": 752,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636736,
+  "CreditScore": 611,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15734524,
+  "CreditScore": 653,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15703037,
+  "CreditScore": 618,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15610416,
+  "CreditScore": 745,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689781,
+  "CreditScore": 826,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15633213,
+  "CreditScore": 628,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15700263,
+  "CreditScore": 569,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776947,
+  "CreditScore": 637,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704160,
+  "CreditScore": 648,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745399,
+  "CreditScore": 649,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15746012,
+  "CreditScore": 729,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15673372,
+  "CreditScore": 635,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15729718,
+  "CreditScore": 610,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15791958,
+  "CreditScore": 849,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15691513,
+  "CreditScore": 592,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15725906,
+  "CreditScore": 665,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15694566,
+  "CreditScore": 602,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15594133,
+  "CreditScore": 697,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15586479,
+  "CreditScore": 692,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15578141,
+  "CreditScore": 592,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15790204,
+  "CreditScore": 663,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677052,
+  "CreditScore": 589,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745266,
+  "CreditScore": 434,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15753840,
+  "CreditScore": 524,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596303,
+  "CreditScore": 688,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15587174,
+  "CreditScore": 726,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15587507,
+  "CreditScore": 850,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605698,
+  "CreditScore": 746,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15565706,
+  "CreditScore": 612,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15712483,
+  "CreditScore": 608,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15736510,
+  "CreditScore": 605,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15729201,
+  "CreditScore": 682,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15673877,
+  "CreditScore": 490,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15738715,
+  "CreditScore": 600,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15751455,
+  "CreditScore": 469,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755241,
+  "CreditScore": 714,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711446,
+  "CreditScore": 569,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15756625,
+  "CreditScore": 752,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15775294,
+  "CreditScore": 692,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15810829,
+  "CreditScore": 618,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15625545,
+  "CreditScore": 712,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15801436,
+  "CreditScore": 696,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15706799,
+  "CreditScore": 719,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15803538,
+  "CreditScore": 695,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15740487,
+  "CreditScore": 627,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566495,
+  "CreditScore": 704,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15773013,
+  "CreditScore": 633,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720371,
+  "CreditScore": 652,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15725945,
+  "CreditScore": 659,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15597968,
+  "CreditScore": 617,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710012,
+  "CreditScore": 738,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15650575,
+  "CreditScore": 720,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583353,
+  "CreditScore": 610,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15656683,
+  "CreditScore": 551,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15596984,
+  "CreditScore": 629,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15659800,
+  "CreditScore": 584,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15629677,
+  "CreditScore": 687,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15679145,
+  "CreditScore": 706,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612095,
+  "CreditScore": 751,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15573599,
+  "CreditScore": 506,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623219,
+  "CreditScore": 596,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15747534,
+  "CreditScore": 595,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15728456,
+  "CreditScore": 604,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15782096,
+  "CreditScore": 616,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15706232,
+  "CreditScore": 595,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15636023,
+  "CreditScore": 619,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15794566,
+  "CreditScore": 678,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724223,
+  "CreditScore": 545,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15612064,
+  "CreditScore": 474,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15644200,
+  "CreditScore": 807,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15635116,
+  "CreditScore": 659,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745295,
+  "CreditScore": 727,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15698528,
+  "CreditScore": 599,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15609623,
+  "CreditScore": 637,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15693376,
+  "CreditScore": 741,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15729954,
+  "CreditScore": 586,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15641312,
+  "CreditScore": 615,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15758901,
+  "CreditScore": 713,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15800062,
+  "CreditScore": 850,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733261,
+  "CreditScore": 688,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15711834,
+  "CreditScore": 650,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15777060,
+  "CreditScore": 770,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15727490,
+  "CreditScore": 661,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15769216,
+  "CreditScore": 601,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15710164,
+  "CreditScore": 523,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15665077,
+  "CreditScore": 598,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15685309,
+  "CreditScore": 669,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15680303,
+  "CreditScore": 594,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15737795,
+  "CreditScore": 512,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15607312,
+  "CreditScore": 648,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15704583,
+  "CreditScore": 651,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15733234,
+  "CreditScore": 777,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15720919,
+  "CreditScore": 667,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15749905,
+  "CreditScore": 698,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15679738,
+  "CreditScore": 527,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15662488,
+  "CreditScore": 627,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15587419,
+  "CreditScore": 611,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15789109,
+  "CreditScore": 686,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15724858,
+  "CreditScore": 688,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15809320,
+  "CreditScore": 845,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15776454,
+  "CreditScore": 603,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15785782,
+  "CreditScore": 513,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15584090,
+  "CreditScore": 621,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755178,
+  "CreditScore": 660,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15746333,
+  "CreditScore": 562,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15690546,
+  "CreditScore": 618,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797160,
+  "CreditScore": 492,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15598751,
+  "CreditScore": 556,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15743828,
+  "CreditScore": 691,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623944,
+  "CreditScore": 511,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677804,
+  "CreditScore": 783,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15676404,
+  "CreditScore": 672,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15689341,
+  "CreditScore": 655,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577078,
+  "CreditScore": 539,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15755678,
+  "CreditScore": 534,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15751392,
+  "CreditScore": 689,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15745324,
+  "CreditScore": 599,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15757952,
+  "CreditScore": 651,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15772781,
+  "CreditScore": 703,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15803456,
+  "CreditScore": 641,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15683503,
+  "CreditScore": 601,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15682421,
+  "CreditScore": 683,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15677020,
+  "CreditScore": 570,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15676519,
+  "CreditScore": 615,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15783030,
+  "CreditScore": 685,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15810723,
+  "CreditScore": 607,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15676937,
+  "CreditScore": 635,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15601410,
+  "CreditScore": 744,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797165,
+  "CreditScore": 703,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15580579,
+  "CreditScore": 490,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15697844,
+  "CreditScore": 721,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15630592,
+  "CreditScore": 516,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605916,
+  "CreditScore": 659,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15797767,
+  "CreditScore": 600,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15576550,
+  "CreditScore": 619,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15594515,
+  "CreditScore": 568,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15663134,
+  "CreditScore": 535,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15723318,
+  "CreditScore": 619,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627847,
+  "CreditScore": 850,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15588904,
+  "CreditScore": 692,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15779522,
+  "CreditScore": 736,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566312,
+  "CreditScore": 660,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15606887,
+  "CreditScore": 775,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15788131,
+  "CreditScore": 653,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15691004,
+  "CreditScore": 407,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15709941,
+  "CreditScore": 753,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684461,
+  "CreditScore": 469,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15661409,
+  "CreditScore": 542,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15760216,
+  "CreditScore": 718,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15757607,
+  "CreditScore": 623,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15746674,
+  "CreditScore": 730,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15750545,
+  "CreditScore": 629,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15649853,
+  "CreditScore": 625,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15793455,
+  "CreditScore": 627,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15790455,
+  "CreditScore": 478,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15610343,
+  "CreditScore": 705,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15608528,
+  "CreditScore": 645,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15577107,
+  "CreditScore": 657,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15613886,
+  "CreditScore": 722,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15595592,
+  "CreditScore": 708,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15623712,
+  "CreditScore": 453,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15631240,
+  "CreditScore": 645,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15589076,
+  "CreditScore": 737,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15605037,
+  "CreditScore": 818,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15649121,
+  "CreditScore": 665,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15644833,
+  "CreditScore": 675,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15802593,
+  "CreditScore": 504,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15684173,
+  "CreditScore": 687,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15602731,
+  "CreditScore": 724,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15732270,
+  "CreditScore": 727,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701439,
+  "CreditScore": 698,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15639117,
+  "CreditScore": 624,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15579212,
+  "CreditScore": 638,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15678201,
+  "CreditScore": 548,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15589449,
+  "CreditScore": 815,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15701537,
+  "CreditScore": 756,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15813113,
+  "CreditScore": 795,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15566708,
+  "CreditScore": 444,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807163,
+  "CreditScore": 537,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15812888,
+  "CreditScore": 447,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15583073,
+  "CreditScore": 771,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15691817,
+  "CreditScore": 547,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15644796,
+  "CreditScore": 821,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15618774,
+  "CreditScore": 474,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15579617,
+  "CreditScore": 489,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15796957,
+  "CreditScore": 597,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15615207,
+  "CreditScore": 792,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15594898,
+  "CreditScore": 731,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15807563,
+  "CreditScore": 841,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15615126,
+  "CreditScore": 780,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15777873,
+  "CreditScore": 628,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15569432,
+  "CreditScore": 656,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15669887,
+  "CreditScore": 839,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15640074,
+  "CreditScore": 666,
+  "Balance": 0,
+  "Exited": 1
+},
+{
+  "CustomerId": 15627840,
+  "CreditScore": 682,
+  "Balance": 0,
+  "Exited": 1
+}]
