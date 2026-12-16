@@ -1,0 +1,408 @@
+{
+  "assignment": "Assignment 2 — Two Business Problems, Analysed With Queries",
+  "title": "Formula 1 Competitive Performance and Operational Reliability",
+  "student_id": "075068",
+  "database": "f1_performance_analytics",
+  "scope": "2022–2024 Grand Prix driver entries; 68 races, 1,359 recorded entries and 12 source constructor identities. Each constructor-season is benchmarked separately. Sprint results excluded.",
+  "source_and_model": "dataset_and_model.json",
+  "problem_definitions": "business_problems.json",
+  "query_reference": "../queries/analysis_queries.json",
+  "analysis_method": "All four database analysis queries were executed by the student using MongoDB Compass. Results are the actual exported JSON arrays. Summary arithmetic and reconciliation of the provided exports against the preparation log are recorded below. The validation evidence is documented separately, distinguishing observed previews from complete analysis exports.",
+  "business_problems": [
+    {
+      "id": "BP01",
+      "title": "Competitive performance and race execution",
+      "stakeholder": "Team Principal and Sporting Director",
+      "decision": "Prioritize performance review and benchmark scoring consistency and grid-to-finish conversion.",
+      "population": "All 1,359 recorded Grand Prix entries for points and top-10 metrics; only 1,134 eligible entries for the average positions-gained metric.",
+      "period": "2022–2024 inclusive; Grand Prix only",
+      "query_ids": [
+        "Q01",
+        "Q02"
+      ],
+      "results": [
+        {
+          "query": "Q01",
+          "source_output": "../outputs/Q01_output.json",
+          "observed_documents": 30,
+          "metric": "Points per recorded entry, with top-10 rate as a complementary performance indicator",
+          "season_leaders": [
+            {
+              "season": 2022,
+              "constructor": "Red Bull",
+              "totalPoints": 724,
+              "entries": 44,
+              "pointsPerEntry": 16.454545454545453,
+              "top10Finishes": 39,
+              "top10Percentage": 88.63636363636364
+            },
+            {
+              "season": 2023,
+              "constructor": "Red Bull",
+              "totalPoints": 790,
+              "entries": 44,
+              "pointsPerEntry": 17.954545454545453,
+              "top10Finishes": 41,
+              "top10Percentage": 93.18181818181817
+            },
+            {
+              "season": 2024,
+              "constructor": "McLaren",
+              "totalPoints": 609,
+              "entries": 48,
+              "pointsPerEntry": 12.6875,
+              "top10Finishes": 46,
+              "top10Percentage": 95.83333333333334
+            }
+          ],
+          "observed_trend": [
+            {
+              "season": 2022,
+              "McLaren": {
+                "points": 150,
+                "entries": 44,
+                "pointsPerEntry": 3.409090909090909,
+                "top10Percentage": 54.54545454545454
+              },
+              "Red Bull": {
+                "points": 724,
+                "entries": 44,
+                "pointsPerEntry": 16.454545454545453,
+                "top10Percentage": 88.63636363636364
+              }
+            },
+            {
+              "season": 2023,
+              "McLaren": {
+                "points": 266,
+                "entries": 44,
+                "pointsPerEntry": 6.045454545454546,
+                "top10Percentage": 61.36363636363637
+              },
+              "Red Bull": {
+                "points": 790,
+                "entries": 44,
+                "pointsPerEntry": 17.954545454545453,
+                "top10Percentage": 93.18181818181817
+              }
+            },
+            {
+              "season": 2024,
+              "McLaren": {
+                "points": 609,
+                "entries": 48,
+                "pointsPerEntry": 12.6875,
+                "top10Percentage": 95.83333333333334
+              },
+              "Red Bull": {
+                "points": 537,
+                "entries": 48,
+                "pointsPerEntry": 11.1875,
+                "top10Percentage": 81.25
+              }
+            }
+          ],
+          "finding": "Red Bull led by Grand Prix points per entry in 2022 and 2023; McLaren led in 2024. McLaren increased its points per entry from 3.41 to 12.69, approximately 272% relative improvement, and top-10 rate from 54.55% to 95.83%, approximately 41.29 percentage points.",
+          "business_meaning": "A per-entry metric supports comparison across seasons of different lengths. Top-10 frequency complements points per entry by showing consistency of scoring-position finishes.",
+          "ranking": "All 30 groups meet the minimum of 40 recorded entries. Seasonal rankings are descriptive; no statistical significance is inferred."
+        },
+        {
+          "query": "Q02",
+          "source_output": "../outputs/Q02_output.json",
+          "observed_documents": 30,
+          "season_leaders": [
+            {
+              "season": 2022,
+              "constructor": "Aston Martin",
+              "eligibleEntries": 37,
+              "totalPositionsGained": 130,
+              "avgPositionsGained": 3.5135135135135136
+            },
+            {
+              "season": 2023,
+              "constructor": "Red Bull",
+              "eligibleEntries": 40,
+              "totalPositionsGained": 121,
+              "avgPositionsGained": 3.025
+            },
+            {
+              "season": 2024,
+              "constructor": "Mercedes",
+              "eligibleEntries": 42,
+              "totalPositionsGained": 60,
+              "avgPositionsGained": 1.4285714285714286
+            }
+          ],
+          "complementary_comparison": {
+            "season": 2024,
+            "constructor": "McLaren",
+            "eligibleEntries": 48,
+            "totalPositionsGained": -15,
+            "avgPositionsGained": -0.3125,
+            "pointsPerEntry": 12.6875
+          },
+          "finding": "The grid-gain leader differs from the points-per-entry leader in 2022 and 2024. McLaren's 2024 average grid gain was -0.3125 despite leading on points per entry. This does not imply poor race strategy: the metric depends on starting position and eligibility.",
+          "business_meaning": "Grid conversion and scoring performance answer different questions. The two metrics should be reviewed jointly, with qualifying position and completion context.",
+          "ranking": "All 30 groups meet the 30-eligible-entry minimum. There are 1,134 eligible and 225 excluded entries, with total eligible grid gain of 1,116 positions."
+        }
+      ],
+      "supported_recommendation": "Benchmark McLaren's 2024 scoring consistency and review Red Bull's lower 2024 points per entry relative to 2023. Use grid-to-finish metrics to shortlist races for further review rather than directly ranking driver ability or strategy. Compare similar starting positions and investigate qualifying, strategy and race event data before changing resources or tactics.",
+      "limitations": [
+        "Points exclude sprint results and should not be treated as official complete constructor championship totals.",
+        "Grid-gain calculations exclude 225 entries with ineligible completion statuses, grid zero or missing classified positions; this creates selection or survivor bias.",
+        "Starting near the front limits possible gains. A low or negative mean may coexist with high scoring performance.",
+        "Driver skill, car performance, race strategy, tyre choices, weather, circuit mix and budget effects cannot be isolated using these fields.",
+        "Recorded entries are not necessarily actual starters, and points and finishes are source-snapshot values.",
+        "Comparisons are constructor-season based; rebranded constructor IDs are not merged."
+      ]
+    },
+    {
+      "id": "BP02",
+      "title": "Recorded technical disruption risk",
+      "stakeholder": "Technical Director and Head of Reliability",
+      "decision": "Benchmark technical-status disruption rates and prioritize recorded categories for engineering investigation.",
+      "population": "All 1,359 recorded Grand Prix entries including recorded withdrawals; 76 technical-flagged entries form the frequency-analysis subset.",
+      "period": "2022–2024 inclusive; Grand Prix only",
+      "query_ids": [
+        "Q03",
+        "Q04"
+      ],
+      "results": [
+        {
+          "query": "Q03",
+          "source_output": "../outputs/Q03_output.json",
+          "observed_documents": 30,
+          "metric": "Percent of recorded entries with an explicit technical status",
+          "season_summary": [
+            {
+              "season": 2022,
+              "entries": 440,
+              "technicalEntries": 37,
+              "technicalDisruptionRate": 8.409090909090908
+            },
+            {
+              "season": 2023,
+              "entries": 440,
+              "technicalEntries": 24,
+              "technicalDisruptionRate": 5.454545454545454
+            },
+            {
+              "season": 2024,
+              "entries": 479,
+              "technicalEntries": 15,
+              "technicalDisruptionRate": 3.131524008350731
+            }
+          ],
+          "overall": {
+            "entries": 1359,
+            "technicalEntries": 76,
+            "technicalDisruptionRateRounded": 5.59
+          },
+          "highest_rates": [
+            {
+              "season": 2022,
+              "constructors": [
+                "Alfa Romeo",
+                "Alpine F1 Team"
+              ],
+              "technicalEntriesPerConstructor": 7,
+              "entriesPerConstructor": 44,
+              "rate": 15.909090909090908
+            },
+            {
+              "season": 2023,
+              "constructors": [
+                "Alfa Romeo",
+                "Alpine F1 Team"
+              ],
+              "technicalEntriesPerConstructor": 4,
+              "entriesPerConstructor": 44,
+              "rate": 9.090909090909092
+            },
+            {
+              "season": 2024,
+              "constructors": [
+                "Alpine F1 Team"
+              ],
+              "technicalEntriesPerConstructor": 4,
+              "entriesPerConstructor": 48,
+              "rate": 8.333333333333332
+            }
+          ],
+          "finding": "The pooled, entry-weighted seasonal rate fell from 8.41% in 2022 to 3.13% in 2024 (approximately 5.28 percentage points). Alpine had a joint-highest or highest observed season-specific rate in each season. Alfa Romeo tied Alpine in 2022 and 2023; the source rebrand identities are retained rather than merged.",
+          "business_meaning": "The benchmark identifies seasons and teams with a higher concentration of explicit technical-status outcomes among recorded entries. The overall rate uses the sum of technical entries over the sum of recorded entries, not an unweighted average of team rates.",
+          "ranking": "All 30 constructor-season groups meet the 40-entry descriptive minimum. Tied rates are reported as ties."
+        },
+        {
+          "query": "Q04",
+          "source_output": "../outputs/Q04_output.json",
+          "observed_documents": 23,
+          "technical_status_counts": 76,
+          "top_categories": [
+            {
+              "status": "Engine",
+              "occurrences": 22,
+              "shareOfTechnicalEntriesRounded": 28.95
+            },
+            {
+              "status": "Gearbox",
+              "occurrences": 9,
+              "shareOfTechnicalEntriesRounded": 11.84
+            },
+            {
+              "status": "Power Unit",
+              "occurrences": 7,
+              "shareOfTechnicalEntriesRounded": 9.21
+            },
+            {
+              "status": "Hydraulics",
+              "occurrences": 5,
+              "shareOfTechnicalEntriesRounded": 6.58
+            },
+            {
+              "status": "Brakes",
+              "occurrences": 4,
+              "shareOfTechnicalEntriesRounded": 5.26
+            }
+          ],
+          "finding": "Engine, Gearbox and Power Unit together account for 38 of the 76 technical-status entries (50%). All 23 exact source technical labels and all seasonal counts reconcile with the preparation log.",
+          "business_meaning": "The highest-frequency recorded categories provide a starting point for allocating engineering investigation effort. The categories represent labels, not distinct diagnosed hardware failures or cost estimates."
+        }
+      ],
+      "supported_recommendation": "Prioritize a review of Alpine's recorded technical-status entries across the three seasons. Across the dataset, begin by examining engine, gearbox and power-unit categories, then validate team-specific component exposure, diagnostic evidence, maintenance history, cost and safety impact before allocating resources. Track the same entry-based metric after any intervention.",
+      "limitations": [
+        "This is a source-label-based disruption rate per recorded entry, not a mechanical DNF rate among verified starters.",
+        "Some technical labels coexist with withdrawals or classified late retirements. Ambiguous statuses are excluded, potentially understating disruption.",
+        "Status labels are not independently diagnosed root causes; component exposure, telemetry, maintenance and investment data are unavailable.",
+        "Seasonal and team-level differences do not prove any causal effect of reliability improvements, personnel or engineering investments.",
+        "The ranking thresholds reduce sparse comparisons but do not establish statistical significance."
+      ]
+    }
+  ],
+  "reconciliation": {
+    "source": "Pre-import validation_log.json summary compared with actual exported Q01–Q04 files and observed V02 totals.",
+    "expected_and_observed_totals": [
+      {
+        "metric": "Recorded entries",
+        "expected": 1359,
+        "observed": 1359,
+        "queries": [
+          "Q01",
+          "Q02",
+          "Q03"
+        ],
+        "match": true
+      },
+      {
+        "metric": "Grand Prix points",
+        "expected": 6927,
+        "observed": 6927,
+        "queries": [
+          "Q01"
+        ],
+        "match": true
+      },
+      {
+        "metric": "Top-10 finishes",
+        "expected": 680,
+        "observed": 680,
+        "queries": [
+          "Q01"
+        ],
+        "match": true
+      },
+      {
+        "metric": "Eligible grid-gain entries",
+        "expected": 1134,
+        "observed": 1134,
+        "queries": [
+          "Q02"
+        ],
+        "match": true
+      },
+      {
+        "metric": "Excluded grid-gain entries",
+        "expected": 225,
+        "observed": 225,
+        "queries": [
+          "Q02"
+        ],
+        "match": true
+      },
+      {
+        "metric": "Net positions gained among eligible entries",
+        "expected": 1116,
+        "observed": 1116,
+        "queries": [
+          "Q02"
+        ],
+        "match": true
+      },
+      {
+        "metric": "Technical-status entries",
+        "expected": 76,
+        "observed": 76,
+        "queries": [
+          "Q03",
+          "Q04"
+        ],
+        "match": true
+      },
+      {
+        "metric": "Distinct technical labels",
+        "expected": 23,
+        "observed": 23,
+        "queries": [
+          "Q04"
+        ],
+        "match": true
+      }
+    ],
+    "note": "All three constructor-season group keys and entry counts match across Q01–Q03. For all groups, the rate and eligibility calculations were cross-checked against the returned integer numerators and denominators. Each year's totals and each Q04 category also match the earlier source validation.",
+    "details": {
+      "groupKeysAndEntriesMatch": true,
+      "ratesCorrect": true,
+      "rankEligibleAll": true,
+      "categoriesMatchSource": true,
+      "categoryYearCountsMatch": true,
+      "seasonRows": [
+        {
+          "season": 2022,
+          "entries": 440,
+          "points": 2242,
+          "top10": 220,
+          "eligible": 357,
+          "excluded": 83,
+          "gain": 525,
+          "technical": 37,
+          "technicalQ04": 37,
+          "sourceMatch": true
+        },
+        {
+          "season": 2023,
+          "entries": 440,
+          "points": 2242,
+          "top10": 220,
+          "eligible": 361,
+          "excluded": 79,
+          "gain": 327,
+          "technical": 24,
+          "technicalQ04": 24,
+          "sourceMatch": true
+        },
+        {
+          "season": 2024,
+          "entries": 479,
+          "points": 2443,
+          "top10": 240,
+          "eligible": 416,
+          "excluded": 63,
+          "gain": 264,
+          "technical": 15,
+          "technicalQ04": 15,
+          "sourceMatch": true
+        }
+      ]
+    }
+  }
+}
