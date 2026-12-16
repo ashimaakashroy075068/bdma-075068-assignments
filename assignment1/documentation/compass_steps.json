@@ -1,0 +1,18 @@
+{
+  "tool": "MongoDB Compass only",
+  "database": "bank_customer_churn",
+  "workflow": [
+    {"step":1,"action":"Connect MongoDB Compass to your MongoDB deployment."},
+    {"step":2,"action":"Click Create Database. Database Name: bank_customer_churn; Collection Name: customers. Click Create Database."},
+    {"step":3,"action":"Create a second collection under bank_customer_churn called accounts."},
+    {"step":4,"action":"Open customers > Add Data > Import JSON or CSV file > choose data/customers.json > JSON > Import; verify 10,000 documents."},
+    {"step":5,"action":"Open accounts > Add Data > Import JSON or CSV file > choose data/accounts.json > JSON > Import; verify 10,000 documents."},
+    {"step":6,"action":"On each Documents tab, use the filters, projections and sort objects from queries/compass_queries.json."},
+    {"step":7,"action":"On each Aggregations tab, reproduce each pipeline using stages as specified in queries/compass_queries.json; enter each stage in JSON mode without any JavaScript shell code."},
+    {"step":8,"action":"Capture screenshots of the database collections, sample documents, a filter/projection/sort, total count, duplicate check, broken-reference check, and a $lookup result."},
+    {"step":9,"action":"If demonstrating manual insertion, add the two temporary test documents described in queries/optional_insert_demo.json, capture the output and delete both with Compass before final verification."},
+    {"step":10,"action":"Confirm final collection counts return to 10,000 customers and 10,000 accounts; upload only .json files to assignment1 in GitHub."}
+  ],
+  "screenshot_targets": ["collections_created.png","customers_sample.png","accounts_sample.png","filter_projection_sort.png","count_customers.png","duplicate_check.png","broken_reference_check.png","lookup_query.png"],
+  "important": "Screenshots are evidence kept locally or uploaded if the instructor allows images; your JSON-only rule means do not add image files to the repository unless you explicitly relax that restriction."
+}
