@@ -1,0 +1,26 @@
+{
+  "status": "Pre-import validation completed on supplied CSV and generated JSON; re-run the attached Compass pipelines after import as database evidence.",
+  "source": "Bank_Churn.csv from Bank+Customer+Churn.zip",
+  "source_rows_before": 10000,
+  "source_columns_before": 13,
+  "source_rows_after": 10000,
+  "mongo_collections_after": {"customers":10000,"accounts":10000},
+  "source_rows_dropped": 0,
+  "customer_ids_duplicated_in_source": 0,
+  "source_rows_with_wrong_column_count": 0,
+  "missing_cells_by_source_column": {"CustomerId":0,"Surname":0,"CreditScore":0,"Geography":0,"Gender":0,"Age":0,"Tenure":0,"Balance":0,"NumOfProducts":0,"HasCrCard":0,"IsActiveMember":0,"EstimatedSalary":0,"Exited":0},
+  "source_category_checks": {"geography":{"France":5014,"Germany":2509,"Spain":2477,"other":0},"gender":{"Female":4543,"Male":5457,"other":0}},
+  "source_range_checks": {"Age":[18,92],"CreditScore":[350,850],"Tenure":[0,10],"Balance":[0,250898.09],"EstimatedSalary":[11.58,199992.48],"NumOfProducts":[1,4]},
+  "invalid_checked_values": {"Age_under_0_or_over_120":0,"negative_Tenure":0,"negative_Balance":0,"negative_EstimatedSalary":0,"nonbinary_flags":0},
+  "reference_integrity": {"expected_broken_accounts_references":0,"expected_customers_without_accounts":0,"method":"One customer and one account document were emitted for each source CustomerId; verify with the $lookup query after import."},
+  "date_validation": {"status":"not applicable","reason":"The source does not contain any date field."},
+  "inconsistent_type_handling": {"before":"All source CSV fields are text representations.","after":"Numerical identifiers, counts, ages, flags, scores, balances and salaries converted to JSON numbers before MongoDB import."},
+  "spelling_variants": {"Geography":"Only France, Germany and Spain observed; no corrections needed.","Gender":"Only Female and Male observed; no corrections needed."},
+  "cleaning_actions": [
+    {"issue":"Relational subject areas supplied in a flat table","action":"Split to customers and accounts linked by CustomerId","rows_removed":0},
+    {"issue":"CSV text-only representation of numeric values","action":"Use JSON numeric values for numeric attributes","rows_removed":0},
+    {"issue":"Useful customer segments absent from source","action":"Add deterministic AgeBand and BalanceBand fields; no synthetic records added","rows_removed":0},
+    {"issue":"Duplicates, missing values, invalid categories and basic invalid numeric ranges","action":"Checked and found none under documented checks; no records modified or dropped","rows_removed":0}
+  ],
+  "evidence_note": "The counts above were verified during source file preparation, not by a live Compass database query. Capture Compass output screenshots after import and attach them for assignment submission."
+}
