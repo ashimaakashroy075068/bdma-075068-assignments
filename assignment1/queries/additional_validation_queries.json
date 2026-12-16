@@ -1,0 +1,317 @@
+{
+  "database": "bank_customer_churn",
+  "execution": "Compass Aggregations Text mode",
+  "queries": [
+    {
+      "id": "V01",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$match": {
+            "$nor": [
+              {
+                "$jsonSchema": {
+                  "bsonType": "object",
+                  "required": [
+                    "CustomerId",
+                    "Surname",
+                    "Geography",
+                    "Gender",
+                    "Age",
+                    "EstimatedSalary",
+                    "AgeBand"
+                  ],
+                  "properties": {
+                    "CustomerId": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1
+                    },
+                    "Surname": {
+                      "bsonType": "string",
+                      "pattern": "\\S"
+                    },
+                    "Geography": {
+                      "enum": [
+                        "France",
+                        "Germany",
+                        "Spain"
+                      ]
+                    },
+                    "Gender": {
+                      "enum": [
+                        "Male",
+                        "Female"
+                      ]
+                    },
+                    "Age": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 0,
+                      "maximum": 120
+                    },
+                    "EstimatedSalary": {
+                      "bsonType": [
+                        "int",
+                        "long",
+                        "double",
+                        "decimal"
+                      ],
+                      "minimum": 0
+                    },
+                    "AgeBand": {
+                      "enum": [
+                        "Under 35",
+                        "35-49",
+                        "50+"
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$count": "invalid_customer_documents"
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "collection": "accounts",
+      "pipeline": [
+        {
+          "$match": {
+            "$nor": [
+              {
+                "$jsonSchema": {
+                  "bsonType": "object",
+                  "required": [
+                    "CustomerId",
+                    "CreditScore",
+                    "Tenure",
+                    "Balance",
+                    "NumOfProducts",
+                    "HasCrCard",
+                    "IsActiveMember",
+                    "Exited",
+                    "BalanceBand"
+                  ],
+                  "properties": {
+                    "CustomerId": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1
+                    },
+                    "CreditScore": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 300,
+                      "maximum": 850
+                    },
+                    "Tenure": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 0,
+                      "maximum": 10
+                    },
+                    "Balance": {
+                      "bsonType": [
+                        "int",
+                        "long",
+                        "double",
+                        "decimal"
+                      ],
+                      "minimum": 0
+                    },
+                    "NumOfProducts": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1,
+                      "maximum": 4
+                    },
+                    "HasCrCard": {
+                      "enum": [
+                        0,
+                        1
+                      ]
+                    },
+                    "IsActiveMember": {
+                      "enum": [
+                        0,
+                        1
+                      ]
+                    },
+                    "Exited": {
+                      "enum": [
+                        0,
+                        1
+                      ]
+                    },
+                    "BalanceBand": {
+                      "enum": [
+                        "Zero",
+                        "Below 100000",
+                        "100000+"
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$count": "invalid_account_documents"
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "collection": "accounts",
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$CustomerId",
+            "n": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$match": {
+            "n": {
+              "$gt": 1
+            }
+          }
+        },
+        {
+          "$count": "duplicated_account_ids"
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$lookup": {
+            "from": "accounts",
+            "localField": "CustomerId",
+            "foreignField": "CustomerId",
+            "as": "matchedAccounts"
+          }
+        },
+        {
+          "$match": {
+            "matchedAccounts": {
+              "$size": 0
+            }
+          }
+        },
+        {
+          "$count": "customers_without_accounts"
+        }
+      ]
+    },
+    {
+      "id": "V05",
+      "collection": "customers",
+      "pipeline": [
+        {
+          "$match": {
+            "$expr": {
+              "$ne": [
+                "$AgeBand",
+                {
+                  "$switch": {
+                    "branches": [
+                      {
+                        "case": {
+                          "$lt": [
+                            "$Age",
+                            35
+                          ]
+                        },
+                        "then": "Under 35"
+                      },
+                      {
+                        "case": {
+                          "$lt": [
+                            "$Age",
+                            50
+                          ]
+                        },
+                        "then": "35-49"
+                      }
+                    ],
+                    "default": "50+"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "$count": "inconsistent_age_bands"
+        }
+      ]
+    },
+    {
+      "id": "V06",
+      "collection": "accounts",
+      "pipeline": [
+        {
+          "$match": {
+            "$expr": {
+              "$ne": [
+                "$BalanceBand",
+                {
+                  "$switch": {
+                    "branches": [
+                      {
+                        "case": {
+                          "$eq": [
+                            "$Balance",
+                            0
+                          ]
+                        },
+                        "then": "Zero"
+                      },
+                      {
+                        "case": {
+                          "$lt": [
+                            "$Balance",
+                            100000
+                          ]
+                        },
+                        "then": "Below 100000"
+                      }
+                    ],
+                    "default": "100000+"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "$count": "inconsistent_balance_bands"
+        }
+      ]
+    }
+  ]
+}
