@@ -1,0 +1,161 @@
+[{
+  "2022": 7,
+  "2023": 10,
+  "2024": 5,
+  "totalOccurrences": 22,
+  "technicalIssue": "Engine"
+},
+{
+  "2022": 4,
+  "2023": 2,
+  "2024": 3,
+  "totalOccurrences": 9,
+  "technicalIssue": "Gearbox"
+},
+{
+  "2022": 6,
+  "2023": 0,
+  "2024": 1,
+  "totalOccurrences": 7,
+  "technicalIssue": "Power Unit"
+},
+{
+  "2022": 4,
+  "2023": 0,
+  "2024": 1,
+  "totalOccurrences": 5,
+  "technicalIssue": "Hydraulics"
+},
+{
+  "2022": 0,
+  "2023": 2,
+  "2024": 2,
+  "totalOccurrences": 4,
+  "technicalIssue": "Brakes"
+},
+{
+  "2022": 0,
+  "2023": 2,
+  "2024": 1,
+  "totalOccurrences": 3,
+  "technicalIssue": "Overheating"
+},
+{
+  "2022": 2,
+  "2023": 0,
+  "2024": 1,
+  "totalOccurrences": 3,
+  "technicalIssue": "Water pressure"
+},
+{
+  "2022": 1,
+  "2023": 1,
+  "2024": 0,
+  "totalOccurrences": 2,
+  "technicalIssue": "Fuel leak"
+},
+{
+  "2022": 2,
+  "2023": 0,
+  "2024": 0,
+  "totalOccurrences": 2,
+  "technicalIssue": "Fuel pressure"
+},
+{
+  "2022": 1,
+  "2023": 1,
+  "2024": 0,
+  "totalOccurrences": 2,
+  "technicalIssue": "Mechanical"
+},
+{
+  "2022": 1,
+  "2023": 1,
+  "2024": 0,
+  "totalOccurrences": 2,
+  "technicalIssue": "Oil leak"
+},
+{
+  "2022": 1,
+  "2023": 1,
+  "2024": 0,
+  "totalOccurrences": 2,
+  "technicalIssue": "Power loss"
+},
+{
+  "2022": 0,
+  "2023": 1,
+  "2024": 1,
+  "totalOccurrences": 2,
+  "technicalIssue": "Radiator"
+},
+{
+  "2022": 2,
+  "2023": 0,
+  "2024": 0,
+  "totalOccurrences": 2,
+  "technicalIssue": "Water leak"
+},
+{
+  "2022": 1,
+  "2023": 0,
+  "2024": 0,
+  "totalOccurrences": 1,
+  "technicalIssue": "Cooling system"
+},
+{
+  "2022": 1,
+  "2023": 0,
+  "2024": 0,
+  "totalOccurrences": 1,
+  "technicalIssue": "Differential"
+},
+{
+  "2022": 0,
+  "2023": 1,
+  "2024": 0,
+  "totalOccurrences": 1,
+  "technicalIssue": "Electrical"
+},
+{
+  "2022": 1,
+  "2023": 0,
+  "2024": 0,
+  "totalOccurrences": 1,
+  "technicalIssue": "Fuel pump"
+},
+{
+  "2022": 0,
+  "2023": 1,
+  "2024": 0,
+  "totalOccurrences": 1,
+  "technicalIssue": "Steering"
+},
+{
+  "2022": 1,
+  "2023": 0,
+  "2024": 0,
+  "totalOccurrences": 1,
+  "technicalIssue": "Suspension"
+},
+{
+  "2022": 0,
+  "2023": 1,
+  "2024": 0,
+  "totalOccurrences": 1,
+  "technicalIssue": "Technical"
+},
+{
+  "2022": 1,
+  "2023": 0,
+  "2024": 0,
+  "totalOccurrences": 1,
+  "technicalIssue": "Turbo"
+},
+{
+  "2022": 1,
+  "2023": 0,
+  "2024": 0,
+  "totalOccurrences": 1,
+  "technicalIssue": "Water pump"
+}]

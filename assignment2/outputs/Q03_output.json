@@ -1,0 +1,270 @@
+[{
+  "totalEntries": 44,
+  "technicalEntries": 7,
+  "season": 2022,
+  "constructorId": 51,
+  "constructorName": "Alfa Romeo",
+  "technicalDisruptionRate": 15.909090909090908,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 7,
+  "season": 2022,
+  "constructorId": 214,
+  "constructorName": "Alpine F1 Team",
+  "technicalDisruptionRate": 15.909090909090908,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 4,
+  "season": 2022,
+  "constructorId": 213,
+  "constructorName": "AlphaTauri",
+  "technicalDisruptionRate": 9.090909090909092,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 4,
+  "season": 2022,
+  "constructorId": 6,
+  "constructorName": "Ferrari",
+  "technicalDisruptionRate": 9.090909090909092,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 4,
+  "season": 2022,
+  "constructorId": 9,
+  "constructorName": "Red Bull",
+  "technicalDisruptionRate": 9.090909090909092,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 3,
+  "season": 2022,
+  "constructorId": 210,
+  "constructorName": "Haas F1 Team",
+  "technicalDisruptionRate": 6.8181818181818175,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 3,
+  "season": 2022,
+  "constructorId": 1,
+  "constructorName": "McLaren",
+  "technicalDisruptionRate": 6.8181818181818175,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 2,
+  "season": 2022,
+  "constructorId": 117,
+  "constructorName": "Aston Martin",
+  "technicalDisruptionRate": 4.545454545454546,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 2,
+  "season": 2022,
+  "constructorId": 3,
+  "constructorName": "Williams",
+  "technicalDisruptionRate": 4.545454545454546,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 1,
+  "season": 2022,
+  "constructorId": 131,
+  "constructorName": "Mercedes",
+  "technicalDisruptionRate": 2.272727272727273,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 4,
+  "season": 2023,
+  "constructorId": 51,
+  "constructorName": "Alfa Romeo",
+  "technicalDisruptionRate": 9.090909090909092,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 4,
+  "season": 2023,
+  "constructorId": 214,
+  "constructorName": "Alpine F1 Team",
+  "technicalDisruptionRate": 9.090909090909092,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 3,
+  "season": 2023,
+  "constructorId": 6,
+  "constructorName": "Ferrari",
+  "technicalDisruptionRate": 6.8181818181818175,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 3,
+  "season": 2023,
+  "constructorId": 210,
+  "constructorName": "Haas F1 Team",
+  "technicalDisruptionRate": 6.8181818181818175,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 3,
+  "season": 2023,
+  "constructorId": 131,
+  "constructorName": "Mercedes",
+  "technicalDisruptionRate": 6.8181818181818175,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 2,
+  "season": 2023,
+  "constructorId": 213,
+  "constructorName": "AlphaTauri",
+  "technicalDisruptionRate": 4.545454545454546,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 2,
+  "season": 2023,
+  "constructorId": 1,
+  "constructorName": "McLaren",
+  "technicalDisruptionRate": 4.545454545454546,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 2,
+  "season": 2023,
+  "constructorId": 3,
+  "constructorName": "Williams",
+  "technicalDisruptionRate": 4.545454545454546,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 1,
+  "season": 2023,
+  "constructorId": 117,
+  "constructorName": "Aston Martin",
+  "technicalDisruptionRate": 2.272727272727273,
+  "rankEligible": true
+},
+{
+  "totalEntries": 44,
+  "technicalEntries": 0,
+  "season": 2023,
+  "constructorId": 9,
+  "constructorName": "Red Bull",
+  "technicalDisruptionRate": 0,
+  "rankEligible": true
+},
+{
+  "totalEntries": 48,
+  "technicalEntries": 4,
+  "season": 2024,
+  "constructorId": 214,
+  "constructorName": "Alpine F1 Team",
+  "technicalDisruptionRate": 8.333333333333332,
+  "rankEligible": true
+},
+{
+  "totalEntries": 47,
+  "technicalEntries": 3,
+  "season": 2024,
+  "constructorId": 3,
+  "constructorName": "Williams",
+  "technicalDisruptionRate": 6.382978723404255,
+  "rankEligible": true
+},
+{
+  "totalEntries": 48,
+  "technicalEntries": 2,
+  "season": 2024,
+  "constructorId": 131,
+  "constructorName": "Mercedes",
+  "technicalDisruptionRate": 4.166666666666666,
+  "rankEligible": true
+},
+{
+  "totalEntries": 48,
+  "technicalEntries": 2,
+  "season": 2024,
+  "constructorId": 215,
+  "constructorName": "RB F1 Team",
+  "technicalDisruptionRate": 4.166666666666666,
+  "rankEligible": true
+},
+{
+  "totalEntries": 48,
+  "technicalEntries": 1,
+  "season": 2024,
+  "constructorId": 117,
+  "constructorName": "Aston Martin",
+  "technicalDisruptionRate": 2.083333333333333,
+  "rankEligible": true
+},
+{
+  "totalEntries": 48,
+  "technicalEntries": 1,
+  "season": 2024,
+  "constructorId": 6,
+  "constructorName": "Ferrari",
+  "technicalDisruptionRate": 2.083333333333333,
+  "rankEligible": true
+},
+{
+  "totalEntries": 48,
+  "technicalEntries": 1,
+  "season": 2024,
+  "constructorId": 9,
+  "constructorName": "Red Bull",
+  "technicalDisruptionRate": 2.083333333333333,
+  "rankEligible": true
+},
+{
+  "totalEntries": 48,
+  "technicalEntries": 1,
+  "season": 2024,
+  "constructorId": 15,
+  "constructorName": "Sauber",
+  "technicalDisruptionRate": 2.083333333333333,
+  "rankEligible": true
+},
+{
+  "totalEntries": 48,
+  "technicalEntries": 0,
+  "season": 2024,
+  "constructorId": 210,
+  "constructorName": "Haas F1 Team",
+  "technicalDisruptionRate": 0,
+  "rankEligible": true
+},
+{
+  "totalEntries": 48,
+  "technicalEntries": 0,
+  "season": 2024,
+  "constructorId": 1,
+  "constructorName": "McLaren",
+  "technicalDisruptionRate": 0,
+  "rankEligible": true
+}]
