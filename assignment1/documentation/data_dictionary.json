@@ -1,0 +1,22 @@
+{
+  "database": "bank_customer_churn",
+  "notes": "JSON numbers are imported into MongoDB as numeric BSON types; Compass may display a particular BSON numeric subtype. Currency for monetary fields is not specified in the source dictionary. No original field allows null in the supplied dataset.",
+  "fields": [
+    {"collection":"customers","field":"CustomerId","meaning":"Unique customer identifier; reference target","type":"integer","units":"none","allowed_values":"positive unique integer","missing_valid":false,"source":"original"},
+    {"collection":"customers","field":"Surname","meaning":"Customer surname","type":"string","units":"none","allowed_values":"nonempty name","missing_valid":false,"source":"original"},
+    {"collection":"customers","field":"Geography","meaning":"Country of residence","type":"string","units":"none","allowed_values":["France","Germany","Spain"],"missing_valid":false,"source":"original"},
+    {"collection":"customers","field":"Gender","meaning":"Recorded gender category in source","type":"string","units":"none","allowed_values":["Male","Female"],"missing_valid":false,"source":"original"},
+    {"collection":"customers","field":"Age","meaning":"Customer age","type":"integer","units":"years","allowed_values":"observed 18 through 92; validation range 0 through 120","missing_valid":false,"source":"original"},
+    {"collection":"customers","field":"EstimatedSalary","meaning":"Estimated salary","type":"number","units":"unspecified monetary unit","allowed_values":"nonnegative number","missing_valid":false,"source":"original"},
+    {"collection":"customers","field":"AgeBand","meaning":"Age segmentation derived from Age","type":"string","units":"none","allowed_values":["Under 35","35-49","50+"],"missing_valid":false,"source":"derived"},
+    {"collection":"accounts","field":"CustomerId","meaning":"Customer reference and unique banking-profile identifier","type":"integer","units":"none","allowed_values":"must match existing customers.CustomerId","missing_valid":false,"source":"original"},
+    {"collection":"accounts","field":"CreditScore","meaning":"Customer credit score","type":"integer","units":"score points","allowed_values":"observed 350 through 850; validation range 300 through 900","missing_valid":false,"source":"original"},
+    {"collection":"accounts","field":"Tenure","meaning":"Time since customer joined bank","type":"integer","units":"years","allowed_values":"observed 0 through 10; validation range 0 through 100","missing_valid":false,"source":"original"},
+    {"collection":"accounts","field":"Balance","meaning":"Account balance recorded in source","type":"number","units":"unspecified monetary unit","allowed_values":"nonnegative number","missing_valid":false,"source":"original"},
+    {"collection":"accounts","field":"NumOfProducts","meaning":"Number of bank products used by customer","type":"integer","units":"products","allowed_values":"observed integers 1 to 4; validation range 0 through 100","missing_valid":false,"source":"original"},
+    {"collection":"accounts","field":"HasCrCard","meaning":"Whether customer has a credit card","type":"integer","units":"binary flag","allowed_values":[0,1],"missing_valid":false,"source":"original"},
+    {"collection":"accounts","field":"IsActiveMember","meaning":"Whether customer was flagged as active","type":"integer","units":"binary flag","allowed_values":[0,1],"missing_valid":false,"source":"original"},
+    {"collection":"accounts","field":"Exited","meaning":"Observed customer churn indicator","type":"integer","units":"binary flag","allowed_values":[0,1],"missing_valid":false,"source":"original"},
+    {"collection":"accounts","field":"BalanceBand","meaning":"Balance segmentation derived from Balance","type":"string","units":"none","allowed_values":["Zero","Below 100000","100000+"],"missing_valid":false,"source":"derived"}
+  ]
+}
