@@ -1,0 +1,654 @@
+{
+  "usage": "Open the indicated collection in Compass or Atlas Data Explorer, Aggregations, text mode. Paste the array under pipeline only. Run on full collections. Do not import this file or source_snapshot.json.",
+  "queries": [
+    {
+      "id": "V01",
+      "collection": "constructors",
+      "title": "Count constructor identities",
+      "pipeline": [
+        {
+          "$count": "constructors"
+        }
+      ],
+      "expected": [
+        {
+          "constructors": 12
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "collection": "race_results",
+      "title": "Reconcile season counts and points",
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$season",
+            "entries": {
+              "$sum": 1
+            },
+            "raceIds": {
+              "$addToSet": "$raceId"
+            },
+            "points": {
+              "$sum": "$points"
+            },
+            "technicalEntries": {
+              "$sum": "$technicalFlag"
+            },
+            "eligibleGridGain": {
+              "$sum": {
+                "$cond": [
+                  "$gridGainEligible",
+                  1,
+                  0
+                ]
+              }
+            },
+            "top10": {
+              "$sum": "$top10Flag"
+            }
+          }
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "season": "$_id",
+            "entries": 1,
+            "races": {
+              "$size": "$raceIds"
+            },
+            "points": 1,
+            "technicalEntries": 1,
+            "eligibleGridGain": 1,
+            "top10": 1
+          }
+        },
+        {
+          "$sort": {
+            "season": 1
+          }
+        }
+      ],
+      "expected": [
+        {
+          "season": 2022,
+          "entries": 440,
+          "races": 22,
+          "points": 2242,
+          "technicalEntries": 37,
+          "eligibleGridGain": 357,
+          "top10": 220
+        },
+        {
+          "season": 2023,
+          "entries": 440,
+          "races": 22,
+          "points": 2242,
+          "technicalEntries": 24,
+          "eligibleGridGain": 361,
+          "top10": 220
+        },
+        {
+          "season": 2024,
+          "entries": 479,
+          "races": 24,
+          "points": 2443,
+          "technicalEntries": 15,
+          "eligibleGridGain": 416,
+          "top10": 240
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "collection": "race_results",
+      "title": "Duplicate result and race-driver identifiers",
+      "pipeline": [
+        {
+          "$facet": {
+            "duplicateResultIds": [
+              {
+                "$group": {
+                  "_id": "$resultId",
+                  "n": {
+                    "$sum": 1
+                  }
+                }
+              },
+              {
+                "$match": {
+                  "n": {
+                    "$gt": 1
+                  }
+                }
+              }
+            ],
+            "duplicateRaceDriver": [
+              {
+                "$group": {
+                  "_id": {
+                    "raceId": "$raceId",
+                    "driverId": "$driverId"
+                  },
+                  "n": {
+                    "$sum": 1
+                  }
+                }
+              },
+              {
+                "$match": {
+                  "n": {
+                    "$gt": 1
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "expected": [
+        {
+          "duplicateResultIds": [],
+          "duplicateRaceDriver": []
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "collection": "race_results",
+      "title": "Incorrect constructor reference or copied team label",
+      "pipeline": [
+        {
+          "$lookup": {
+            "from": "constructors",
+            "localField": "constructorId",
+            "foreignField": "constructorId",
+            "as": "team"
+          }
+        },
+        {
+          "$match": {
+            "$expr": {
+              "$or": [
+                {
+                  "$ne": [
+                    {
+                      "$size": "$team"
+                    },
+                    1
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$constructorName",
+                    {
+                      "$arrayElemAt": [
+                        "$team.constructorName",
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "$count": "invalidConstructorLinks"
+        }
+      ],
+      "expected": []
+    },
+    {
+      "id": "V05",
+      "collection": "constructors",
+      "title": "Duplicate constructor identifiers",
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$constructorId",
+            "n": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$match": {
+            "n": {
+              "$gt": 1
+            }
+          }
+        },
+        {
+          "$count": "duplicateConstructorIds"
+        }
+      ],
+      "expected": []
+    },
+    {
+      "id": "V06",
+      "collection": "race_results",
+      "title": "Invalid required fields, types, ranges and categories",
+      "pipeline": [
+        {
+          "$match": {
+            "$nor": [
+              {
+                "$jsonSchema": {
+                  "bsonType": "object",
+                  "required": [
+                    "resultId",
+                    "raceId",
+                    "driverId",
+                    "driverName",
+                    "constructorId",
+                    "constructorName",
+                    "season",
+                    "round",
+                    "raceName",
+                    "raceDate",
+                    "grid",
+                    "finishPosition",
+                    "positionText",
+                    "positionOrder",
+                    "points",
+                    "laps",
+                    "statusId",
+                    "status",
+                    "resultCategory",
+                    "gridGainEligible",
+                    "positionsGained",
+                    "technicalFlag",
+                    "top10Flag",
+                    "withdrawalFlag"
+                  ],
+                  "properties": {
+                    "resultId": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1
+                    },
+                    "raceId": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1
+                    },
+                    "driverId": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1
+                    },
+                    "driverName": {
+                      "bsonType": "string",
+                      "minLength": 1
+                    },
+                    "constructorId": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1
+                    },
+                    "constructorName": {
+                      "bsonType": "string",
+                      "minLength": 1
+                    },
+                    "season": {
+                      "enum": [
+                        2022,
+                        2023,
+                        2024
+                      ]
+                    },
+                    "round": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1,
+                      "maximum": 24
+                    },
+                    "raceName": {
+                      "bsonType": "string",
+                      "minLength": 1
+                    },
+                    "raceDate": {
+                      "bsonType": "date"
+                    },
+                    "grid": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 0,
+                      "maximum": 20
+                    },
+                    "finishPosition": {
+                      "bsonType": [
+                        "int",
+                        "long",
+                        "null"
+                      ],
+                      "minimum": 1,
+                      "maximum": 20
+                    },
+                    "positionText": {
+                      "bsonType": "string",
+                      "pattern": "^(R|W|D|[1-9]|1[0-9]|20)$"
+                    },
+                    "positionOrder": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1,
+                      "maximum": 20
+                    },
+                    "points": {
+                      "bsonType": [
+                        "int",
+                        "long",
+                        "double",
+                        "decimal"
+                      ],
+                      "minimum": 0
+                    },
+                    "laps": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 0
+                    },
+                    "statusId": {
+                      "bsonType": [
+                        "int",
+                        "long"
+                      ],
+                      "minimum": 1
+                    },
+                    "status": {
+                      "enum": [
+                        "Finished",
+                        "Disqualified",
+                        "Accident",
+                        "Collision",
+                        "Engine",
+                        "Gearbox",
+                        "Hydraulics",
+                        "Electrical",
+                        "+1 Lap",
+                        "+2 Laps",
+                        "+6 Laps",
+                        "+7 Laps",
+                        "Spun off",
+                        "Radiator",
+                        "Suspension",
+                        "Brakes",
+                        "Differential",
+                        "Overheating",
+                        "Mechanical",
+                        "Retired",
+                        "Fuel pressure",
+                        "Front wing",
+                        "Water pressure",
+                        "Steering",
+                        "Technical",
+                        "Oil leak",
+                        "Water leak",
+                        "Fuel pump",
+                        "Withdrew",
+                        "Rear wing",
+                        "Power loss",
+                        "Vibrations",
+                        "Fuel leak",
+                        "Turbo",
+                        "Water pump",
+                        "Collision damage",
+                        "Power Unit",
+                        "Illness",
+                        "Undertray",
+                        "Cooling system"
+                      ]
+                    },
+                    "resultCategory": {
+                      "enum": [
+                        "Finished or lapped",
+                        "Technical status",
+                        "Race incident",
+                        "Disqualified",
+                        "Withdrawal label",
+                        "Other or ambiguous"
+                      ]
+                    },
+                    "gridGainEligible": {
+                      "bsonType": "bool"
+                    },
+                    "positionsGained": {
+                      "bsonType": [
+                        "int",
+                        "long",
+                        "null"
+                      ],
+                      "minimum": -19,
+                      "maximum": 19
+                    },
+                    "technicalFlag": {
+                      "enum": [
+                        0,
+                        1
+                      ]
+                    },
+                    "top10Flag": {
+                      "enum": [
+                        0,
+                        1
+                      ]
+                    },
+                    "withdrawalFlag": {
+                      "enum": [
+                        0,
+                        1
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$count": "invalidDocuments"
+        }
+      ],
+      "expected": []
+    },
+    {
+      "id": "V07",
+      "collection": "race_results",
+      "title": "Derived fields and date-year consistency",
+      "pipeline": [
+        {
+          "$set": {
+            "_expectedEligible": {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "$eq": [
+                        "$status",
+                        "Finished"
+                      ]
+                    },
+                    {
+                      "$regexMatch": {
+                        "input": "$status",
+                        "regex": "^\\+[0-9]+ Laps?$"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$gt": [
+                    "$grid",
+                    0
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$finishPosition",
+                    null
+                  ]
+                }
+              ]
+            },
+            "_expectedTechnical": {
+              "$cond": [
+                {
+                  "$in": [
+                    "$status",
+                    [
+                      "Brakes",
+                      "Cooling system",
+                      "Differential",
+                      "Electrical",
+                      "Engine",
+                      "Fuel leak",
+                      "Fuel pressure",
+                      "Fuel pump",
+                      "Gearbox",
+                      "Hydraulics",
+                      "Mechanical",
+                      "Oil leak",
+                      "Overheating",
+                      "Power Unit",
+                      "Power loss",
+                      "Radiator",
+                      "Steering",
+                      "Suspension",
+                      "Technical",
+                      "Turbo",
+                      "Water leak",
+                      "Water pressure",
+                      "Water pump"
+                    ]
+                  ]
+                },
+                1,
+                0
+              ]
+            },
+            "_expectedTop10": {
+              "$cond": [
+                {
+                  "$and": [
+                    {
+                      "$ne": [
+                        "$finishPosition",
+                        null
+                      ]
+                    },
+                    {
+                      "$gte": [
+                        "$finishPosition",
+                        1
+                      ]
+                    },
+                    {
+                      "$lte": [
+                        "$finishPosition",
+                        10
+                      ]
+                    }
+                  ]
+                },
+                1,
+                0
+              ]
+            },
+            "_expectedWithdrawal": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$positionText",
+                    "W"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "$match": {
+            "$expr": {
+              "$or": [
+                {
+                  "$ne": [
+                    "$gridGainEligible",
+                    "$_expectedEligible"
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$positionsGained",
+                    {
+                      "$cond": [
+                        "$_expectedEligible",
+                        {
+                          "$subtract": [
+                            "$grid",
+                            "$finishPosition"
+                          ]
+                        },
+                        null
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$technicalFlag",
+                    "$_expectedTechnical"
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$top10Flag",
+                    "$_expectedTop10"
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$withdrawalFlag",
+                    "$_expectedWithdrawal"
+                  ]
+                },
+                {
+                  "$ne": [
+                    {
+                      "$year": "$raceDate"
+                    },
+                    "$season"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "$count": "inconsistentDerivedFields"
+        }
+      ],
+      "expected": []
+    }
+  ]
+}
