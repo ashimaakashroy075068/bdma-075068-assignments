@@ -1,0 +1,32 @@
+{
+  "database": "f1_performance_analytics",
+  "period": "2022–2024 inclusive; Grand Prix only",
+  "problems": [
+    {
+      "id":"BP01",
+      "title":"Competitive performance and race execution",
+      "stakeholder":"Team Principal and Sporting Director",
+      "decision":"Benchmark race conversion and prioritize the review of underperforming constructor-season results.",
+      "population":"All recorded Grand Prix driver entries for points and top-10 rates; only finished or lapped results with positive grid and a numeric classified position for average positions gained.",
+      "primary_metric":{"name":"Average positions gained","numerator":"Sum of grid minus classified finishing position, over eligible results","denominator":"Count of gridGainEligible=true results","units":"Positions per eligible entry","sign":"Positive indicates a better finish than grid; negative indicates positions lost."},
+      "secondary_metrics":[{"name":"Points per recorded entry","numerator":"Sum of recorded Grand Prix points","denominator":"Number of recorded driver entries","units":"Points per entry"},{"name":"Top-10 finish rate","numerator":"Sum of top10Flag","denominator":"Number of recorded driver entries","units":"Percent"}],
+      "ranking_rule":"Group by constructorId and season. Require at least 40 recorded entries for entry-based rate rankings and at least 30 eligible entries for average positions gained rankings. These descriptive thresholds are chosen in advance to avoid ranking sparse samples: a typical constructor has 44–48 entries in a full season. Display denominator and unranked groups; not a statistical significance test.",
+      "required_fields":["constructorId","constructorName","season","grid","finishPosition","status","gridGainEligible","positionsGained","points","top10Flag"],
+      "limitations":["Positions gained exclude non-completed results and grid 0; conditional mean has survivor bias and is affected by qualifying position and ceiling effects.","No driver skill, strategy, pit-stop, tyre, weather or budget effects can be isolated from these data.","Grand Prix points exclude sprints and are not total championship points."]
+    },
+    {
+      "id":"BP02",
+      "title":"Recorded technical disruption risk",
+      "stakeholder":"Technical Director and Head of Reliability",
+      "decision":"Prioritize investigation of recorded technical problem categories and benchmark reliability by constructor-season.",
+      "population":"All recorded Grand Prix driver entries, including pre-race withdrawals where represented. Not a verified starter denominator.",
+      "primary_metric":{"name":"Technical-status disruption rate","numerator":"Number of entries with technicalFlag=1","denominator":"All recorded Grand Prix entries","units":"Percent"},
+      "secondary_metrics":[{"name":"Technical status frequency","numerator":"Number of entries for each explicit technical status","denominator":"Not applicable for absolute frequency; share denominator is all technical-status entries","units":"Entries or percent"},{"name":"Season trend","numerator":"Technical-status entries in season","denominator":"All recorded entries in season","units":"Percent"}],
+      "technical_status_whitelist":["Brakes","Cooling system","Differential","Electrical","Engine","Fuel leak","Fuel pressure","Fuel pump","Gearbox","Hydraulics","Mechanical","Oil leak","Overheating","Power Unit","Power loss","Radiator","Steering","Suspension","Technical","Turbo","Water leak","Water pressure","Water pump"],
+      "ambiguous_labels_excluded_from_technical_numerator":["Retired","Undertray","Front wing","Rear wing","Vibrations","Illness","Withdrew","Disqualified","Accident","Collision","Collision damage","Spun off"],
+      "ranking_rule":"Group by constructorId and season; require at least 40 recorded entries to rank technical disruption rates. Show entry count and technical event count alongside percentage. A single technical event changes a 40-entry rate by 2.5 percentage points. Do not claim significance or rank tiny samples.",
+      "required_fields":["constructorId","constructorName","season","raceId","status","positionText","laps","technicalFlag","resultCategory"],
+      "limitations":["This is a conservative source-label-based technical disruption rate, not the mechanical DNF rate among confirmed starters.","Some technical labels include withdrawals and classified late retirements. Some ambiguous failures are omitted; labels may be inconsistently recorded.","No telemetry, maintenance log, component exposure, budget or root-cause investigation is available. Recommendations are priorities for review, not proven causal interventions."]
+    }
+  ]
+}
