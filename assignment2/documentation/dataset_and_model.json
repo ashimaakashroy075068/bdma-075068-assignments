@@ -1,0 +1,44 @@
+{
+  "assignment": "Assignment 2 - Two Business Problems, Analysed With Queries",
+  "student_id": "075068",
+  "title": "Formula 1 Competitive Performance and Operational Reliability",
+  "database": "f1_performance_analytics",
+  "source": {
+    "dataset": "Formula 1 World Championship (1950–2024)",
+    "publisher": "Rohan Rao on Kaggle; Ergast-based dataset",
+    "url": "https://www.kaggle.com/datasets/rohanrao/formula-1-world-championship-1950-2020",
+    "archive": "archive (2).zip",
+    "archive_sha256": "29b6cd6c318be56c9bf16ee53ed5b29a82d412079acf389e64a873a292731f21",
+    "license": "CC0: Public Domain (as displayed on the Kaggle dataset page in the supplied screenshot)",
+    "synthetic": false,
+    "coverage": "2022–2024 Grand Prix results only; 68 races, 1359 recorded driver entries. Sprint results are deliberately excluded.",
+    "source_tables_used": [
+      {"file":"results.csv","source_rows":26759,"scoped_rows":1359},
+      {"file":"races.csv","source_rows":1125,"scoped_rows":68},
+      {"file":"drivers.csv","source_rows":861,"scoped_rows":28},
+      {"file":"constructors.csv","source_rows":212,"scoped_rows":12},
+      {"file":"status.csv","source_rows":139,"scoped_rows":40}
+    ],
+    "excluded_files": ["circuits.csv","constructor_results.csv","constructor_standings.csv","driver_standings.csv","lap_times.csv","pit_stops.csv","qualifying.csv","seasons.csv","sprint_results.csv"],
+    "scope_note": "The 2024 Australian Grand Prix contains 19 recorded entries; all other in-scope races contain 20. The absent potential entry is not imputed. The snapshot is an exact field-value conversion of scoped source rows to JSON strings, preserving the original missing-value marker; it is evidence, not an import collection."
+  },
+  "model": [
+    {"collection":"constructors","grain":"One source constructor identity within the period","count":12,"key":"constructorId"},
+    {"collection":"race_results","grain":"One recorded driver entry in one Grand Prix, including withdrawals and disqualifications","count":1359,"key":"resultId","alternate_key":["raceId","driverId"],"references":{"constructorId":"constructors.constructorId"}}
+  ],
+  "relationship": {"cardinality":"one constructor to many race results","join":"constructorId in both collections","embedded_details":"Driver name, race name, race date, season and status are stored on each race result as scalar attributes obtained by matching source identifiers; constructorName is also copied for chart convenience.","reason":"Retain two collections and a demonstrated reference relationship while permitting charts directly from race_results and avoiding additional collections."},
+  "preparation_steps": [
+    "Select races with year 2022 through 2024 inclusive; use their raceId values to filter results.csv.",
+    "Retain only driver, constructor and status dictionary rows referenced by the selected results.",
+    "Join raceId, driverId, constructorId and statusId to the corresponding source dictionaries without discarding selected result rows.",
+    "Convert numeric fields to JSON numbers. Preserve original grid 0, positionText and positionOrder. Convert missing source position marker \\N into JSON null; never equate positionOrder with classified position.",
+    "Represent the date from races.csv as MongoDB Extended JSON date at UTC midnight; this denotes race calendar day, not actual start time.",
+    "Use source constructor identities unchanged: Alfa Romeo and Sauber, AlphaTauri and RB F1 Team remain distinct identifiers. Compare by constructor-season for fair annual benchmarking.",
+    "Define completed status as Finished or a status matching +N Lap/Laps. Set gridGainEligible only when completed status, grid > 0 and finishPosition is non-null. Set positionsGained to grid minus finishPosition, otherwise null.",
+    "Mark technicalFlag=1 for explicit technical status descriptions listed in business_problems.json. Do not infer the underlying cause of ambiguous wing, undertray, vibration, generic Retired, collision or other status.",
+    "Set resultCategory using first matching rule: completed; explicit technical status; Accident, Collision, Collision damage or Spun off; Disqualified; Withdrew; otherwise Other or ambiguous. This category is mutually exclusive.",
+    "Set top10Flag=1 when a source classified finishing position is 1–10; otherwise 0. Set withdrawalFlag=1 when positionText is W.",
+    "Keep all 1359 scoped recorded entries. Sort by season, round, source ordering and resultId for presentation. Verify source-to-clean counts, Grand Prix points, business keys, references and metric eligibility."
+  ],
+  "limits": ["Source race entries are not a verified register of race starters. Zero laps can represent early retirement or non-start; W and other status codes do not establish an exhaustive true starter population. Use entry-based metrics rather than start-based rates.","Recorded technical labels represent observed outcomes, not independently diagnosed root causes. Generic and ambiguous cases are excluded from the technical numerator.","Grand Prix points exclude sprints; results are not official total championship standings including sprints or any separate adjustments.","Reported points and finishing positions reflect the supplied snapshot, not an independently reconstructed official timing feed."]
+}

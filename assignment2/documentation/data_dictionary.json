@@ -1,0 +1,34 @@
+{
+  "notes":"No monetary fields. JSON integers and numbers become numeric BSON values; confirm subtypes in Compass after import. MongoDB generates _id if absent. Only finishPosition and positionsGained may be null; all fields are required in prepared documents.",
+  "constructors":[
+    {"field":"constructorId","meaning":"Source constructor identifier and logical primary key","type":"integer","units":"none","allowed":"positive, unique","null_valid":false},
+    {"field":"constructorName","meaning":"Source constructor display name","type":"string","units":"none","allowed":"nonempty; 12 observed identities","null_valid":false},
+    {"field":"nationality","meaning":"Source constructor nationality","type":"string","units":"none","allowed":"nonempty source label","null_valid":false}
+  ],
+  "race_results":[
+    {"field":"resultId","meaning":"Source result identifier, logical primary key","type":"integer","units":"none","allowed":"positive, unique","null_valid":false},
+    {"field":"raceId","meaning":"Source race identifier","type":"integer","units":"none","allowed":"positive; one of 68 source races","null_valid":false},
+    {"field":"driverId","meaning":"Source driver identifier","type":"integer","units":"none","allowed":"positive; paired with raceId must be unique","null_valid":false},
+    {"field":"driverName","meaning":"Source driver forename and surname combined","type":"string","units":"none","allowed":"nonempty","null_valid":false},
+    {"field":"constructorId","meaning":"Reference to constructors.constructorId","type":"integer","units":"none","allowed":"positive, existing constructor","null_valid":false},
+    {"field":"constructorName","meaning":"Source constructor label duplicated for charting","type":"string","units":"none","allowed":"must match referenced constructor","null_valid":false},
+    {"field":"season","meaning":"Calendar year of Grand Prix season","type":"integer","units":"year","allowed":[2022,2023,2024],"null_valid":false},
+    {"field":"round","meaning":"Race round in season","type":"integer","units":"round number","allowed":"1–24; source round is preserved","null_valid":false},
+    {"field":"raceName","meaning":"Source Grand Prix name","type":"string","units":"none","allowed":"nonempty","null_valid":false},
+    {"field":"raceDate","meaning":"Source calendar date, represented at UTC midnight; not race start timestamp","type":"BSON date via Extended JSON","units":"UTC calendar date","allowed":"2022–2024, date year matches season","null_valid":false},
+    {"field":"grid","meaning":"Starting grid position as recorded; zero is special/unknown or pit-lane/non-start representation","type":"integer","units":"position","allowed":"0–20","null_valid":false},
+    {"field":"finishPosition","meaning":"Numeric source classified position; null means source position missing","type":"integer or null","units":"position","allowed":"1–20 or null","null_valid":true},
+    {"field":"positionText","meaning":"Original source position label, including R retired, W withdrew, D disqualified","type":"string","units":"none","allowed":"source labels or numeric strings 1–20","null_valid":false},
+    {"field":"positionOrder","meaning":"Source result order, not a substitute for classified position","type":"integer","units":"position","allowed":"1–20","null_valid":false},
+    {"field":"points","meaning":"Recorded Grand Prix points awarded; excludes sprint events","type":"number","units":"championship points","allowed":"nonnegative","null_valid":false},
+    {"field":"laps","meaning":"Recorded laps completed","type":"integer","units":"laps","allowed":"nonnegative","null_valid":false},
+    {"field":"statusId","meaning":"Original result status identifier","type":"integer","units":"none","allowed":"positive, matching scoped source status dictionary","null_valid":false},
+    {"field":"status","meaning":"Original status description","type":"string","units":"none","allowed":"one of 40 observed scoped source status labels","null_valid":false},
+    {"field":"resultCategory","meaning":"Mutually exclusive derived status category","type":"string","units":"none","allowed":["Finished or lapped","Technical status","Race incident","Disqualified","Withdrawal label","Other or ambiguous"],"null_valid":false},
+    {"field":"gridGainEligible","meaning":"Completed-status result with positive grid and numeric classified position","type":"boolean","units":"none","allowed":[true,false],"null_valid":false},
+    {"field":"positionsGained","meaning":"Grid minus classified position if eligible; otherwise null","type":"integer or null","units":"positions","allowed":"-19 to 19 or null","null_valid":true},
+    {"field":"technicalFlag","meaning":"1 if status belongs to explicit technical whitelist; else 0","type":"integer","units":"indicator","allowed":[0,1],"null_valid":false},
+    {"field":"top10Flag","meaning":"1 if classified position is 1–10; else 0","type":"integer","units":"indicator","allowed":[0,1],"null_valid":false},
+    {"field":"withdrawalFlag","meaning":"1 if source positionText is W; else 0","type":"integer","units":"indicator","allowed":[0,1],"null_valid":false}
+  ]
+}
