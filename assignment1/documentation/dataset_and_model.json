@@ -1,0 +1,61 @@
+{
+  "assignment": "Assignment 1 - MongoDB Basics & Data Preparation",
+  "student_id": "075068",
+  "topic": "Bank Customer Churn: a two-collection MongoDB data preparation exercise",
+  "database": "bank_customer_churn",
+  "origin": {
+    "source_name": "Bank Customer Churn - Maven Analytics Data Playground",
+    "source_url": "https://mavenanalytics.io/data-playground/bank-customer-churn",
+    "downloaded_archive": "Bank+Customer+Churn.zip",
+    "source_file": "Bank_Churn.csv",
+    "source_record_count": 10000,
+    "source_attribute_count": 13,
+    "source_type": "External publicly available dataset, not newly synthesized",
+    "synthetic_data": false,
+    "notes": "The assignment dataset is an explicitly documented two-collection derivative of the public source. No customer records were invented. The downloadable archive also contains a messy spreadsheet, which was not used. If the instructor intends 'create your own' to require newly generated original observations, this curated source-derived design should be approved before submission."
+  },
+  "creation_rules": [
+    "Read each of the 10,000 source CSV customer rows once; exclude the header.",
+    "Create one customers document per unique CustomerId, retaining Surname, Geography, Gender, Age and EstimatedSalary.",
+    "Create one accounts document per CustomerId, retaining CreditScore, Tenure, Balance, NumOfProducts, HasCrCard, IsActiveMember and Exited.",
+    "Convert CustomerId, Age, CreditScore, Tenure, NumOfProducts and binary flags to numeric integers; convert Balance and EstimatedSalary to numeric decimals/doubles in JSON.",
+    "Derive AgeBand as Under 35 if Age < 35, 35-49 if 35 <= Age < 50, and 50+ otherwise.",
+    "Derive BalanceBand as Zero if Balance = 0, Below 100000 if 0 < Balance < 100000, and 100000+ if Balance >= 100000.",
+    "No rows dropped, no missing values imputed, and no categories rewritten: preserve public data values.",
+    "Use CustomerId in accounts to reference CustomerId in customers."
+  ],
+  "entities": [
+    {
+      "collection": "customers",
+      "grain": "One document represents one bank customer and their demographic profile.",
+      "identifier": "CustomerId",
+      "document_count": 10000,
+      "fields": ["CustomerId", "Surname", "Geography", "Gender", "Age", "EstimatedSalary", "AgeBand"]
+    },
+    {
+      "collection": "accounts",
+      "grain": "One document represents the banking profile and observed churn status of exactly one customer (not a separate bank product or transaction).",
+      "identifier": "CustomerId",
+      "document_count": 10000,
+      "fields": ["CustomerId", "CreditScore", "Tenure", "Balance", "NumOfProducts", "HasCrCard", "IsActiveMember", "Exited", "BalanceBand"]
+    }
+  ],
+  "relationships": [
+    {
+      "from": "customers.CustomerId",
+      "to": "accounts.CustomerId",
+      "cardinality_in_this_dataset": "1:1",
+      "link_method": "Reference by CustomerId, with an aggregation $lookup for joined analysis.",
+      "reason_for_reference": "Demographic and banking attributes can be validated, projected, and queried separately; joins show understanding of referencing. This is an instructional split, not an assertion that the source contains separate physical account records.",
+      "embedded_data": "Scalar attributes such as Age, Gender and Geography are stored inside customers; Balance and Exited are stored inside accounts. There are no nested entity documents to embed because the source has no transactional or multi-account rows."
+    }
+  ],
+  "relationship_table": [
+    {"source": "customers", "key": "CustomerId", "target": "accounts", "target_key": "CustomerId", "relationship": "1 customer to 1 banking profile"}
+  ],
+  "design_limitations": [
+    "No dates exist in the original 13-column CSV; date consistency is not applicable.",
+    "The currency for Balance and EstimatedSalary is not specified in the source dictionary, so no currency unit is assumed.",
+    "Exited is a historic status indicator; no causal inference should be made from this exercise."
+  ]
+}
