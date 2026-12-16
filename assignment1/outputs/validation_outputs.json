@@ -1,0 +1,102 @@
+{
+  "database": "bank_customer_churn",
+  "evidence": "Student-reported MongoDB Compass results; not raw aggregation exports",
+  "counts": {
+    "source_rows": 10000,
+    "prepared_customers": 10000,
+    "prepared_accounts": 10000,
+    "imported_customers": 10000,
+    "imported_accounts": 10000,
+    "source_rows_removed": 0,
+    "post_import_corrections": 0
+  },
+  "empty_output_meaning": "The violation pipeline returned no documents; $count emits no document when its input is empty.",
+  "results": [
+    {
+      "id": "A01",
+      "output": [
+        {
+          "total_customers": 10000
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "output": [
+        {
+          "total_accounts": 10000
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "output": [
+        {
+          "_id": 0,
+          "customers": 7963
+        },
+        {
+          "_id": 1,
+          "customers": 2037
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "check": "Duplicate customer IDs",
+      "output": [],
+      "violations": 0
+    },
+    {
+      "id": "A05",
+      "check": "Specified invalid customer values",
+      "output": [],
+      "violations": 0
+    },
+    {
+      "id": "A06",
+      "check": "Broken account references",
+      "output": [],
+      "violations": 0
+    },
+    {
+      "id": "V01",
+      "check": "Customer schema",
+      "output": [],
+      "violations": 0
+    },
+    {
+      "id": "V02",
+      "check": "Account schema",
+      "output": [],
+      "violations": 0
+    },
+    {
+      "id": "V03",
+      "check": "Duplicate account IDs",
+      "output": [],
+      "violations": 0
+    },
+    {
+      "id": "V04",
+      "check": "Customers without accounts",
+      "output": [],
+      "violations": 0
+    },
+    {
+      "id": "V05",
+      "check": "AgeBand consistency",
+      "output": [],
+      "violations": 0
+    },
+    {
+      "id": "V06",
+      "check": "BalanceBand consistency",
+      "output": [],
+      "violations": 0
+    }
+  ],
+  "cleaning_action": "No corrective changes needed for tested conditions. Derived bands added during preparation.",
+  "date_validation": "Not applicable: no date fields.",
+  "limitations": "Checks cover the specified rules, not all possible semantic errors or surname spelling accuracy. Dataset derived from Maven Analytics, not newly generated observations."
+}
