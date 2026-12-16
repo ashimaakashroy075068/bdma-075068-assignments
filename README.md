@@ -39,3 +39,13 @@ The dataset contains 1,359 recorded driver entries across 68 Grands Prix and 12 
 - [Business Findings, Recommendations and Limitations](assignment2/documentation/business_analysis.json)
 
 All analysis pipelines were executed in MongoDB Compass. Exported analysis results were reconciled against the prepared dataset.
+
+### MongoDB Atlas Dashboards
+
+#### Dashboard 1 – Competitive Performance and Race Execution
+
+![Competitive Performance Dashboard](assignment2/dashboards/dashboard1_competitive_performance.png)
+
+#### Dashboard 2 – Technical Reliability and Operational Risk
+
+![Technical Reliability Dashboard](assignment2/dashboards/dashboard2_technical_reliability.png)
