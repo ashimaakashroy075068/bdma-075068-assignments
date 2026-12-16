@@ -1,0 +1,66 @@
+{
+  "customers": [
+    {
+      "CustomerId": 15634602,
+      "Surname": "Hargrave",
+      "Geography": "France",
+      "Gender": "Female",
+      "Age": 42,
+      "EstimatedSalary": 101348.88,
+      "AgeBand": "35-49"
+    },
+    {
+      "CustomerId": 15647311,
+      "Surname": "Hill",
+      "Geography": "Spain",
+      "Gender": "Female",
+      "Age": 41,
+      "EstimatedSalary": 112542.58,
+      "AgeBand": "35-49"
+    },
+    {
+      "CustomerId": 15619304,
+      "Surname": "Onio",
+      "Geography": "France",
+      "Gender": "Female",
+      "Age": 42,
+      "EstimatedSalary": 113931.57,
+      "AgeBand": "35-49"
+    }
+  ],
+  "accounts": [
+    {
+      "CustomerId": 15634602,
+      "CreditScore": 619,
+      "Tenure": 2,
+      "Balance": 0,
+      "NumOfProducts": 1,
+      "HasCrCard": 1,
+      "IsActiveMember": 1,
+      "Exited": 1,
+      "BalanceBand": "Zero"
+    },
+    {
+      "CustomerId": 15647311,
+      "CreditScore": 608,
+      "Tenure": 1,
+      "Balance": 83807.86,
+      "NumOfProducts": 1,
+      "HasCrCard": 0,
+      "IsActiveMember": 1,
+      "Exited": 0,
+      "BalanceBand": "Below 100000"
+    },
+    {
+      "CustomerId": 15619304,
+      "CreditScore": 502,
+      "Tenure": 8,
+      "Balance": 159660.8,
+      "NumOfProducts": 3,
+      "HasCrCard": 1,
+      "IsActiveMember": 0,
+      "Exited": 1,
+      "BalanceBand": "100000+"
+    }
+  ]
+}
