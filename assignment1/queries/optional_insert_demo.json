@@ -1,0 +1,7 @@
+{
+  "purpose": "Optional Compass Add Data > Insert Document demonstration. The sample is explicitly synthetic, not part of the final dataset. Add the matching pair, capture insertion screenshots, then delete both via Compass and confirm final 10,000/10,000 counts.",
+  "temporary_customer": {"CustomerId":99000001,"Surname":"DemoCustomer","Geography":"France","Gender":"Female","Age":30,"EstimatedSalary":50000,"AgeBand":"Under 35"},
+  "temporary_account": {"CustomerId":99000001,"CreditScore":700,"Tenure":3,"Balance":25000,"NumOfProducts":2,"HasCrCard":1,"IsActiveMember":1,"Exited":0,"BalanceBand":"Below 100000"},
+  "remove_with_compass_filter": {"CustomerId":99000001},
+  "final_counts_expected": {"customers":10000,"accounts":10000}
+}
