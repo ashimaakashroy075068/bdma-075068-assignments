@@ -1,0 +1,370 @@
+{
+  "status": "Pre-import file checks completed; Compass V01–V07 previews matched expected results; full analysis exports Q01–Q04 reconciled.",
+  "source_scope": {
+    "historical_results": 26759,
+    "selected_results": 1359,
+    "out_of_scope_results": 25400,
+    "selected_races": 68,
+    "constructors": 12,
+    "drivers": 28,
+    "status_labels": 40
+  },
+  "checks": [
+    {
+      "check": "Selection, row counts and points",
+      "before": {
+        "selected_entries": 1359,
+        "points": 6927
+      },
+      "after": {
+        "selected_entries": 1359,
+        "points": 6927
+      },
+      "action": "Filter seasons; retain every selected record, exclude sprint results."
+    },
+    {
+      "check": "Uniqueness",
+      "before": {
+        "duplicateResultIds": 0,
+        "duplicateRaceDriver": 0
+      },
+      "after": {
+        "duplicateResultIds": 0,
+        "duplicateRaceDriver": 0,
+        "duplicateConstructorIds": 0
+      },
+      "action": "No duplicates detected; none removed."
+    },
+    {
+      "check": "Reference integrity and source reconciliation",
+      "after": {
+        "missingReference": 0,
+        "sourceMismatch": 0
+      },
+      "action": "Joined source dictionaries and compared selected key, points, grid, laps, classified position, status, date and display fields against source."
+    },
+    {
+      "check": "Missing finishing positions",
+      "before": {
+        "source_missing_marker": 166
+      },
+      "after": {
+        "null_finish_positions": 166
+      },
+      "action": "Map missing marker to null. Keep all legitimate unclassified records."
+    },
+    {
+      "check": "Zero grid",
+      "before": 40,
+      "after": 40,
+      "action": "Preserve; exclude from positions-gained eligibility, never treat as first place."
+    },
+    {
+      "check": "Zero laps",
+      "before": 36,
+      "after": 36,
+      "action": "Preserve; possible early retirements or non-starts. Use all recorded entries for rate denominator."
+    },
+    {
+      "check": "Dates",
+      "before": "Calendar-date strings",
+      "after": "MongoDB Extended JSON UTC midnight, year aligned with season; 0 year mismatches",
+      "action": "Converted without claiming actual start time."
+    },
+    {
+      "check": "Ranges",
+      "after": {
+        "invalid_value_count": 0
+      },
+      "action": "Check documented identifier positivity, grid/position/round limits, nonnegative points and laps. No violations found."
+    },
+    {
+      "check": "Constructor rebrand handling",
+      "action": "Retain source constructor identities; compare constructor-season rather than amalgamate across rebrands."
+    },
+    {
+      "check": "Coverage",
+      "after": [
+        {
+          "raceId": 1123,
+          "season": 2024,
+          "raceName": "Australian Grand Prix",
+          "entries": 19
+        }
+      ],
+      "action": "Preserve 19 recorded entries for 2024 Australian Grand Prix; no invented twentieth entry."
+    },
+    {
+      "check": "Derived fields",
+      "after": {
+        "gridGainEligible": 1134,
+        "gridGainIneligible": 225,
+        "technicalFlag": 76,
+        "technicalFlagWithW": 3,
+        "top10Flag": 680,
+        "withdrawalFlag": 7
+      },
+      "action": "Derive deterministic metrics; technical disruption label includes qualifying source-labelled withdrawals, excludes ambiguous categories. Repeat consistency checks in MongoDB."
+    }
+  ],
+  "summary": {
+    "total": {
+      "entries": 1359,
+      "races": 68,
+      "points": 6927,
+      "missingFinish": 166,
+      "zeroGrid": 40,
+      "zeroLaps": 36,
+      "eligible": 1134,
+      "positionGainTotal": 1116,
+      "technical": 76,
+      "top10": 680,
+      "withdrawal": 7
+    },
+    "bySeason": [
+      {
+        "season": 2022,
+        "entries": 440,
+        "races": 22,
+        "points": 2242,
+        "missingFinish": 64,
+        "zeroGrid": 11,
+        "zeroLaps": 11,
+        "eligible": 357,
+        "positionGainTotal": 525,
+        "technical": 37,
+        "top10": 220,
+        "withdrawal": 1
+      },
+      {
+        "season": 2023,
+        "entries": 440,
+        "races": 22,
+        "points": 2242,
+        "missingFinish": 54,
+        "zeroGrid": 18,
+        "zeroLaps": 10,
+        "eligible": 361,
+        "positionGainTotal": 327,
+        "technical": 24,
+        "top10": 220,
+        "withdrawal": 3
+      },
+      {
+        "season": 2024,
+        "entries": 479,
+        "races": 24,
+        "points": 2443,
+        "missingFinish": 48,
+        "zeroGrid": 11,
+        "zeroLaps": 15,
+        "eligible": 416,
+        "positionGainTotal": 264,
+        "technical": 15,
+        "top10": 240,
+        "withdrawal": 3
+      }
+    ],
+    "categories": [
+      {
+        "category": "Disqualified",
+        "count": 4
+      },
+      {
+        "category": "Finished or lapped",
+        "count": 1165
+      },
+      {
+        "category": "Other or ambiguous",
+        "count": 20
+      },
+      {
+        "category": "Race incident",
+        "count": 89
+      },
+      {
+        "category": "Technical status",
+        "count": 76
+      },
+      {
+        "category": "Withdrawal label",
+        "count": 5
+      }
+    ],
+    "technicalStatuses": [
+      {
+        "status": "Brakes",
+        "count": 4
+      },
+      {
+        "status": "Cooling system",
+        "count": 1
+      },
+      {
+        "status": "Differential",
+        "count": 1
+      },
+      {
+        "status": "Electrical",
+        "count": 1
+      },
+      {
+        "status": "Engine",
+        "count": 22
+      },
+      {
+        "status": "Fuel leak",
+        "count": 2
+      },
+      {
+        "status": "Fuel pressure",
+        "count": 2
+      },
+      {
+        "status": "Fuel pump",
+        "count": 1
+      },
+      {
+        "status": "Gearbox",
+        "count": 9
+      },
+      {
+        "status": "Hydraulics",
+        "count": 5
+      },
+      {
+        "status": "Mechanical",
+        "count": 2
+      },
+      {
+        "status": "Oil leak",
+        "count": 2
+      },
+      {
+        "status": "Overheating",
+        "count": 3
+      },
+      {
+        "status": "Power Unit",
+        "count": 7
+      },
+      {
+        "status": "Power loss",
+        "count": 2
+      },
+      {
+        "status": "Radiator",
+        "count": 2
+      },
+      {
+        "status": "Steering",
+        "count": 1
+      },
+      {
+        "status": "Suspension",
+        "count": 1
+      },
+      {
+        "status": "Technical",
+        "count": 1
+      },
+      {
+        "status": "Turbo",
+        "count": 1
+      },
+      {
+        "status": "Water leak",
+        "count": 2
+      },
+      {
+        "status": "Water pressure",
+        "count": 3
+      },
+      {
+        "status": "Water pump",
+        "count": 1
+      }
+    ],
+    "duplicateResultIds": 0,
+    "duplicateRaceDriver": 0,
+    "invalidValueCount": 0
+  },
+  "source_reconciliation": {
+    "rawCount": 1359,
+    "rawPoints": 6927,
+    "sourceMissingFinish": 166,
+    "sourceZeroGrid": 40,
+    "missingReference": 0,
+    "sourceMismatch": 0,
+    "duplicatedConstructorIds": 0,
+    "invalidDate": 0,
+    "raceEntryDistribution": [
+      {
+        "raceId": 1123,
+        "season": 2024,
+        "raceName": "Australian Grand Prix",
+        "entries": 19
+      }
+    ]
+  },
+  "record_count_before_cleaning": 1359,
+  "record_count_after_cleaning": 1359,
+  "records_removed_during_cleaning": 0,
+  "total_documents_to_import": 1371,
+  "notes": "Source snapshot stores five relevant scoped tables as strings. Only two data files are imported. No changes to source/cleaned data were required after the Compass preview checks. See ../outputs/validation_outputs.json for observed validation previews; click Run to confirm them against the full collections. See business_analysis.json for interpreted full analysis exports.",
+  "post_import_evidence": {
+    "validationOutputs": "../outputs/validation_outputs.json",
+    "analysisOutputs": [
+      "../outputs/Q01_output.json",
+      "../outputs/Q02_output.json",
+      "../outputs/Q03_output.json",
+      "../outputs/Q04_output.json"
+    ],
+    "verificationBasis": "Validation screenshots and reported preview outcomes plus full Compass analysis export files checked against source preparation totals.",
+    "analysis_reconciliation": {
+      "groupKeysAndEntriesMatch": true,
+      "ratesCorrect": true,
+      "rankEligibleAll": true,
+      "categoriesMatchSource": true,
+      "categoryYearCountsMatch": true,
+      "seasonRows": [
+        {
+          "season": 2022,
+          "entries": 440,
+          "points": 2242,
+          "top10": 220,
+          "eligible": 357,
+          "excluded": 83,
+          "gain": 525,
+          "technical": 37,
+          "technicalQ04": 37,
+          "sourceMatch": true
+        },
+        {
+          "season": 2023,
+          "entries": 440,
+          "points": 2242,
+          "top10": 220,
+          "eligible": 361,
+          "excluded": 79,
+          "gain": 327,
+          "technical": 24,
+          "technicalQ04": 24,
+          "sourceMatch": true
+        },
+        {
+          "season": 2024,
+          "entries": 479,
+          "points": 2443,
+          "top10": 240,
+          "eligible": 416,
+          "excluded": 63,
+          "gain": 264,
+          "technical": 15,
+          "technicalQ04": 15,
+          "sourceMatch": true
+        }
+      ]
+    }
+  }
+}
